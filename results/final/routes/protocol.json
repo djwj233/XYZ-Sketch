@@ -1,0 +1,24 @@
+{
+  "protocol": "93e4dd563768a731a5f11ab7b648925f5f123ec4c58ea428a5699927cd35013a",
+  "repetitions": {
+    "known": 3,
+    "fixed500": 3,
+    "half": 1,
+    "double": 1
+  },
+  "executables": {
+    "xyz": "957fcc28ff05f67e82f406cc659c6e199fe78227ce7197b23f75007df01c629c",
+    "iblt-compact": "32faa622519accf4f6e29fdeaf8af2d3a834425bc89e3a3cc9d2a52d876a7a3c"
+  },
+  "cpus": [
+    0,
+    4
+  ],
+  "prep": "46bff58ed35dfc33a15f571292a586daea37046ce9f5bbaecb9415e7f52e55a0",
+  "limit": 7,
+  "driver": "3fa65537f377b5f11f10d957705a601a7512fdb0b062f1121b1fbc380e608545",
+  "helper": "6924bae822c6eb30ca4cc8d8e5a90c7dbc6ebb026cf59819956d7ba8e0d99b43",
+  "manifest": "bee09ceb0633d19db4684d3f8d7f46e353ff4cb556ffd1c9136d2379b4866222",
+  "size": "fixed500 uses no current d. Half and double perturb true d. Add 5% before doubling.",
+  "accounting": "send the tail once; rebuild and resend the table on decode_failed, plus one request byte"
+}

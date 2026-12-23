@@ -1,4 +1,5 @@
 """Replay frozen measurement jobs with exact inputs and recorded resource limits."""
+import sharp
 import json, subprocess, os, signal, time, statistics, csv
 from pathlib import Path
 from common import ROOT,save,dataset,sha
@@ -30,6 +31,9 @@ def expects_timeout(job):
 def run(campaign,args,out):
  jobs=[json.loads(s) for s in (ROOT/'scripts/jobs'/(campaign+'.jsonl')).read_text().splitlines()]
  for j in jobs:j.setdefault('kind','communication' if campaign=='optimized-sharp' or campaign.startswith('fingerprint') else 'timing')
+ if campaign=='optimized-sharp':
+  for j in jobs:
+   j['config_id']=sharp.identity(sharp.config(j))
  if args.d:jobs=[j for j in jobs if j.get('d')==args.d]
  if args.method:jobs=[j for j in jobs if j['engine']==args.method]
  if args.kind:jobs=[j for j in jobs if j.get('kind', 'timing')==args.kind]
@@ -38,7 +42,7 @@ def run(campaign,args,out):
  if args.dry_run:
   print(json.dumps({'campaign':campaign,'jobs':len(jobs),'engines':sorted({j['engine'] for j in jobs}),'first_job':jobs[0]},indent=2));return
  save(out/'protocol.json',{'campaign':campaign,'smoke':args.smoke,'jobs':len(jobs),'cpu':args.cpu,'workers':args.workers,'memory_limit_bytes':85899345920,'input_generation_and_truth_check_outside_timing':True,'job_file_sha256':sha(ROOT/'scripts/jobs'/(campaign+'.jsonl')),'timing_policy':'one worker per pinned core; use workers=1 for reported timing'})
- exes={j['engine']:build(j['engine']) for j in jobs}
+ exes={engine:build(engine) for engine in sorted({j['engine'] for j in jobs})}
  # Resolve and hash each input once; all repeats reuse that verified file.
  inputs={}
  for j in jobs:
@@ -102,13 +106,18 @@ def run(campaign,args,out):
    if 'full_decode_s' in result:result['full_decode_us_per_difference']=result['full_decode_s']*1e6/r['job']['d']
    if 'payload_bits' in result:result['communication_ratio']=result['payload_bits']/(30*r['job']['d'])
    raw.append({'engine':r['job']['engine'],'d':r['job']['d'],'trial':r['job']['trial'],'job':r['job']['id'],'kind':r['job'].get('kind','communication' if campaign=='optimized-sharp' or campaign.startswith('fingerprint') else 'timing'),'config_id':r['job'].get('config_id',r['job']['args'][-1] if r['job']['engine'].startswith('paper-') else ''),**result})
+ if campaign=='optimized-sharp':
+  configs={j['id']:sharp.config(j) for j in jobs}
+  for r in raw:r.update(configs[r['job']])
  keys=sorted({k for r in raw for k in r})
  with (out/'raw.csv').open('x',newline='') as f:
   w=csv.DictWriter(f,keys);w.writeheader();w.writerows(raw)
  groups=[]
- def group(r):return (r['engine'],r['d'],str(r.get('kind','timing')),str(r.get('config_id','')),str(r.get('algorithm','')),str(r.get('fingerprint_bits','')))
- for key in sorted({group(r) for r in raw}):
-  eng,d,kind,cid,codec,bits=key;rr=[r for r in raw if group(r)==key];g={'engine':eng,'d':d,'kind':kind,'config_id':cid,'codec':codec,'fingerprint_bits':bits,'observations':len(rr),'successes':sum(r.get('success',r.get('status')=='success') for r in rr)}
+ def group(r):return (r['engine'],r['d'],str(r.get('kind','timing')),str(r.get('config_id','')),'xyz-gf230' if campaign=='optimized-sharp' else str(r.get('algorithm','')),str(r.get('fingerprint_bits','')))
+ by_group={}
+ for r in raw:by_group.setdefault(group(r),[]).append(r)
+ for key,rr in sorted(by_group.items()):
+  eng,d,kind,cid,codec,bits=key;g={'engine':eng,'d':d,'kind':kind,'config_id':cid,'codec':codec,'fingerprint_bits':bits,'observations':len(rr),'successes':sum(r.get('success',r.get('status')=='success') for r in rr)}
   for key in ['payload_bits','bytes','ratio','symbols','update_alice','update_bob','sender','transfer','receiver']:
    successful=[r for r in rr if r.get('success',r.get('status')=='success')]
    v=[r[key] for r in successful if isinstance(r.get(key),(int,float))]
@@ -124,8 +133,18 @@ def run(campaign,args,out):
     import random
     rng=random.Random(20261007);samples=sorted(statistics.mean(rng.choices(means,k=len(means))) for _ in range(10000))
     g[key]={'mean':statistics.mean(means),'ci95':[samples[249],samples[9749]],'dataset_means':means}
+  if campaign=='optimized-sharp':
+   g.update(sharp.summarize(rr))
+   g['payload_bits_mean']=g['total_payload_bits']
   groups.append(g)
  save(out/'summary.json',groups)
  validation={'jobs':len(records),'process_failures':sum(bool(r['execution']['failure']) for r in records),'expected_timeouts':sum(r['execution']['failure']=='timeout' and expects_timeout(r['job']) for r in records),'reference_mismatches':sum(any('reference_mismatch' in x for x in r['validation_issues']) for r in records),'validation_failures':sum(bool(r['validation_issues']) for r in records),'smoke':args.smoke,'formal_results':not args.smoke}
+ if campaign=='optimized-sharp':
+  validation['threshold_groups']=len(groups)
+  try:sharp.validate(jobs,raw,groups,complete=not any([args.d,args.limit,args.method,args.kind]))
+  except (KeyError,ValueError) as e:
+   validation['validation_failures']+=1
+   validation['group_error']=str(e)
+ if validation['validation_failures']:validation['formal_results']=False
  save(out/'validation.json',validation);print(json.dumps({'output':str(out),**validation},indent=2))
  if validation['validation_failures']:raise RuntimeError('Measurement validation failed; inspect retained records')

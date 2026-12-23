@@ -27,11 +27,11 @@ std::vector<uint8_t> ToVec(T number)
 }
 
 
-bool IBLT::HashTableEntry::isPure() const
+bool IBLT::HashTableEntry::isPure(unsigned bits) const
 {
     if (count == 1 || count == -1) {
         uint32_t check = MurmurHash3(N_HASHCHECK, ToVec(keySum));
-        return (keyCheck == check);
+        return keyCheck == (check & (UINT32_MAX >> (32 - bits)));
     }
     return false;
 }
@@ -148,7 +148,7 @@ void IBLT::_insert(int plusOrMinus, uint64_t k, const std::vector<uint8_t> v)
     assert(v.size() == valueSize);
     if (standardSC) {
         if (!v.empty()) throw std::invalid_argument("SC requires empty values");
-        const uint32_t check = MurmurHash3(N_HASHCHECK, ToVec(k));
+        const uint32_t check = MurmurHash3(N_HASHCHECK, ToVec(k)) & (UINT32_MAX >> (32 - sc_bits));
         for (const auto index : placement(k)) {
             auto& entry = hashTable.at(index);
             entry.count += plusOrMinus;
@@ -160,6 +160,10 @@ void IBLT::_insert(int plusOrMinus, uint64_t k, const std::vector<uint8_t> v)
     }
 
     std::vector<uint8_t> kvec = ToVec(k);
+#ifndef IBLT_REPEATED_CHECKSUM
+    // The checksum depends only on the key, including during reverse peeling.
+    const uint32_t check = MurmurHash3(N_HASHCHECK, kvec);
+#endif
 
     size_t bucketsPerHash = hashTable.size()/N_HASH;
     for (size_t i = 0; i < N_HASH; i++) {
@@ -169,7 +173,11 @@ void IBLT::_insert(int plusOrMinus, uint64_t k, const std::vector<uint8_t> v)
         IBLT::HashTableEntry& entry = hashTable.at(startEntry + (h%bucketsPerHash));
         entry.count += plusOrMinus;
         entry.keySum ^= k;
+#ifdef IBLT_REPEATED_CHECKSUM
         entry.keyCheck ^= MurmurHash3(N_HASHCHECK, kvec);
+#else
+        entry.keyCheck ^= check;
+#endif
         if (entry.empty()) {
             entry.valueSum.clear();
         }
@@ -248,27 +256,84 @@ bool IBLT::get(uint64_t k, std::vector<uint8_t>& result) const
 }
 
 bool IBLT::listEntries(std::set<std::pair<uint64_t,std::vector<uint8_t> > >& positive,
-                       std::set<std::pair<uint64_t,std::vector<uint8_t> > >& negative) const
+                       std::set<std::pair<uint64_t,std::vector<uint8_t> > >& negative,
+                       bool queue, uint64_t limit, Work* stats) const
 {
-    IBLT peeled = *this;
+    return listImpl([&](const HashTableEntry& entry) {
+        (entry.count == 1 ? positive : negative).emplace(entry.keySum,entry.valueSum);
+    },queue,limit,stats);
+}
 
-    size_t nErased = 0;
-    do {
-        nErased = 0;
-        for (size_t i = 0; i < peeled.hashTable.size(); i++) {
-            IBLT::HashTableEntry& entry = peeled.hashTable.at(i);
-            if (entry.isPure() && (!peeled.standardSC || peeled.member(entry.keySum, i))) {
-                if (entry.count == 1) {
-                    positive.insert(std::make_pair(entry.keySum, entry.valueSum));
-                }
-                else {
-                    negative.insert(std::make_pair(entry.keySum, entry.valueSum));
-                }
-                peeled._insert(-entry.count, entry.keySum, entry.valueSum);
-                ++nErased;
-            }
+bool IBLT::listKeys(std::vector<uint32_t>& positive, std::vector<uint32_t>& negative,
+                    bool queue, uint64_t limit, Work* stats) const
+{
+    if (valueSize) throw std::invalid_argument("requires a key-only table");
+    return listImpl([&](const HashTableEntry& entry) {
+        if (entry.keySum >= (uint64_t(1)<<30)) throw std::runtime_error("output key overflow");
+        (entry.count == 1 ? positive : negative).push_back(uint32_t(entry.keySum));
+    },queue,limit,stats);
+}
+
+template<class Emit>
+bool IBLT::listImpl(Emit emit, bool queue, uint64_t limit, Work* stats) const
+{
+    if (queue && !standardSC) throw std::invalid_argument("queue requires spatial coupling");
+    IBLT peeled = *this;
+    Work local;
+    Work& work = stats ? *stats : local;
+    work = Work{};
+    const size_t cells = hashTable.size();
+    // Both schedules use identical purity, position, removal and output logic.
+    auto visit = [&](size_t i, auto&& schedule) {
+        ++work.visits;
+        auto& entry = peeled.hashTable.at(i);
+        if (!entry.isPure(compact_bits())) return;
+        std::vector<size_t> affected;
+        if (standardSC) {
+            affected = peeled.placement(entry.keySum);
+            if (!std::binary_search(affected.begin(), affected.end(), i)) return;
         }
-    } while (nErased > 0);
+        if (work.peeled == limit) {
+            work.stopped = true;
+            return;
+        }
+        ++work.peeled;
+        emit(entry);
+        peeled._insert(-entry.count, entry.keySum, entry.valueSum);
+        schedule(affected);
+    };
+    if (queue) {
+        // At most one outstanding visit per cell. SC constructors enforce M <= UINT32_MAX.
+        std::vector<uint32_t> pending(cells);
+        std::vector<uint8_t> marked(cells, 1);
+        work.queue_bytes = pending.capacity()*sizeof(uint32_t) + marked.capacity();
+        for (size_t i = 0; i < cells; ++i) pending[i] = i;
+        size_t head = 0, tail = 0, count = cells;
+        while (count) {
+            auto i = pending[head];
+            if (++head == cells) head = 0;
+            --count;
+            marked[i] = 0;
+            visit(i, [&](const std::vector<size_t>& affected) {
+                for (auto j : affected) if (!marked[j]) {
+                    pending[tail] = j;
+                    if (++tail == cells) tail = 0;
+                    marked[j] = 1;
+                    ++count;
+                }
+            });
+            if (work.stopped) return false;
+        }
+    } else {
+        uint64_t before;
+        do {
+            before = work.peeled;
+            for (size_t i = 0; i < cells; ++i) {
+                visit(i, [](const auto&) {});
+                if (work.stopped) return false;
+            }
+        } while (work.peeled != before);
+    }
 
     // If any buckets for one of the hash functions is not empty,
     // then we didn't peel them all:
@@ -381,7 +446,7 @@ std::string IBLT::DumpTable() const
     for (size_t i = 0; i < hashTable.size(); i++) {
         const IBLT::HashTableEntry& entry = hashTable.at(i);
         result << entry.count << " " << entry.keySum << " ";
-        result << (MurmurHash3(N_HASHCHECK, ToVec(entry.keySum)) == entry.keyCheck ? "true" : "false");
+        result << ((MurmurHash3(N_HASHCHECK, ToVec(entry.keySum)) & (UINT32_MAX >> (32 - compact_bits()))) == entry.keyCheck ? "true" : "false");
         result << "\n";
     }
 

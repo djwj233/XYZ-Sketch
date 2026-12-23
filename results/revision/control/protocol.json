@@ -1,0 +1,5 @@
+{
+  "reference": "1548764693ef8e0ab6bb0158eaf07376f3652f219c73444d74616f62f7c36633",
+  "binary": "957fcc28ff05f67e82f406cc659c6e199fe78227ce7197b23f75007df01c629c",
+  "change": "set a=0 at fixed k, ell, z, M, input and decoder seed"
+}

@@ -15,6 +15,37 @@ results/      measurements, configurations, and figures
 prime-field implementation. [OPTIMIZATIONS.md](OPTIMIZATIONS.md) summarizes the main
 optimization techniques.
 
+## Current experiments
+
+[Reproduction guide](ROUND4.md) · [Shared implementation](algorithms/matched/) · [Timing](results/fourth/summary/timing.csv) · [Paired comparisons](results/fourth/summary/contrast.csv) · [Recovery](results/fourth/summary/validation.csv) · [RouteViews](results/fourth/summary/routeviews.csv)
+
+This branch compares XYZ-Sketch, standard IBLT and spatially coupled IBLT
+with a shared peeling queue, array outputs, validation rules and timing boundaries.
+To rebuild the results offline on Linux with Python 3.8–3.11 and Poppler
+(`pdftoppm`), run the following from the repository root.
+
+```bash
+python3 -m venv .venv
+. .venv/bin/activate
+python3 -m pip install -r scripts/requirements.txt
+python3 -B scripts/reproduce.py round4
+```
+
+The command checks the saved measurements and writes the regenerated results
+under `results/runs/`. See [the measurement instructions](ROUND4.md#run-the-new-measurements)
+to collect new timings on your own hardware.
+
+The main comparison uses `batch=fresh` in the timing table and `group=all` within
+that batch in the paired comparisons. Each of nine difference sizes uses 30 new
+pairs of sets with ten million keys per side. The same inputs go to all three
+implementations. First-attempt means include failures. Totals include actual retries.
+
+At 100,000 differences, XYZ-Sketch sent 57.4% fewer first-attempt bytes than
+IBLT+SC with 32-bit checksums. The saving including retries was 46.0% on these
+30 pairs. Both optimized IBLTs decoded faster on average at all nine sizes.
+Standard IBLT had the lowest mean update time at eight sizes. At one million
+differences, XYZ-Sketch had the lowest mean update time.
+
 ## Quick start
 
 Clone the repository.
@@ -42,7 +73,9 @@ Both examples encode two sets, serialize Alice's sketch, and recover the directe
 differences: Alice-only elements `{2, 8, 9}` and Bob-only elements `{12, 28, 39}`.
 The optimized example checks the recovered values and exits with an error on failure.
 
-## Reproduce the experiments
+## Earlier experiments and additional baselines
+
+The commands and figure numbers below refer to the original measurement protocol. For the current three-method comparison use [the Round4 guide](ROUND4.md).
 
 The experiment runners require Linux, Python 3.8+, GCC, OpenSSL development headers,
 and Go 1.21+. CPISync also requires NTL and GMP. On Ubuntu, the system packages are
@@ -106,7 +139,7 @@ a different new output directory. Full campaigns require substantial disk space 
 CPU time; `--dry-run` reports their job counts. The `figures` command only replots
 stored measurements.
 
-## Measurement conventions
+## Earlier measurement conventions
 
 The reported timings use an Intel Core i9-10980XE, GCC 9.4.0, and Go 1.21.13.
 Timing uses three repetitions on each of five successful inputs, averaged within each

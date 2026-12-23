@@ -1,7 +1,7 @@
 #include <bits/stdc++.h>
 #include "src/XYZSketch.h"
 int main(){std::mt19937 generator(9933780);int cases=0;
- for(int n=2;n<=8;++n)for(int t=0;t<1600;++t){
+ for(int n=2;n<=10;++n)for(int t=0;t<1600;++t){
   poly input(n);for(int& x:input.a)x=generator()&XYZ_FIELD_MASK;
   int m=int(generator()%(2*n+1))-n;
   if(t%3==0){

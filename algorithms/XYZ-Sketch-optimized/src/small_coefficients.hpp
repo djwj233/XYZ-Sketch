@@ -1,11 +1,13 @@
 #pragma once
 class SmallCoefficients {
     #ifndef XYZ_INLINE_COEFFICIENTS
-#define XYZ_INLINE_COEFFICIENTS 8
+// Degree ten also needs its leading coefficient during reconstruction.
+#define XYZ_INLINE_COEFFICIENTS 11
 #endif
     static constexpr size_t Capacity=XYZ_INLINE_COEFFICIENTS;
     std::array<int,Capacity> small_;
-    std::vector<int> large_;
+    // Keep the LP64 inline object at 64 bytes, including the fallback pointer.
+    std::unique_ptr<std::vector<int>> large_;
     size_t n_=0;
 public:
     SmallCoefficients()=default;
@@ -23,18 +25,20 @@ public:
     SmallCoefficients& operator=(const std::vector<int>& x){resize(x.size());std::copy(x.begin(),x.end(),begin());return *this;}
     operator std::vector<int>()const{return std::vector<int>(begin(),end());}
     size_t size()const{return n_;}bool empty()const{return n_==0;}
-    int* data(){return n_>Capacity?large_.data():small_.data();}
-    const int* data()const{return n_>Capacity?large_.data():small_.data();}
+    int* data(){return n_>Capacity?large_->data():small_.data();}
+    const int* data()const{return n_>Capacity?large_->data():small_.data();}
     int* begin(){return data();}int* end(){return data()+n_;}
     const int* begin()const{return data();}const int* end()const{return data()+n_;}
     int& operator[](size_t i){return data()[i];}const int& operator[](size_t i)const{return data()[i];}
     int& back(){return data()[n_-1];}const int& back()const{return data()[n_-1];}
     void resize(size_t n){
         if(n>Capacity){
-            if(n_<=Capacity){large_.resize(n);std::copy(small_.begin(),small_.begin()+n_,large_.begin());std::fill(large_.begin()+n_,large_.end(),0);}
-            else large_.resize(n);
+            if(n_<=Capacity){
+                if(!large_)large_=std::make_unique<std::vector<int>>();
+                large_->resize(n);std::copy(small_.begin(),small_.begin()+n_,large_->begin());std::fill(large_->begin()+n_,large_->end(),0);}
+            else large_->resize(n);
         }else{
-            if(n_>Capacity)std::copy(large_.begin(),large_.begin()+std::min(n,n_),small_.begin());
+            if(n_>Capacity)std::copy(large_->begin(),large_->begin()+std::min(n,n_),small_.begin());
             else if(n>n_)std::fill(small_.begin()+n_,small_.begin()+n,0);
         }
         n_=n;

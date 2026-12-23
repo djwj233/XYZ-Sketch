@@ -1,0 +1,60 @@
+[
+  {
+    "engine": "xyz",
+    "d": 10000,
+    "kind": "communication",
+    "config_id": "10000|2|6|circular|1631|0.7243668166820519|4",
+    "codec": "xyz-gf230",
+    "fingerprint_bits": "",
+    "observations": 100,
+    "successes": 0,
+    "k": 2,
+    "ell": 6,
+    "mode": "circular",
+    "M": 1631,
+    "a": 0.7243668166820519,
+    "z": 4,
+    "trials": 100,
+    "total_payload_bits": 300104,
+    "R_w30": 1.0003466666666667,
+    "success_rate": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.03699349820698568,
+    "failure_counts": {
+      "success": 0,
+      "decode_failed": 100,
+      "wrong_output": 0
+    },
+    "execution_failures": 0,
+    "payload_bits_mean": 300104
+  },
+  {
+    "engine": "xyz",
+    "d": 10000,
+    "kind": "communication",
+    "config_id": "10000|2|6|circular|1664|0.7243668166820519|5",
+    "codec": "xyz-gf230",
+    "fingerprint_bits": "",
+    "observations": 1,
+    "successes": 0,
+    "k": 2,
+    "ell": 6,
+    "mode": "circular",
+    "M": 1664,
+    "a": 0.7243668166820519,
+    "z": 5,
+    "trials": 1,
+    "total_payload_bits": 306176,
+    "R_w30": 1.0205866666666668,
+    "success_rate": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.7934506856227626,
+    "failure_counts": {
+      "success": 0,
+      "decode_failed": 1,
+      "wrong_output": 0
+    },
+    "execution_failures": 0,
+    "payload_bits_mean": 306176
+  }
+]

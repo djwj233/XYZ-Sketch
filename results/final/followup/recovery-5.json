@@ -1,0 +1,12 @@
+{
+  "scenario": "followup",
+  "d": 1000000,
+  "trial": 5,
+  "alice_only": 500000,
+  "input_seed": 9437081241858556411,
+  "decoder_seed": 640628164790172229,
+  "salt": 0,
+  "xyz": "success",
+  "external_iblt": "success",
+  "iblt_sc": "success"
+}

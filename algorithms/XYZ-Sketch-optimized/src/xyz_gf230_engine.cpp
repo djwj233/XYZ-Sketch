@@ -116,7 +116,8 @@ ParsedXYZ ParseState(const std::vector<unsigned char>& state, int cells) {
 }
 
 figure2::EngineResult Run(
-    const figure2::Dataset& dataset, int cells, double a, int z, std::uint64_t decoder_seed
+    const figure2::Dataset& dataset, int cells, double a, int z, std::uint64_t decoder_seed,
+    std::optional<uint64_t> item_limit = std::nullopt, DecodeWork* work = nullptr
 ) {
     figure2::EngineResult result;
     result.algorithm = "xyz-gf230";
@@ -158,7 +159,8 @@ figure2::EngineResult Run(
 #endif
     XYZSketch residual = received - bob;
     SeedDecoder(decoder_seed);
-    auto decoded = residual.Decode(false);
+    const auto limit = item_limit ? *item_limit : dataset.d;
+    auto decoded = residual.DecodeBounded(limit, false, work);
     std::vector<std::uint32_t> alice_only, bob_only;
     if(decoded.index() == 0) {
         const auto& output = std::get<std::pair<std::vector<int>, std::vector<int>>>(decoded);
@@ -220,20 +222,41 @@ int main(int argc, char** argv) {
                       << ",\"passed\":" << (passed ? "true" : "false") << "}\n";
             return passed ? 0 : 2;
         }
-        if(argc != 10 || std::string(argv[1]) != "--run") {
-            throw std::invalid_argument("usage: tradeoff_xyz_engine --run DATASET k ell MODE M a z SEED");
+        if((argc != 10 && argc != 12) || std::string(argv[1]) != "--run" ||
+           (argc == 12 && std::string(argv[10]) != "--work-limit")) {
+            throw std::invalid_argument("usage: tradeoff_xyz_engine --run DATASET k ell MODE M a z SEED [--work-limit auto|N]");
         }
         configured_k = std::stoi(argv[3]); configured_ell = std::stoi(argv[4]);
         configured_mode = argv[5];
         if(configured_k<2 || configured_k>4 ||
-           !(configured_ell==2 || configured_ell==3 || configured_ell==4 || configured_ell==6 || configured_ell==8))
+           !(configured_ell==2 || configured_ell==3 || configured_ell==4 || configured_ell==6 || configured_ell==8 || configured_ell==10))
             throw std::invalid_argument("configuration outside validated grid");
         if(configured_mode!="circular" && configured_mode!="naive" && configured_mode!="iid")
             throw std::invalid_argument("invalid placement mode");
         if(configured_mode=="iid" && (std::stoi(argv[8])!=0 || std::stod(argv[7])!=0))
             throw std::invalid_argument("iid requires a=z=0");
-        figure2::PrintResult(Run(figure2::ReadDataset(argv[2]),std::stoi(argv[6]),
-                                std::stod(argv[7]),std::stoi(argv[8]),std::stoull(argv[9])));
+        const int cells = std::stoi(argv[6]);
+        if (cells <= 0) throw std::invalid_argument("invalid table size");
+        std::optional<uint64_t> limit;
+        if (argc == 12) {
+            const std::string arg = argv[11];
+            if (arg == "auto") limit = uint64_t(cells) * configured_ell;
+            else {
+                if (arg.empty() || arg.find_first_not_of("0123456789") != std::string::npos)
+                    throw std::invalid_argument("invalid item limit");
+                limit = std::stoull(arg);
+            }
+        }
+        DecodeWork work(cells,configured_k,0);
+        figure2::PrintResult(Run(figure2::ReadDataset(argv[2]),cells,
+                                std::stod(argv[7]),std::stoi(argv[8]),std::stoull(argv[9]),
+                                limit, &work));
+        // Keep the archived stdout format unchanged for existing clients.
+        if (limit) {
+            std::cerr << "{\"item_limit\":" << work.item_limit << ",\"step_limit\":" << work.step_limit
+                      << ",\"items\":" << work.items << ",\"steps\":" << work.steps
+                      << ",\"stop\":\"" << work.stop << "\"}\n";
+        }
         return 0;
     } catch(const std::exception& error) {
         std::cerr << typeid(error).name() << ": " << error.what() << '\n';

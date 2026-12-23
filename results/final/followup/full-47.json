@@ -1,0 +1,83 @@
+{
+  "d": 1000000,
+  "trial": 47,
+  "cpu": 1,
+  "input_sha256": "2cd52037d94ad808d6a343ec0f41190f9dcd928061c890422a1c3023620a6ffe",
+  "rows": {
+    "xyz": [
+      {
+        "resource": 176000,
+        "seed": 11940640090758258245,
+        "protocol": "figure2-engine-v2",
+        "algorithm": "xyz-gf230",
+        "success": true,
+        "failure": "success",
+        "logical_bits": 32384000,
+        "state_bits": 32384000,
+        "control_bits": 0,
+        "payload_bits": 32384000,
+        "update_alice": 1.583593008,
+        "update_bob": 1.512689987,
+        "sender": 0.018172740000000243,
+        "transfer": 0.0022050010000000952,
+        "receiver": 1.156209712,
+        "alice_hash": "7c87add28f7ad503e507882a8858578d963d4b3aa6f75e5ea5f7d4d0402969a6",
+        "bob_hash": "a1fa1ef64d2ca123bdb5fdd14e915b2c482758eba4d6edcb67defbb748583e8c",
+        "residual_hash": "960c167bc7a10a7df9293e0560a7284a0ef0c22880b929c70920bf95a8db2e1a",
+        "required_symbols": -1,
+        "payload_sha256": "cc9d9c18bc19e80fea421057e84df9976f62a14cf618d85ec51f13ff05449062",
+        "affinity": "1"
+      }
+    ],
+    "external_iblt": [
+      {
+        "resource": 865000,
+        "seed": 11940640090758258245,
+        "protocol": "figure2-engine-v2",
+        "algorithm": "compact_count",
+        "success": true,
+        "failure": "success",
+        "logical_bits": 87559078,
+        "state_bits": 87559080,
+        "control_bits": 0,
+        "payload_bits": 87559080,
+        "update_alice": 5.28475157,
+        "update_bob": 5.919082338000001,
+        "sender": 0.20870472200000023,
+        "transfer": 0.0016918659999998198,
+        "receiver": 2.8092050470000007,
+        "alice_hash": "7c87add28f7ad503e507882a8858578d963d4b3aa6f75e5ea5f7d4d0402969a6",
+        "bob_hash": "a1fa1ef64d2ca123bdb5fdd14e915b2c482758eba4d6edcb67defbb748583e8c",
+        "residual_hash": "c7f444461a926c42d8f229b33e392a15d515700697dc017668afee0c21292642",
+        "required_symbols": -1,
+        "payload_sha256": "eef6cf8e8a1041ffcba1f118ceced90e19c3de79d218e483016fe4befd4ffd4f",
+        "affinity": "1"
+      }
+    ],
+    "iblt_sc": [
+      {
+        "resource": 1070000,
+        "seed": 11940640090758258245,
+        "protocol": "figure2-engine-v2",
+        "algorithm": "compact_count",
+        "success": true,
+        "failure": "success",
+        "logical_bits": 72883904,
+        "state_bits": 72883904,
+        "control_bits": 0,
+        "payload_bits": 72883904,
+        "update_alice": 5.65223819,
+        "update_bob": 4.356806595,
+        "sender": 0.1735821700000013,
+        "transfer": 0.0014463100000003948,
+        "receiver": 12.54434333,
+        "alice_hash": "7c87add28f7ad503e507882a8858578d963d4b3aa6f75e5ea5f7d4d0402969a6",
+        "bob_hash": "a1fa1ef64d2ca123bdb5fdd14e915b2c482758eba4d6edcb67defbb748583e8c",
+        "residual_hash": "8e7193049f330148cdda09a39ecfd3cde24a01a1d141f6106cb941afc26886c0",
+        "required_symbols": -1,
+        "payload_sha256": "c4c1408af24bc991990c6692170a0c756fad24891c711e6cdf208dc89223ac8a",
+        "affinity": "1"
+      }
+    ]
+  }
+}

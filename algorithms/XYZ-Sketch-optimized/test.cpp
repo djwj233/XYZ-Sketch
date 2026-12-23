@@ -52,7 +52,7 @@ int main(){
         require(norm(restored)==norm(a)&&rem.size()<norm(b).size(),"division identity");
         if(!a.empty()&&a[0])require(multiply(a,coeff(pa.Inv()),a.size())==Vec{1},"series inverse");arithmetic+=4;
     }
-    for(int ell:{2,3,4,6,8,12,20})for(int t=0;t<350;++t){
+    for(int ell:{2,3,4,6,8,10,12,20})for(int t=0;t<350;++t){
         int na=tests_rng()%(ell+1),nb=tests_rng()%(ell-na+1);std::set<int> used;Vec ra,rb;
         auto fill=[&](Vec& v,int n){while(int(v.size())<n){int x=1+(tests_rng()%XYZ_FIELD_MASK);if(used.insert(x).second)v.push_back(x);}};fill(ra,na);fill(rb,nb);
         Vec f{1},g{1};for(int x:ra)f=multiply(f,Vec{x,1});for(int x:rb)g=multiply(g,Vec{x,1});
@@ -77,7 +77,7 @@ int main(){
     require(bad!=0&&tool::findAllRoots(plv({bad,1,1})).index()==1,"irreducible quadratic rejected");
     require(tool::findAllRoots(poly(multiply(Vec{bad,1,1},Vec{13,1}))).index()==1,"partially split rejected");
     std::vector<unsigned char> transcript;
-    for(int ell:{2,3,4,6,8,12,20})for(int count:{2,3,4,9})for(int mode:{0,1}){
+    for(int ell:{2,3,4,6,8,10,12,20})for(int count:{2,3,4,9})for(int mode:{0,1}){
         l=ell;k=count;M=137;Hashing::SetHashMode(mode?Hashing::NAIVE:Hashing::CIRCULAR);Hashing::SetCircularA(.7243668166820519);Hashing::SetDedupHashes(true);Hashing::HashingInit(3);
         XYZSketch a,b;a.init();b.init();std::vector<poly> ref_a(M,plv({1}).Rs(ell)),ref_b=ref_a;
         Vec da,db;
@@ -93,9 +93,34 @@ int main(){
         for(auto& cell:residual.B){transcript.push_back(cell.c);for(int c:cell.p.a)for(int j=0;j<4;++j)transcript.push_back(unsigned(c)>>(8*j));}
         Vis.assign(M,false);Q={};for(int x:da)residual.Extract(x,0);for(int x:db)residual.Extract(x,1);
         for(auto& cell:residual.B)require(!cell.c&&cell.p==plv({1}),"both signed Extract directions");
-        if(count<=4&&ell<=8){auto diff=a-b;rng.seed(1138);auto decoded=diff.Decode();require(decoded.index()==0,"full decoding");
+        if(count<=4&&ell<=10){auto diff=a-b;rng.seed(1138);auto decoded=diff.Decode();require(decoded.index()==0,"full decoding");
             auto answer=std::get<0>(decoded);std::sort(da.begin(),da.end());std::sort(db.begin(),db.end());require(answer.first==da&&answer.second==db,"signed ground truth");}
         ++sketchcases;
+    }
+    // Test both caps, including rejection of a batch before either sign
+    // is extracted. Force one cell so the two keys form a single batch.
+    {
+        DecodeWork budget(2, 3, 1);
+        for (int i=0; i<5; ++i) require(budget.next_step(), "inclusive queue bound");
+        require(!budget.next_step() && budget.steps==5 && std::string(budget.stop)=="steps", "queue limit");
+        bool overflow=false;
+        try { DecodeWork invalid(2, 3, UINT64_MAX); }
+        catch (const std::invalid_argument&) { overflow=true; }
+        require(overflow,"decode work overflow");
+        DecodeWork charge(2, 3, 3);
+        require(charge.charge(1,1) && !charge.charge(1,1) && charge.items==2,"cumulative signed cap");
+        k=2;l=6;M=1;Hashing::SetHashMode(Hashing::NAIVE);Hashing::HashingInit(0);
+        XYZSketch a,b; a.init(); b.init(); a.Update(17); b.Update(43);
+        auto diff=a-b;
+        auto original=diff.to_bitstring();
+        DecodeWork w(1,2,0);
+        require(diff.DecodeBounded(1,false,&w).index()==1 && w.items==0 &&
+                std::string(w.stop)=="items" && diff.to_bitstring()==original,"atomic batch rejection");
+        auto result=diff.DecodeBounded(2,true,&w);
+        require(result.index()==0 && std::get<0>(result)==std::make_pair(Vec{17},Vec{43}) &&
+                w.items==2 && w.steps<=5 && std::string(w.stop)=="none","exact signed cap");
+        auto zero=a-a;
+        require(zero.DecodeBounded(0,true,&w).index()==0 && w.items==0 && w.steps==1,"empty input at zero");
     }
     // Equal sets decode successfully to an empty signed difference.
     auto empty=XYZSketch();empty.init();auto decoded=empty.Decode();require(decoded.index()==0&&std::get<0>(decoded).first.empty()&&std::get<0>(decoded).second.empty(),"empty difference");

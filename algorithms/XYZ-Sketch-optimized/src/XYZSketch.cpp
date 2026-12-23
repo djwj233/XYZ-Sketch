@@ -21,6 +21,30 @@ queue<int> Q; vector<bool> Vis;
 constexpr int FIELD_COEFFICIENT_BITS = 30;
 static_assert(XYZ_FIELD_SIZE==(1U<<FIELD_COEFFICIENT_BITS));
 
+// L is a caller-supplied work bound, independent of the table sizing rule.
+// Charge repeated keys and reject an entire batch before changing any cell.
+struct DecodeWork {
+    uint64_t item_limit, step_limit, items = 0, steps = 0;
+    const char* stop = "none";
+
+    DecodeWork(uint64_t cells, uint64_t degree, uint64_t limit) : item_limit(limit) {
+        if (!degree || limit > (UINT64_MAX - cells) / degree)
+            throw invalid_argument("invalid XYZ decoding budget");
+        step_limit = cells + degree * limit;
+    }
+    bool next_step() {
+        if (steps >= step_limit) { stop = "steps"; return false; }
+        ++steps;
+        return true;
+    }
+    bool charge(uint64_t plus, uint64_t minus) {
+        const uint64_t left = item_limit - items;
+        if (plus > left || minus > left - plus) { stop = "items"; return false; }
+        items += plus + minus;
+        return true;
+    }
+};
+
 struct Cell {
     char c; poly p;
     Cell() {  c = 0, p = plv({1});  }
@@ -151,6 +175,7 @@ struct XYZSketch {
                 case 2:InsertTwoCells<2>(first,second,x);return;case 3:InsertTwoCells<3>(first,second,x);return;
                 case 4:InsertTwoCells<4>(first,second,x);return;case 6:InsertTwoCells<6>(first,second,x);return;
                 case 8:InsertTwoCells<8>(first,second,x);return;
+                case 10:InsertTwoCells<10>(first,second,x);return;
             }
         }
         XYZMultiplier multiply(xyz_field,x);
@@ -161,9 +186,11 @@ struct XYZSketch {
 #if XYZ_GF230_BACKEND != 0
             case 2:InsertPaired<2>(i,paired,x);break;case 3:InsertPaired<3>(i,paired,x);break;
             case 4:InsertPaired<4>(i,paired,x);break;case 6:InsertPaired<6>(i,paired,x);break;case 8:InsertPaired<8>(i,paired,x);break;
+            case 10:InsertPaired<10>(i,paired,x);break;
 #else
             case 2:InsertSized<2>(i,multiply);break;case 3:InsertSized<3>(i,multiply);break;
             case 4:InsertSized<4>(i,multiply);break;case 6:InsertSized<6>(i,multiply);break;
+            case 8:InsertSized<8>(i,multiply);break;case 10:InsertSized<10>(i,multiply);break;
 #endif
             default:B[i].c++;if(B[i].c==2*l+1)B[i].c=0;
                 for(int j=l-1;j>=1;--j)B[i].p[j]=multiply(B[i].p[j])^B[i].p[j-1];B[i].p[0]=multiply(B[i].p[0]);
@@ -266,7 +293,7 @@ struct XYZSketch {
     // falls back to the unchanged v10 verifier. All membership checks remain.
     bool TryShortCell(int i,int m,CellCandidate& candidate) {
         const poly& a=B[i].p;
-        if(l<2||l>8||!a.v(0))return false;
+        if(l<2||l>tool::MaxSmallDegree||!a.v(0))return false;
         if(m==0&&a.v(0)==1){
             bool empty=true;for(int j=1;j<l;++j)if(a.v(j)){empty=false;break;}
             if(empty){candidate=make_pair(vi{},vi{});return true;}
@@ -309,30 +336,38 @@ struct XYZSketch {
 #endif
         return PureCellVerifyV10(i);
     }
-    void Extract(int x,int type){
+    template<class Enqueue>
+    void ExtractTo(int x,int type,Enqueue&& enqueue){
         XYZMultiplier multiply(xyz_field,type==0?FieldInverse(x):x);
         for(int i:HashLocations(x)){
             if(type==0){B[i].c=B[i].c?B[i].c-1:2*l;int previous=0;
                 for(int j=0;j<l;++j){previous=B[i].p[j]=multiply(previous^B[i].p[j]);}}
             else{if(++B[i].c==2*l+1)B[i].c=0;
                 for(int j=l-1;j>=1;--j)B[i].p[j]=multiply(B[i].p[j])^B[i].p[j-1];B[i].p[0]=multiply(B[i].p[0]);}
-            if(!Vis[i])Vis[i]=true,Q.push(i);
+            enqueue(i);
         }
     }
 
-    variant<pair<vi, vi>, bool> Decode(bool sorted_output=true) {
+    void Extract(int x,int type){
+        ExtractTo(x,type,[](int i){if(!Vis[i])Vis[i]=true,Q.push(i);});
+    }
+
+    variant<pair<vi, vi>, bool> DecodeBounded(uint64_t limit, bool sorted_output=true,
+                                               DecodeWork* stats=nullptr) {
+        DecodeWork local(M, k, limit);
+        DecodeWork& work = stats ? *stats : local;
+        if (stats) *stats = local;
         while(Q.size()) Q.pop();
         Vis.clear(), Vis.resize(M, false);
         vector<int> SA, SB;
         fo(i, 0, M - 1) Vis[i] = true, Q.push(i);
         while(Q.size()) {
+            if (!work.next_step()) return false;
             int i = Q.front(); Q.pop();
             auto res = PureCellVerify(i);
             if(res.index() == 0) {  Vis[i] = false; continue; }
             auto [da, db] = std::move(get<pair<vi, vi>>(res));
-            // printf("i = %d\n", i);
-            // print(da), print(db);
-            // if(da.empty() && db.empty()) continue;
+            if (!work.charge(da.size(), db.size())) return false;
             for(int x : da) Extract(x, 0), SA.push_back(x);
             for(int x : db) Extract(x, 1), SB.push_back(x);
         }
@@ -342,6 +377,11 @@ struct XYZSketch {
         }
         if(sorted_output){sort(SA.begin(), SA.end());sort(SB.begin(), SB.end());}
         return make_pair(SA, SB);
+    }
+    // Without a known difference bound each cell can contribute at most
+    // one correct nonempty batch of at most l items.
+    variant<pair<vi, vi>, bool> Decode(bool sorted_output=true) {
+        return DecodeBounded(uint64_t(M) * l, sorted_output);
     }
     vector<bool> to_bitstring() {
         vector<bool> res;

@@ -1,7 +1,7 @@
 #include <bits/stdc++.h>
 #include "src/XYZSketch.h"
 int main(){std::mt19937 generator(630171);int cases=0;
- for(int capacity:{2,3,4,6,8})for(int t=0;t<20;++t){
+ for(int capacity:{2,3,4,6,8,10})for(int t=0;t<20;++t){
   l=capacity;k=2;M=100;Hashing::SetHashMode(Hashing::CIRCULAR);Hashing::SetCircularA(.7);Hashing::SetDedupHashes(true);Hashing::HashingInit(1);
   XYZSketch a,b;a.init();b.init();
   for(int i=0;i<50;++i){int x=1+generator()%XYZ_FIELD_MASK;a.Update(x);b.Update(x);}

@@ -11,7 +11,7 @@ std::optional<std::pair<poly,poly>> accepted(Result x,int n,int m){
 }
 int main(){
  std::mt19937 rr(3276523);int cases=0;
- for(int n:{2,3,4,6,8})for(int t=0;t<12000;++t){
+ for(int n:{2,3,4,6,8,10})for(int t=0;t<12000;++t){
   poly A(n);for(int&x:A.a)x=rr()&XYZ_FIELD_MASK;A[0]=1+rr()%XYZ_FIELD_MASK;
   int m=int(rr()%(2*n+1))-n;
   auto a=accepted(tool::RFuncReconstructSmall(A,n,m),n,m);

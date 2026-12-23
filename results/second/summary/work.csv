@@ -1,0 +1,6 @@
+cohort,runs,attempts,resolved,item_stops,step_stops
+double,25,25,25,0,0
+fixed500,75,201,75,0,0
+half,25,50,25,0,0
+known,75,75,75,0,0
+synthetic,270,282,270,0,0

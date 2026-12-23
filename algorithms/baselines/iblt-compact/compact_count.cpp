@@ -35,7 +35,7 @@ struct Reader {
 }
 
 // Compact-count-v1: each 128-cell block stores its signed minimum (32 bits),
-// offset width (6 bits), then count offsets. Key/checksum widths stay 30/32.
+// offset width (6 bits), then count offsets. Keys use 30 bits. Checks use 32 bits by default.
 // M, placement and block size are shared protocol parameters, as in baseline.
 std::vector<uint8_t> IBLT::serialize_compact(uint64_t* logical_bits) const {
     if (valueSize!=0) throw std::runtime_error("compact set-only wire");
@@ -43,7 +43,7 @@ std::vector<uint8_t> IBLT::serialize_compact(uint64_t* logical_bits) const {
     w.bytes.reserve((hashTable.size()*87+7)/8);
     for (const auto& e:hashTable) {
         if (e.keySum>=(uint64_t(1)<<30)) throw std::runtime_error("key exceeds 30 bits");
-        w.put(e.keySum,30); w.put(e.keyCheck,32);
+        w.put(e.keySum,30); w.put(e.keyCheck,compact_bits());
     }
     for (size_t first=0;first<hashTable.size();first+=128) {
         const size_t end=std::min(first+128,hashTable.size());
@@ -65,7 +65,7 @@ void IBLT::deserialize_compact(const std::vector<uint8_t>& bytes) {
     if (valueSize!=0) throw std::runtime_error("compact set-only wire");
     compact_wire::Reader r{bytes};
     for (auto& e:hashTable) {
-        e.keySum=r.get(30); e.keyCheck=uint32_t(r.get(32)); e.valueSum.clear();
+        e.keySum=r.get(30); e.keyCheck=uint32_t(r.get(compact_bits())); e.valueSum.clear();
     }
     for (size_t first=0;first<hashTable.size();first+=128) {
         uint64_t encoded=r.get(32);

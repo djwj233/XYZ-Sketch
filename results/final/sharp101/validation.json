@@ -1,0 +1,10 @@
+{
+  "jobs": 101,
+  "process_failures": 0,
+  "expected_timeouts": 0,
+  "reference_mismatches": 0,
+  "validation_failures": 0,
+  "smoke": false,
+  "formal_results": true,
+  "threshold_groups": 2
+}

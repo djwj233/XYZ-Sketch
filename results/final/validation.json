@@ -1,0 +1,10 @@
+{
+  "main_points": 27,
+  "main_first_attempts": 810,
+  "main_retries": 40,
+  "main_resolved": 810,
+  "recovery_decodes": 98450,
+  "wrong_outputs": 0,
+  "snapshot_method_policy_cases": 300,
+  "snapshot_resolved": 300
+}

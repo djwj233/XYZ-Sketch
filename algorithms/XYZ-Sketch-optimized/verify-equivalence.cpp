@@ -2,7 +2,7 @@
 #include "src/XYZSketch.h"
 int main(){
  std::mt19937 rr(28163243);int cases=0,successes=0;
- for(int ell:{2,3,4,6,8,12,20})for(int mode=0;mode<2;++mode){
+ for(int ell:{2,3,4,6,8,10,12,20})for(int mode=0;mode<2;++mode){
   l=ell;k=mode?3:2;M=137;Hashing::SetHashMode(mode?Hashing::NAIVE:Hashing::CIRCULAR);Hashing::SetCircularA(.7243668166820519);Hashing::SetDedupHashes(true);Hashing::HashingInit(3);
   XYZSketch sketch;sketch.init();
   for(int t=0;t<600;++t){

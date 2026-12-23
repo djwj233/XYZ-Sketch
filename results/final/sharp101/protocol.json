@@ -1,0 +1,11 @@
+{
+  "campaign": "optimized-sharp",
+  "smoke": false,
+  "jobs": 101,
+  "cpu": 2,
+  "workers": 2,
+  "memory_limit_bytes": 85899345920,
+  "input_generation_and_truth_check_outside_timing": true,
+  "job_file_sha256": "6b89440e04924bd4cdffd2821574f031c87f236291f24e3abf93c618bf8e4cf3",
+  "timing_policy": "one worker per pinned core; use workers=1 for reported timing"
+}

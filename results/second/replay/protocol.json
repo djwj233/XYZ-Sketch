@@ -1,0 +1,22 @@
+{
+  "executable": "8f5d53067ae8b0ff062b7e4accbf6e9c67d1cf0fdf272c01a45b4bec54c63d54",
+  "prep": "46bff58ed35dfc33a15f571292a586daea37046ce9f5bbaecb9415e7f52e55a0",
+  "cpus": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "script": "9ac44edbfd22402337ae474ecd8fa42d07d6e08b6c1b52520b2748059e48b7e9",
+  "helper": "78c707bfbd067f4fddb41b5fe79a789bac573543dd7f345fffa9de43a2c2231f",
+  "inputs": "d160697f834fbf6aaf7968e576d50b79d88b9777d3e8ec932ef17f4ae1d37592",
+  "policy": "known synthetic or full-prefix bound d, estimated snapshots use M*ell"
+}

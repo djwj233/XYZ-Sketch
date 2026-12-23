@@ -1,0 +1,4 @@
+method,cells,data_bits,checksum_bits,count_bits,padding_bits
+external_iblt,130500,3915000,4176000,952439.1999999993,4.0
+iblt_sc,112000,3360000,3584000,825621.2000000002,6.0
+xyz,18000,3240000,0,72000.0,0.0

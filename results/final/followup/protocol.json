@@ -1,0 +1,47 @@
+{
+  "protocol": "93e4dd563768a731a5f11ab7b648925f5f123ec4c58ea428a5699927cd35013a",
+  "script": "4fc15ac627cbd2912c27db24a8e56814fe4b618addb2e6e3deeb3179db22a27a",
+  "inputs": "d160697f834fbf6aaf7968e576d50b79d88b9777d3e8ec932ef17f4ae1d37592",
+  "d": 1000000,
+  "profile": {
+    "external_iblt": [
+      865000,
+      4,
+      0,
+      0
+    ],
+    "iblt_sc": [
+      1070000,
+      5,
+      51,
+      0
+    ],
+    "xyz": [
+      176000,
+      2,
+      21,
+      0.7243668166820519
+    ]
+  },
+  "fresh_trials": 100,
+  "cpus": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "executables": {
+    "xyz": "957fcc28ff05f67e82f406cc659c6e199fe78227ce7197b23f75007df01c629c",
+    "iblt-compact": "32faa622519accf4f6e29fdeaf8af2d3a834425bc89e3a3cc9d2a52d876a7a3c",
+    "paired-recovery": "64f3cc4cd9b1f487ea342c2e7e1ad88177b77eada61b1b9ad44185c6c2986985",
+    "dataset": "0bda3aa6b8ba6287a8dcd4729946e354f3e16c59e53a90818e2b7321df9f837a"
+  }
+}

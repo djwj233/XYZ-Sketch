@@ -1,0 +1,73 @@
+{
+  "configs": [
+    {
+      "mode": "iid",
+      "d": 10000,
+      "M": 2052,
+      "a": 0.0,
+      "z": 0,
+      "successes": 97,
+      "trials": 100,
+      "set_size_A": 10000000
+    },
+    {
+      "mode": "naive",
+      "d": 10000,
+      "M": 2052,
+      "a": 0.0,
+      "z": 11,
+      "successes": 98,
+      "trials": 100,
+      "set_size_A": 10000000
+    },
+    {
+      "mode": "circular",
+      "d": 10000,
+      "M": 1895,
+      "a": 0.7243668166820519,
+      "z": 5,
+      "successes": 97,
+      "trials": 100,
+      "set_size_A": 10000000
+    },
+    {
+      "mode": "iid",
+      "d": 100000,
+      "M": 20348,
+      "a": 0.0,
+      "z": 0,
+      "successes": 100,
+      "trials": 100,
+      "set_size_A": 200000
+    },
+    {
+      "mode": "naive",
+      "d": 100000,
+      "M": 18653,
+      "a": 0.0,
+      "z": 24,
+      "successes": 99,
+      "trials": 100,
+      "set_size_A": 200000
+    },
+    {
+      "mode": "circular",
+      "d": 100000,
+      "M": 17968,
+      "a": 0.7243668166820519,
+      "z": 10,
+      "successes": 99,
+      "trials": 100,
+      "set_size_A": 200000
+    }
+  ],
+  "target": 0.9,
+  "rule": "least archived payload with pointwise Wilson 95% lower endpoint >= 0.90",
+  "validation": "100 new-to-selection full pairs per d, shared across placements",
+  "order": "balanced_order, seed=223000+d, trial ID within scale",
+  "timing": "validation only",
+  "cpu": 0,
+  "workers": 12,
+  "binary": "8f5d53067ae8b0ff062b7e4accbf6e9c67d1cf0fdf272c01a45b4bec54c63d54",
+  "inputs": "44d44ef40dc089a03cd94cb785d6a8cdefa0f8cdad81dde408edda649ce23693"
+}

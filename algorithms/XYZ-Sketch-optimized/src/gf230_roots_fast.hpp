@@ -99,6 +99,8 @@ void XYZTraceMod(const std::vector<typename F::Elem>& mod,
   case 7:return XYZSmallTraceMod<6>(mod,out,param,field);
   case 8:return XYZSmallTraceMod<7>(mod,out,param,field);
   case 9:return XYZSmallTraceMod<8>(mod,out,param,field);
+  case 10:return XYZSmallTraceMod<9>(mod,out,param,field);
+  case 11:return XYZSmallTraceMod<10>(mod,out,param,field);
   default:return TraceMod(mod,out,param,field);
  }
 }

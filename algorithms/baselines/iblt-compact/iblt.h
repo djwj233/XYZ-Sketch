@@ -1,6 +1,7 @@
 #ifndef IBLT_H
 #define IBLT_H
 
+#include <cstddef>
 #include <inttypes.h>
 #include <set>
 #include <vector>
@@ -42,14 +43,30 @@ public:
     // not k is in the table.
     bool get(uint64_t k, std::vector<uint8_t>& result) const;
 
+    // The wire width is agreed out of band, just like degree and cell count.
+#ifndef IBLT_SC_BITS
+#define IBLT_SC_BITS 32
+#endif
+    static constexpr unsigned sc_bits = IBLT_SC_BITS;
+    static_assert(sc_bits == 32 || sc_bits == 16 || sc_bits == 12 || sc_bits == 8);
+    unsigned compact_bits() const { return standardSC ? sc_bits : 32; }
+    struct Work {
+        uint64_t visits = 0, peeled = 0, queue_bytes = 0;
+        bool stopped = false;
+    };
     // Adds entries to the given sets:
     //  positive is all entries that were inserted
     //  negative is all entreis that were erased but never added (or
     //   if the IBLT = A-B, all entries in B that are not in A)
     // Returns true if all entries could be decoded, false otherwise.
     bool listEntries(std::set<std::pair<uint64_t,std::vector<uint8_t> > >& positive,
-        std::set<std::pair<uint64_t,std::vector<uint8_t> > >& negative) const;
+        std::set<std::pair<uint64_t,std::vector<uint8_t> > >& negative,
+        bool queue = false, uint64_t limit = UINT64_MAX, Work* stats = nullptr) const;
 
+
+    // Output-container control for the key-only compact baseline.
+    bool listKeys(std::vector<uint32_t>& positive, std::vector<uint32_t>& negative,
+                  bool queue, uint64_t limit, Work* stats) const;
 
     // Subtract two IBLTs
     IBLT operator-(const IBLT& other) const;
@@ -67,6 +84,7 @@ public:
     std::string DumpTable() const;
 
 private:
+    template<class Emit> bool listImpl(Emit emit, bool queue, uint64_t limit, Work* stats) const;
     void _insert(int plusOrMinus, uint64_t k, const std::vector<uint8_t> v);
 
     bool standardSC = false;
@@ -83,7 +101,7 @@ private:
         uint32_t keyCheck;
         std::vector<uint8_t> valueSum;
 
-        bool isPure() const;
+        bool isPure(unsigned bits = 32) const;
         bool empty() const;
         void addValue(const std::vector<uint8_t> v);
     };

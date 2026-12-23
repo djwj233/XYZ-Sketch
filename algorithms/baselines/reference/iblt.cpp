@@ -160,6 +160,10 @@ void IBLT::_insert(int plusOrMinus, uint64_t k, const std::vector<uint8_t> v)
     }
 
     std::vector<uint8_t> kvec = ToVec(k);
+#ifndef IBLT_REPEATED_CHECKSUM
+    // The checksum depends only on the key, including during reverse peeling.
+    const uint32_t check = MurmurHash3(N_HASHCHECK, kvec);
+#endif
 
     size_t bucketsPerHash = hashTable.size()/N_HASH;
     for (size_t i = 0; i < N_HASH; i++) {
@@ -169,7 +173,11 @@ void IBLT::_insert(int plusOrMinus, uint64_t k, const std::vector<uint8_t> v)
         IBLT::HashTableEntry& entry = hashTable.at(startEntry + (h%bucketsPerHash));
         entry.count += plusOrMinus;
         entry.keySum ^= k;
+#ifdef IBLT_REPEATED_CHECKSUM
         entry.keyCheck ^= MurmurHash3(N_HASHCHECK, kvec);
+#else
+        entry.keyCheck ^= check;
+#endif
         if (entry.empty()) {
             entry.valueSum.clear();
         }

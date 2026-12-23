@@ -1,0 +1,2356 @@
+{
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/0.bin": {
+    "sha256": "2f12f060ebade5c295841f44f149a2afa867f17636ad1610eefaf2f599bb3864",
+    "seeds": {
+      "alice_order": 10252556490873345850,
+      "bob_order": 9536903069365352201,
+      "identity": 12926725509606536769
+    },
+    "d": 10000,
+    "trial": 0,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/1.bin": {
+    "sha256": "efe6d1b486ec6b9920b8f334dc1f1f6d25c1b1573d55dd02b3367f3aafb09713",
+    "seeds": {
+      "alice_order": 4587292706918502321,
+      "bob_order": 7402855095069000781,
+      "identity": 2173543370031710832
+    },
+    "d": 10000,
+    "trial": 1,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/10.bin": {
+    "sha256": "f1051e7d90034c35a54318514f5fc38826765f92784b2c101b86c8a236ac977b",
+    "seeds": {
+      "alice_order": 121637080828656552,
+      "bob_order": 13515060026988705563,
+      "identity": 12811776278685843498
+    },
+    "d": 10000,
+    "trial": 10,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/11.bin": {
+    "sha256": "24ea2a74d328bcf76e87ceff9dcb3162d8e03345b81678c85d21ac102950d67f",
+    "seeds": {
+      "alice_order": 15696465503269502681,
+      "bob_order": 12940365595543036986,
+      "identity": 17867244764813662626
+    },
+    "d": 10000,
+    "trial": 11,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/12.bin": {
+    "sha256": "4e9eee77f09ad35427a3a73eff8707faf0d3ea26ba1b387e22f6f9928a8c792d",
+    "seeds": {
+      "alice_order": 2937821186009707319,
+      "bob_order": 4068047802105307686,
+      "identity": 9986044160831282678
+    },
+    "d": 10000,
+    "trial": 12,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/13.bin": {
+    "sha256": "1e04e81066570ea1de468478480ab6d07c65c232255a668b68ab4a00039ab6fd",
+    "seeds": {
+      "alice_order": 15659980589154902346,
+      "bob_order": 12039069263783637026,
+      "identity": 10918056320585575323
+    },
+    "d": 10000,
+    "trial": 13,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/14.bin": {
+    "sha256": "f0211891cd8fe62ad715301feea54c509406aed9fc0319ce6a521a07b2d55bdd",
+    "seeds": {
+      "alice_order": 17527632553793046846,
+      "bob_order": 5418950987481686260,
+      "identity": 41044349520656694
+    },
+    "d": 10000,
+    "trial": 14,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/15.bin": {
+    "sha256": "ea444ff05263591d300444a340b5642bb7bc7c6aad6142013b31773b462d3d46",
+    "seeds": {
+      "alice_order": 9780718043969492004,
+      "bob_order": 3129968714325820485,
+      "identity": 9574287103240523577
+    },
+    "d": 10000,
+    "trial": 15,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/16.bin": {
+    "sha256": "c8e4a281c9d22c4d571c868a6bacb1034b44fc310f24b33d1f75281e1f440567",
+    "seeds": {
+      "alice_order": 7887756532110297539,
+      "bob_order": 8096695732390797545,
+      "identity": 11011927945986258988
+    },
+    "d": 10000,
+    "trial": 16,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/17.bin": {
+    "sha256": "bf3f393d4f7b6cde2b964349261f8b93656581b85223be4e1670376a75dea9e2",
+    "seeds": {
+      "alice_order": 5246572185013081568,
+      "bob_order": 14303312933299951576,
+      "identity": 14025376130639272587
+    },
+    "d": 10000,
+    "trial": 17,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/18.bin": {
+    "sha256": "0774ae14e8746e0bb52f8f15bdb94d84fac98a0c43aa01056d8b8f536da7ba25",
+    "seeds": {
+      "alice_order": 10654186489525687966,
+      "bob_order": 11322067271895774380,
+      "identity": 5804902067037170137
+    },
+    "d": 10000,
+    "trial": 18,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/19.bin": {
+    "sha256": "5810ffc18695f5eb723566c6c4cbcabae24409eb08e32da98f77c895cbf0d963",
+    "seeds": {
+      "alice_order": 15353128356920146722,
+      "bob_order": 10412040302373536350,
+      "identity": 14604601491939107097
+    },
+    "d": 10000,
+    "trial": 19,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/2.bin": {
+    "sha256": "44f09f1db610ee302064e9c6acd8ae7c65808c45e952c83cb7b917017b2748c6",
+    "seeds": {
+      "alice_order": 2016444178796439251,
+      "bob_order": 10125105635374200801,
+      "identity": 1062200410231529861
+    },
+    "d": 10000,
+    "trial": 2,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/20.bin": {
+    "sha256": "0de0a63ceed40f8ce718efa2953e8cf8ea0379396e834e5065fac68c0216ad2b",
+    "seeds": {
+      "alice_order": 923438006306273839,
+      "bob_order": 11380096987232712513,
+      "identity": 6199738409236320314
+    },
+    "d": 10000,
+    "trial": 20,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/21.bin": {
+    "sha256": "fe5d2307a26d1d450e0aea7416d5440d8d0631641c7245f7a9578d8f993a3c62",
+    "seeds": {
+      "alice_order": 9881422988515041873,
+      "bob_order": 14999629294781023964,
+      "identity": 9403768087592049245
+    },
+    "d": 10000,
+    "trial": 21,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/22.bin": {
+    "sha256": "6b3cce87aa4cbf7184a79352c3c4c9a0db5b0ca351bdab094ffe7042105e22ba",
+    "seeds": {
+      "alice_order": 14990151939506251548,
+      "bob_order": 11798077113977490080,
+      "identity": 3197414238196814192
+    },
+    "d": 10000,
+    "trial": 22,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/23.bin": {
+    "sha256": "e468aa5e973eda1072cc7c36bd01417eb4954e379a39f7ba3c995d8bd108047f",
+    "seeds": {
+      "alice_order": 9050082070727558445,
+      "bob_order": 11509914964371093484,
+      "identity": 6726790354068407071
+    },
+    "d": 10000,
+    "trial": 23,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/24.bin": {
+    "sha256": "cd1a34d0886b090f43052d9183c23c8062d428e6b117728573138d738e49372e",
+    "seeds": {
+      "alice_order": 503629628355432620,
+      "bob_order": 729474060945176386,
+      "identity": 15442914472280913612
+    },
+    "d": 10000,
+    "trial": 24,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/25.bin": {
+    "sha256": "f8ae8e9fea7e1f0964f537ba6d72984c3bc28f6e6221720da97a4e1d9b8aa3b8",
+    "seeds": {
+      "alice_order": 17840425377956006623,
+      "bob_order": 10700029509085442806,
+      "identity": 5908142381379897097
+    },
+    "d": 10000,
+    "trial": 25,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/26.bin": {
+    "sha256": "5293d0808f0f82288f87e92cf328c7ff50d0776290d8ecc9aaf906e1cb4bc779",
+    "seeds": {
+      "alice_order": 13526309483979016546,
+      "bob_order": 11239330104425016877,
+      "identity": 10265748006569939966
+    },
+    "d": 10000,
+    "trial": 26,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/27.bin": {
+    "sha256": "c3f3f4a9250df76d767afbb4563c4265f74dd02d168908a3342098162b1c0358",
+    "seeds": {
+      "alice_order": 10664126687215070843,
+      "bob_order": 13606830011738962604,
+      "identity": 12662269341937609909
+    },
+    "d": 10000,
+    "trial": 27,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/28.bin": {
+    "sha256": "ade98bcade733eba0b2876b70d730064e9a950da2c1ad7a5abc502d0f7884030",
+    "seeds": {
+      "alice_order": 4933176097877694506,
+      "bob_order": 16104431324390339388,
+      "identity": 8171950521239051978
+    },
+    "d": 10000,
+    "trial": 28,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/29.bin": {
+    "sha256": "f3b631af8c023aa81370762942d9e08e4b23df8e8f0d10585cb76903155a5f00",
+    "seeds": {
+      "alice_order": 9939826083810895401,
+      "bob_order": 12425300047940796143,
+      "identity": 9622915971848210393
+    },
+    "d": 10000,
+    "trial": 29,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/3.bin": {
+    "sha256": "8c5c24ec646ec1b1bfbdcc1e15dbe2a5ef3dfafa378a73c243794922540605de",
+    "seeds": {
+      "alice_order": 5564768093493903881,
+      "bob_order": 10715810147542345077,
+      "identity": 452005916682262163
+    },
+    "d": 10000,
+    "trial": 3,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/30.bin": {
+    "sha256": "4a82eb79f5d82fed9be9f1cf85e4469f2cc0f583e5bbe6f02a8615b2ac016d30",
+    "seeds": {
+      "alice_order": 3748078744561456311,
+      "bob_order": 1071840526617971447,
+      "identity": 14393876770281033126
+    },
+    "d": 10000,
+    "trial": 30,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/31.bin": {
+    "sha256": "33e197e84605bbc017b60c8d15df1c855eee129ade7c6abc6fbef4061b31680f",
+    "seeds": {
+      "alice_order": 10396344704682606282,
+      "bob_order": 11073342059600357019,
+      "identity": 14553639196105810460
+    },
+    "d": 10000,
+    "trial": 31,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/32.bin": {
+    "sha256": "8ff6d82dd0d82f13c337d5524387653995f75c2f6f0d76faf6b71598dddc71ef",
+    "seeds": {
+      "alice_order": 12558027617652184942,
+      "bob_order": 3439440832000630115,
+      "identity": 13099031949333817306
+    },
+    "d": 10000,
+    "trial": 32,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/33.bin": {
+    "sha256": "c53d702774c60329dd90da9edf0da8a5864ff9736ad6ea74e4975ebb5db26111",
+    "seeds": {
+      "alice_order": 17646518056406468442,
+      "bob_order": 14424803481850708242,
+      "identity": 3144618182842423328
+    },
+    "d": 10000,
+    "trial": 33,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/34.bin": {
+    "sha256": "3068603f1562fbb18df6b4a07b74eab42401d5b93c1e2e3ba0cedca9fce7f6d3",
+    "seeds": {
+      "alice_order": 14107896052979264190,
+      "bob_order": 2809459388474812042,
+      "identity": 6240753883241103033
+    },
+    "d": 10000,
+    "trial": 34,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/35.bin": {
+    "sha256": "dbad792591edfd2bfe0be5ddc71d5fd9040b6ddd71bd5ce6c2e55938ef171888",
+    "seeds": {
+      "alice_order": 4477817482422364512,
+      "bob_order": 7577683258347515560,
+      "identity": 15171926818551927876
+    },
+    "d": 10000,
+    "trial": 35,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/36.bin": {
+    "sha256": "4b7ffb5a156d1525078b33e4332083839759ae8b1d066d5325e716d284c66308",
+    "seeds": {
+      "alice_order": 12799522111658926325,
+      "bob_order": 13438023399174110723,
+      "identity": 16228800627035459937
+    },
+    "d": 10000,
+    "trial": 36,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/37.bin": {
+    "sha256": "ec79141bb8b6ec14af9b8389d6068228ab1979df7175d7657f849be763c11488",
+    "seeds": {
+      "alice_order": 7226606981708325892,
+      "bob_order": 8144960537030567754,
+      "identity": 4375915512051165482
+    },
+    "d": 10000,
+    "trial": 37,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/38.bin": {
+    "sha256": "01eb2a37de0d57296f29d5f937f092638bc6cd6d87e79011d45fffeb833706e7",
+    "seeds": {
+      "alice_order": 8309295898762075061,
+      "bob_order": 9607922304698387437,
+      "identity": 12320172860161463266
+    },
+    "d": 10000,
+    "trial": 38,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/39.bin": {
+    "sha256": "4cbd8921104fde565a192c3eb6b9c5ad4a62238bbbfe5e6234bdb48a99803012",
+    "seeds": {
+      "alice_order": 15819287867585653819,
+      "bob_order": 15136915084911812086,
+      "identity": 11756065838288640976
+    },
+    "d": 10000,
+    "trial": 39,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/4.bin": {
+    "sha256": "3671096f93e69ce0273d94ee2c6233fc579ef87aeb4d974f68944261a9f88679",
+    "seeds": {
+      "alice_order": 5175308821287165054,
+      "bob_order": 9377959267972861740,
+      "identity": 3012105269248466045
+    },
+    "d": 10000,
+    "trial": 4,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/40.bin": {
+    "sha256": "a811a522d8a6c7a15fafceccba0d93f4bccf49342e5fa6b314d43e5eab531372",
+    "seeds": {
+      "alice_order": 14878993436051918580,
+      "bob_order": 1675030643974383607,
+      "identity": 17848677152259591297
+    },
+    "d": 10000,
+    "trial": 40,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/41.bin": {
+    "sha256": "3473663802e5ccd84f326fea34478106ddc48321329cbf2fe293ca6029d1a865",
+    "seeds": {
+      "alice_order": 6289385681534972594,
+      "bob_order": 7408221241372082123,
+      "identity": 5231859197446220021
+    },
+    "d": 10000,
+    "trial": 41,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/42.bin": {
+    "sha256": "965ea64f0c2174e2c7d789549f8fb741fdbfaf9f652642f840f8e17b90fddffa",
+    "seeds": {
+      "alice_order": 10261159833134856866,
+      "bob_order": 12011551342744025004,
+      "identity": 3700843618603325865
+    },
+    "d": 10000,
+    "trial": 42,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/43.bin": {
+    "sha256": "19ed224d02eea207feb30745baac23d0e355d3044948684103f71d1858697113",
+    "seeds": {
+      "alice_order": 4487588877748223427,
+      "bob_order": 12450689222511667924,
+      "identity": 16690071477214592352
+    },
+    "d": 10000,
+    "trial": 43,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/44.bin": {
+    "sha256": "39d843ad3c985150d754745fadb1e3fbc6316b98d9b16767842244b2c23ab291",
+    "seeds": {
+      "alice_order": 3080561237991857472,
+      "bob_order": 2739395253707591283,
+      "identity": 15401830596706638195
+    },
+    "d": 10000,
+    "trial": 44,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/45.bin": {
+    "sha256": "05da652bc505e7aea464c30c7cf89cfe9a03c777b08ccc62724e60cf4d053353",
+    "seeds": {
+      "alice_order": 15673831870935176202,
+      "bob_order": 3807566851894985478,
+      "identity": 3966376282342429166
+    },
+    "d": 10000,
+    "trial": 45,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/46.bin": {
+    "sha256": "b08bf20f92085e7a3dfe0c1ff17e231c3f02a86dc8f81c69e02721b6ead85f2c",
+    "seeds": {
+      "alice_order": 2860769168332977713,
+      "bob_order": 5037533096565946869,
+      "identity": 9069707803972374431
+    },
+    "d": 10000,
+    "trial": 46,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/47.bin": {
+    "sha256": "2f0d852091e6647bf92f9dd72e92680d6725cf718daeb44af2c4fb124291946a",
+    "seeds": {
+      "alice_order": 17307021065794778336,
+      "bob_order": 9223376293453375093,
+      "identity": 17533913312143569512
+    },
+    "d": 10000,
+    "trial": 47,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/48.bin": {
+    "sha256": "845041b2ec4b28fc0b3cfac1c6d3e2dbad6717df587b8e806e3590e8027e1877",
+    "seeds": {
+      "alice_order": 12333622746697008609,
+      "bob_order": 16536094571670511717,
+      "identity": 12863301899147438023
+    },
+    "d": 10000,
+    "trial": 48,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/49.bin": {
+    "sha256": "1e224179b75f32a18f9cf12568f71d17e180436a57a176bca46dc2f8d0f1ed91",
+    "seeds": {
+      "alice_order": 2870730193726147294,
+      "bob_order": 9454472699437288298,
+      "identity": 16001421214721942205
+    },
+    "d": 10000,
+    "trial": 49,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/5.bin": {
+    "sha256": "1e3f49dadaaaf7a8accbdb34c76f2e145a6cda8f635149c570d8666bd5671286",
+    "seeds": {
+      "alice_order": 16864895308562356278,
+      "bob_order": 12271214847899155864,
+      "identity": 8173399098434881544
+    },
+    "d": 10000,
+    "trial": 5,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/50.bin": {
+    "sha256": "badcc421acf43f04604cf58216d72ba983cab2f61779339cebe5af6dbdfb685f",
+    "seeds": {
+      "alice_order": 9518682983025493840,
+      "bob_order": 8954399446515595173,
+      "identity": 17709244190158055371
+    },
+    "d": 10000,
+    "trial": 50,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/51.bin": {
+    "sha256": "0c312349d0d882f69ac5c04805c3eaf93f32e236fc59b772770b7342b75ed308",
+    "seeds": {
+      "alice_order": 8760178063928403535,
+      "bob_order": 16208820766670301888,
+      "identity": 11561884683299496633
+    },
+    "d": 10000,
+    "trial": 51,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/52.bin": {
+    "sha256": "fd2b9e43b05c11b263d0e0ea864248db5da493f8be67e7e53c992b8d291452ae",
+    "seeds": {
+      "alice_order": 8335747115896520051,
+      "bob_order": 3494588313879329028,
+      "identity": 14086597957347071217
+    },
+    "d": 10000,
+    "trial": 52,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/53.bin": {
+    "sha256": "78de1509015d0ac4b7f9bcdb00ddd91f7b0c1e6aba5273853ce2f65f09a02ce8",
+    "seeds": {
+      "alice_order": 12220815365632756880,
+      "bob_order": 10894054683016737673,
+      "identity": 14836584025873247019
+    },
+    "d": 10000,
+    "trial": 53,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/54.bin": {
+    "sha256": "11af220453c72e27e510ede107f35d039b81868241cfd870a7402ac7546aeccf",
+    "seeds": {
+      "alice_order": 11584937803805754268,
+      "bob_order": 5788979111767235028,
+      "identity": 8826392198530406876
+    },
+    "d": 10000,
+    "trial": 54,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/55.bin": {
+    "sha256": "550106a2583474a894467241332e31aa1bb46940da0f839aeb9683bd0e36dcfa",
+    "seeds": {
+      "alice_order": 11893315926408777053,
+      "bob_order": 6992071521006009374,
+      "identity": 7515589612541394437
+    },
+    "d": 10000,
+    "trial": 55,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/56.bin": {
+    "sha256": "83cc73542d88eaf015c653c9d97bfcae8f6ea3028dd81b2c002e601a1499d3f6",
+    "seeds": {
+      "alice_order": 10078403624368059570,
+      "bob_order": 4561444417120944937,
+      "identity": 2686558928899644242
+    },
+    "d": 10000,
+    "trial": 56,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/57.bin": {
+    "sha256": "5f7de3857955ddadb3f4237da8557eab95b082b47262e6640fe1ab3ef0682764",
+    "seeds": {
+      "alice_order": 12326255486031973474,
+      "bob_order": 9901425540427012895,
+      "identity": 2633329989969824090
+    },
+    "d": 10000,
+    "trial": 57,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/58.bin": {
+    "sha256": "97fd1122ac11627c55a21bf1e421f66723c0566d8c1c509611daa576c683a5ac",
+    "seeds": {
+      "alice_order": 8555476401009559225,
+      "bob_order": 8024282257704481000,
+      "identity": 10617875712000761306
+    },
+    "d": 10000,
+    "trial": 58,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/59.bin": {
+    "sha256": "91af71ba98cbc84cb672fd88382c1d7e10c7999687cc8a4f2d06f3718ca91e67",
+    "seeds": {
+      "alice_order": 14524228516185747335,
+      "bob_order": 5480386464177517369,
+      "identity": 2488393991808275379
+    },
+    "d": 10000,
+    "trial": 59,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/6.bin": {
+    "sha256": "7e8e36f79d708c79cb7abee944daf50ecb90b5ad097b53a8f46ac58a2c88224d",
+    "seeds": {
+      "alice_order": 13284775327846885603,
+      "bob_order": 622215686312917195,
+      "identity": 8780386455215723371
+    },
+    "d": 10000,
+    "trial": 6,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/60.bin": {
+    "sha256": "8a8204f5f8143cd3605307a915c94fe90b69cf469b8f711ebed0fe16cdf34b05",
+    "seeds": {
+      "alice_order": 9662568631655106347,
+      "bob_order": 13286074485266449052,
+      "identity": 5974239018644640031
+    },
+    "d": 10000,
+    "trial": 60,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/61.bin": {
+    "sha256": "b1abcddcefbb498fc3d4be94e8da4a783383666eb6fe02ca637e5c7569fac348",
+    "seeds": {
+      "alice_order": 5506054753087433089,
+      "bob_order": 607871750696496497,
+      "identity": 5213701021447788738
+    },
+    "d": 10000,
+    "trial": 61,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/62.bin": {
+    "sha256": "985c57871cc0f6ebb5a5cc9aadf34cba1cc488eb7a9557bd7d128792e181d17a",
+    "seeds": {
+      "alice_order": 12915516180045045905,
+      "bob_order": 15078636429606194605,
+      "identity": 11077400454483814776
+    },
+    "d": 10000,
+    "trial": 62,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/63.bin": {
+    "sha256": "5b0633baae891fb6f4a3953592d74aaf4b4e3f4469e397e2beb08fc9211533a7",
+    "seeds": {
+      "alice_order": 9848119744416330859,
+      "bob_order": 1495043765530473056,
+      "identity": 9799926888463188173
+    },
+    "d": 10000,
+    "trial": 63,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/64.bin": {
+    "sha256": "6d14026324829f4f2eaabc69c7dc8debfa73e3a38f9738c072f815da67cad5cc",
+    "seeds": {
+      "alice_order": 6545189779383069079,
+      "bob_order": 2041836059695078444,
+      "identity": 11045820609834159174
+    },
+    "d": 10000,
+    "trial": 64,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/65.bin": {
+    "sha256": "b760ce9fab5a6358be43cec3e1142fc312e116562f641710a4c3030a6b20f5ae",
+    "seeds": {
+      "alice_order": 5633944888003044099,
+      "bob_order": 6081688429615077122,
+      "identity": 10857495449189029597
+    },
+    "d": 10000,
+    "trial": 65,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/66.bin": {
+    "sha256": "75ca8f92cbcbefb3a828dc7a3e2b0beae46acb4181aaf9442f7a728050992fb5",
+    "seeds": {
+      "alice_order": 9419797642925443504,
+      "bob_order": 15985472454622168863,
+      "identity": 10547760787892020292
+    },
+    "d": 10000,
+    "trial": 66,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/67.bin": {
+    "sha256": "ac43974d2a7bfa72d0d58e75bd6a2cd116e423349889fbd763f7631b74804e4c",
+    "seeds": {
+      "alice_order": 9745619998287187659,
+      "bob_order": 4738254300483036752,
+      "identity": 4317017383005156500
+    },
+    "d": 10000,
+    "trial": 67,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/68.bin": {
+    "sha256": "e859607a7daf90572b1a3d251409957944ccf343c5241bad9b1a0269068a45b2",
+    "seeds": {
+      "alice_order": 1242312075047497308,
+      "bob_order": 15601636429212580282,
+      "identity": 13881825221616657691
+    },
+    "d": 10000,
+    "trial": 68,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/69.bin": {
+    "sha256": "08b66af1990291e617dbdd5f917140cd27415f90fd3993bc417cc43612232f8d",
+    "seeds": {
+      "alice_order": 12390954359290192053,
+      "bob_order": 18312653864532026239,
+      "identity": 1049482098712330605
+    },
+    "d": 10000,
+    "trial": 69,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/7.bin": {
+    "sha256": "8887ddcdc09ff50797b6ca991140765b93779d1adb9382f3cc38feae7b300179",
+    "seeds": {
+      "alice_order": 675709114791107764,
+      "bob_order": 14844568872085937286,
+      "identity": 4545568813813773580
+    },
+    "d": 10000,
+    "trial": 7,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/70.bin": {
+    "sha256": "7edf903752657e9a8fb2ed63a13d441501c368aa36737ab6afd4403aa44fcf73",
+    "seeds": {
+      "alice_order": 13352491936826062161,
+      "bob_order": 13824552728583764396,
+      "identity": 15148035383476633766
+    },
+    "d": 10000,
+    "trial": 70,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/71.bin": {
+    "sha256": "599049e0ce4c38c2dcc4eae378af628ea668473ac4a1e5e333898addd9266855",
+    "seeds": {
+      "alice_order": 3813028340093186965,
+      "bob_order": 7114257122728747129,
+      "identity": 9530538399707492338
+    },
+    "d": 10000,
+    "trial": 71,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/72.bin": {
+    "sha256": "acef986dfce1188511d1ef6070991435c769894f99994bd0b761de02e58e1feb",
+    "seeds": {
+      "alice_order": 16132194999603147571,
+      "bob_order": 10122989022387659480,
+      "identity": 14600321778023454854
+    },
+    "d": 10000,
+    "trial": 72,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/73.bin": {
+    "sha256": "a7a86accabf2283012ec89bd22675ebb99c83fc1e65af5f95d23d35d2c02fdd8",
+    "seeds": {
+      "alice_order": 7526048375109721507,
+      "bob_order": 4143782519093718694,
+      "identity": 3897126725191530137
+    },
+    "d": 10000,
+    "trial": 73,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/74.bin": {
+    "sha256": "041b700bc05792f97e222adcf4605465f2060af0279b8c8d5f128bfd52ac14ec",
+    "seeds": {
+      "alice_order": 5003320246993371669,
+      "bob_order": 3892361836009714861,
+      "identity": 18063642211218875928
+    },
+    "d": 10000,
+    "trial": 74,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/75.bin": {
+    "sha256": "d41beb346c7ef2e4a5f3bf36ab5a78ba78f5631c1f2eb93845b2c62a9d2f444d",
+    "seeds": {
+      "alice_order": 2390680330087741562,
+      "bob_order": 4249405562201030742,
+      "identity": 16913957867737837253
+    },
+    "d": 10000,
+    "trial": 75,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/76.bin": {
+    "sha256": "d2244f4adda03e0b1e9862cbfa4c3f68c4816f083d1f4f087195bfb6fc7d4dc8",
+    "seeds": {
+      "alice_order": 5924377918429485888,
+      "bob_order": 15764272104012063943,
+      "identity": 11451342121299353644
+    },
+    "d": 10000,
+    "trial": 76,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/77.bin": {
+    "sha256": "dae1d6465cbd0acecc9af04bcd337ab060ac04c5dab589da8e8cba4ca84ee71e",
+    "seeds": {
+      "alice_order": 16316864330571915928,
+      "bob_order": 11273097851779063785,
+      "identity": 17267095594248318868
+    },
+    "d": 10000,
+    "trial": 77,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/78.bin": {
+    "sha256": "22ecc9c9eda8c2482575bd526486a0e28d1f0fbf924b01f9e76ec192cf790833",
+    "seeds": {
+      "alice_order": 10636254927435314513,
+      "bob_order": 13961574992129513339,
+      "identity": 6349705299921372673
+    },
+    "d": 10000,
+    "trial": 78,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/79.bin": {
+    "sha256": "df1201f4c416504bd5aeb91e60a1a9665d2ad00c33e0d5ed0b39480a87b1ff96",
+    "seeds": {
+      "alice_order": 14551462076716400445,
+      "bob_order": 1025019675951782441,
+      "identity": 16929553299010773373
+    },
+    "d": 10000,
+    "trial": 79,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/8.bin": {
+    "sha256": "710229174be8a31041ea3004180eafbeca80c93259795760cdb46d7d9cfd07a3",
+    "seeds": {
+      "alice_order": 9763413874097865910,
+      "bob_order": 14487394676724653130,
+      "identity": 4244812082285195067
+    },
+    "d": 10000,
+    "trial": 8,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/80.bin": {
+    "sha256": "2d4dda620c231b1e534cfe75cd7d35cf166163b4be7990a0431e5b760a164f54",
+    "seeds": {
+      "alice_order": 14841770789851557975,
+      "bob_order": 5994880643740091107,
+      "identity": 13403644967957757650
+    },
+    "d": 10000,
+    "trial": 80,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/81.bin": {
+    "sha256": "3ab7f74aa57ba6f9797907c9e97e1ca7e27a7d12b412996abad07b509b46b45b",
+    "seeds": {
+      "alice_order": 6719468154458901897,
+      "bob_order": 17169909457248391242,
+      "identity": 11410439909450660465
+    },
+    "d": 10000,
+    "trial": 81,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/82.bin": {
+    "sha256": "d1beeea573a025ba8f2238582c959dc8ed5da497d7366526221813cc7ed83116",
+    "seeds": {
+      "alice_order": 5280757906419516680,
+      "bob_order": 17862772387390817015,
+      "identity": 4187556429549692606
+    },
+    "d": 10000,
+    "trial": 82,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/83.bin": {
+    "sha256": "675cdda1e97a99727ee00e3b1a4691e1481970ae443765a4330ac91a6038f58d",
+    "seeds": {
+      "alice_order": 16272285638615490313,
+      "bob_order": 5278884835977548834,
+      "identity": 17992222645575634961
+    },
+    "d": 10000,
+    "trial": 83,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/84.bin": {
+    "sha256": "af1bece9de67f94401093ad01eb01a352341ed5ffca85afbd20a216845e0727f",
+    "seeds": {
+      "alice_order": 12205841838377508104,
+      "bob_order": 8559134617381465087,
+      "identity": 2020000034697322835
+    },
+    "d": 10000,
+    "trial": 84,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/85.bin": {
+    "sha256": "3d30b102b3cf9b5693d24c65dae34e5eaa0ff0107eea1a8a384ac898385eae90",
+    "seeds": {
+      "alice_order": 4865732997245431304,
+      "bob_order": 6456234300095305428,
+      "identity": 199828723154001689
+    },
+    "d": 10000,
+    "trial": 85,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/86.bin": {
+    "sha256": "52004fd0f95561244d0aff668353157cd3743eabb16f82e082ac11596f751a00",
+    "seeds": {
+      "alice_order": 13890940512092380100,
+      "bob_order": 2378475538583439034,
+      "identity": 13971762857064558010
+    },
+    "d": 10000,
+    "trial": 86,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/87.bin": {
+    "sha256": "a91edc2a546ca6ac75638936ca9db80db92ccc4f0c06acd8e20ac70bcd18323a",
+    "seeds": {
+      "alice_order": 434040995492137347,
+      "bob_order": 15435456017983169555,
+      "identity": 6677726766258037750
+    },
+    "d": 10000,
+    "trial": 87,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/88.bin": {
+    "sha256": "9bd8f0dd5008527c8e8c5f89f85237fcc14ecb0294970da4445f431c3b58097f",
+    "seeds": {
+      "alice_order": 7247568943004544225,
+      "bob_order": 6963029036695957252,
+      "identity": 9976367961211840904
+    },
+    "d": 10000,
+    "trial": 88,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/89.bin": {
+    "sha256": "2f3485c1278b5b4e99a32c0f2eeae957449170caf45f3cf3bbc56ee455bb9847",
+    "seeds": {
+      "alice_order": 14807228884938450055,
+      "bob_order": 1450878882711289910,
+      "identity": 14094020147871783007
+    },
+    "d": 10000,
+    "trial": 89,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/9.bin": {
+    "sha256": "d90469cb550a3d5392848b92072e08b53cd2e2edf7f1439216901a1fc0f63bdd",
+    "seeds": {
+      "alice_order": 10129556867482844840,
+      "bob_order": 1598027722649549279,
+      "identity": 17474832039840039020
+    },
+    "d": 10000,
+    "trial": 9,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/90.bin": {
+    "sha256": "bd87c11369f8bd683ae07c60b5e15f0f5f6ee3475bfb3c35a47b8e71c3a6aa34",
+    "seeds": {
+      "alice_order": 4427339225134111821,
+      "bob_order": 6307091791892201657,
+      "identity": 10660279991904113118
+    },
+    "d": 10000,
+    "trial": 90,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/91.bin": {
+    "sha256": "27714cc21f88c1c088cd0fa5271f1b29a0d5a58942761e948a68d59fd5046409",
+    "seeds": {
+      "alice_order": 421074024191721439,
+      "bob_order": 8040908424661401402,
+      "identity": 19681504437227908
+    },
+    "d": 10000,
+    "trial": 91,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/92.bin": {
+    "sha256": "6cc8b6212a1ec989de3cc4e78901819ec78880a5c56b5661f1b78486472de1fe",
+    "seeds": {
+      "alice_order": 10435225423953603600,
+      "bob_order": 14383727321553891392,
+      "identity": 11471296800929914269
+    },
+    "d": 10000,
+    "trial": 92,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/93.bin": {
+    "sha256": "5e3b9db11aa45df635e43fb4737a7c2f2fde74ba0d1a2881fb1f07d46b0ae9d8",
+    "seeds": {
+      "alice_order": 3099361342461510946,
+      "bob_order": 18261888143781986791,
+      "identity": 16372299064780509145
+    },
+    "d": 10000,
+    "trial": 93,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/94.bin": {
+    "sha256": "6bbb46e6aba53f77a0a52ef8b4ef59269df607f8b332d5213e82b869ee75c094",
+    "seeds": {
+      "alice_order": 14363058075734579927,
+      "bob_order": 9203374121060519213,
+      "identity": 12630760395736474188
+    },
+    "d": 10000,
+    "trial": 94,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/95.bin": {
+    "sha256": "20da51582451707a6e4f5ca902a77d6cea03e46dc7e444761711ba8e32edbd96",
+    "seeds": {
+      "alice_order": 1179772663857491153,
+      "bob_order": 14075936968521416500,
+      "identity": 1588829996757608578
+    },
+    "d": 10000,
+    "trial": 95,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/96.bin": {
+    "sha256": "8be7745b5b579632c8e5be19e57c7cb4dd10a9427478dfdfc28589d7dc509dbb",
+    "seeds": {
+      "alice_order": 16055259292718075660,
+      "bob_order": 4018178195943673754,
+      "identity": 687680815205754123
+    },
+    "d": 10000,
+    "trial": 96,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/97.bin": {
+    "sha256": "84a5cb07427a9402881c5603b8947952ed79d0ebb1c3bf7df4c85293caf97df3",
+    "seeds": {
+      "alice_order": 4851187375175436540,
+      "bob_order": 15675563982092973207,
+      "identity": 6485605984043324016
+    },
+    "d": 10000,
+    "trial": 97,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/98.bin": {
+    "sha256": "c6bd12760270ed06d74cf4b97f1df9b394b77998acec5c54d4eb74775d36f158",
+    "seeds": {
+      "alice_order": 12372387466403201972,
+      "bob_order": 15376943988171921569,
+      "identity": 14295887844826506306
+    },
+    "d": 10000,
+    "trial": 98,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/10000/99.bin": {
+    "sha256": "9d689751a59dcd1286be835fe897d094f023f0d7a40363bc59f75f71ca13a65a",
+    "seeds": {
+      "alice_order": 9415085840748923745,
+      "bob_order": 11463282235040520372,
+      "identity": 2708971087321266110
+    },
+    "d": 10000,
+    "trial": 99,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/timing_final/10000/0.bin": {
+    "sha256": "99880b346abd5a84bf7e5a81f40deb3e6f4e8550c907bcaac6145071ac496506",
+    "seeds": {
+      "alice_order": 1850164881807256760,
+      "bob_order": 2470574414293348543,
+      "identity": 2307922624842424129
+    },
+    "d": 10000,
+    "trial": 0,
+    "stage": "timing_final"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/timing_final/10000/1.bin": {
+    "sha256": "b0271a9347aca906515cb6edea686873e8a43d70a577dc9c0eb4f9ae0e595044",
+    "seeds": {
+      "alice_order": 15676219373053942539,
+      "bob_order": 17034889072280607671,
+      "identity": 14150178712005379736
+    },
+    "d": 10000,
+    "trial": 1,
+    "stage": "timing_final"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/timing_final/10000/2.bin": {
+    "sha256": "8e6043696a4fc84cd5e98b8d048458acc103b64318f5a537eee2f340ae6f10ca",
+    "seeds": {
+      "alice_order": 13227190064616655301,
+      "bob_order": 2955887944879055881,
+      "identity": 14747241693200765623
+    },
+    "d": 10000,
+    "trial": 2,
+    "stage": "timing_final"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/timing_final/10000/3.bin": {
+    "sha256": "b6baaf46cf5c224fda735b56f3b9e9494d757d59a6a3be859556dfa2852ac1a7",
+    "seeds": {
+      "alice_order": 8989888749569249754,
+      "bob_order": 11009927099172593083,
+      "identity": 2780623137929163085
+    },
+    "d": 10000,
+    "trial": 3,
+    "stage": "timing_final"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/timing_final/10000/4.bin": {
+    "sha256": "cf422d65df586c711c08690aee6206333c794f7005577eeaece98db7cd23b858",
+    "seeds": {
+      "alice_order": 8045407518413911811,
+      "bob_order": 13848630995758425408,
+      "identity": 15717381173510615589
+    },
+    "d": 10000,
+    "trial": 4,
+    "stage": "timing_final"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/timing_final/10000/5.bin": {
+    "sha256": "aef2721a81fd41a46e48691568a734f61ba18e7d0bbbce3c40a5ef9e42dab904",
+    "seeds": {
+      "alice_order": 11541340681365053899,
+      "bob_order": 7457550573863279682,
+      "identity": 5110818769871863297
+    },
+    "d": 10000,
+    "trial": 5,
+    "stage": "timing_final"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/timing_final/10000/6.bin": {
+    "sha256": "5addab515d67367fb488cca37969befe9b223f4e8b24193e3fc02129be7f0542",
+    "seeds": {
+      "alice_order": 17059157521758513516,
+      "bob_order": 12431400243945839947,
+      "identity": 7801783603877277202
+    },
+    "d": 10000,
+    "trial": 6,
+    "stage": "timing_final"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/timing_final/10000/7.bin": {
+    "sha256": "3fede293e40e483a70aa68d47e0738f3b126047ef5f607b885aedd0bcbfc71e3",
+    "seeds": {
+      "alice_order": 11498291703825309006,
+      "bob_order": 4063111607317370489,
+      "identity": 15737570984156108795
+    },
+    "d": 10000,
+    "trial": 7,
+    "stage": "timing_final"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/0.bin": {
+    "sha256": "35eb2bf6133b022b4cb4740d1c89e9806de3a15cae68dff42e090730cb29012a",
+    "seeds": {
+      "alice_order": 491966235433059967,
+      "bob_order": 11413202970281238913,
+      "identity": 17342428290137771240
+    },
+    "d": 100000,
+    "trial": 0,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/1.bin": {
+    "sha256": "4e750984254dcb8db0946b708ee537aa6605b4a08b4d601f594084ed9c94f80c",
+    "seeds": {
+      "alice_order": 9120585917124168348,
+      "bob_order": 844739256449147887,
+      "identity": 2194069452170714134
+    },
+    "d": 100000,
+    "trial": 1,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/10.bin": {
+    "sha256": "ab3d920dc667f510ca1ea535a60270a4573b3d93d786be3d68b799408780741e",
+    "seeds": {
+      "alice_order": 9377401659103053230,
+      "bob_order": 2119899184459637053,
+      "identity": 10618995650502760494
+    },
+    "d": 100000,
+    "trial": 10,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/11.bin": {
+    "sha256": "234c4f2c0063637ce3d7feee879c4f19c83ca07ffee6f850f856670d3113f7e9",
+    "seeds": {
+      "alice_order": 7198100289009632293,
+      "bob_order": 3903606768555102990,
+      "identity": 14413214343931769786
+    },
+    "d": 100000,
+    "trial": 11,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/12.bin": {
+    "sha256": "d1ff8e3e29e4863994d2f1f3b669d96bbd878025728c14b084871c1f2de2f509",
+    "seeds": {
+      "alice_order": 5911421960489118477,
+      "bob_order": 16483662327174149299,
+      "identity": 1225595264988814941
+    },
+    "d": 100000,
+    "trial": 12,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/13.bin": {
+    "sha256": "472c99082c32061889a8f28620639744c73c2a352ec7da34a70a859681f289bc",
+    "seeds": {
+      "alice_order": 17706112034628778591,
+      "bob_order": 898534158815077316,
+      "identity": 6666322492212955221
+    },
+    "d": 100000,
+    "trial": 13,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/14.bin": {
+    "sha256": "233cb62c3b4c011b5b54af6651d34830a48e0c6f2009ef06836349ccb271f00c",
+    "seeds": {
+      "alice_order": 9499897215880407567,
+      "bob_order": 1651507374601861875,
+      "identity": 7355630960585184602
+    },
+    "d": 100000,
+    "trial": 14,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/15.bin": {
+    "sha256": "197672b3e009aab98da712ffb61f4d20b1af1d9ddd93b5358d2aca8c81a4c4d3",
+    "seeds": {
+      "alice_order": 5305824854039511085,
+      "bob_order": 17075350493480246924,
+      "identity": 13332543665280694302
+    },
+    "d": 100000,
+    "trial": 15,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/16.bin": {
+    "sha256": "e2dc1591e7b42909e0b501340b496084e3d5f5a835f0b2ae6064af24928d0a1b",
+    "seeds": {
+      "alice_order": 8181952773517797630,
+      "bob_order": 16712900896074411599,
+      "identity": 4426666727605425372
+    },
+    "d": 100000,
+    "trial": 16,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/17.bin": {
+    "sha256": "0b22f115df7acbd2a7d62e6f36b4855180dc1b6487f61ff686b09dab729b2806",
+    "seeds": {
+      "alice_order": 6965531721192750356,
+      "bob_order": 8223111624181741429,
+      "identity": 13131153409537801443
+    },
+    "d": 100000,
+    "trial": 17,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/18.bin": {
+    "sha256": "97ca5c2c9972ccb705d2eec05ad4f5b073ec9528d4a77570fcde664ccede071b",
+    "seeds": {
+      "alice_order": 8554383930920336928,
+      "bob_order": 13735586040402645599,
+      "identity": 8418558444901043090
+    },
+    "d": 100000,
+    "trial": 18,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/19.bin": {
+    "sha256": "a1fdd69f05f15e7337373a36a441bd4ff174ae897be711417752c44288f67c87",
+    "seeds": {
+      "alice_order": 12985891808831132234,
+      "bob_order": 11754092672334110711,
+      "identity": 6284648093525444965
+    },
+    "d": 100000,
+    "trial": 19,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/2.bin": {
+    "sha256": "736c202c8bbde2beb8c06ca7278b485e4147e82c66aed77953865481e7017db4",
+    "seeds": {
+      "alice_order": 1385793959747743679,
+      "bob_order": 3401437572293785544,
+      "identity": 4505832925109319812
+    },
+    "d": 100000,
+    "trial": 2,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/20.bin": {
+    "sha256": "9a8dc97e5c70211cb4031e60d9002d62ecbb4f98a7731f275f23697ddd81ee39",
+    "seeds": {
+      "alice_order": 16801127823807884524,
+      "bob_order": 10740198713182030007,
+      "identity": 9213096001547277084
+    },
+    "d": 100000,
+    "trial": 20,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/21.bin": {
+    "sha256": "085ccba9937e5e1db828c0a8d7f036fb02e443e790fed7a10d5b67738b6aa475",
+    "seeds": {
+      "alice_order": 7414780100746088221,
+      "bob_order": 15194931401496411196,
+      "identity": 12339938904835151284
+    },
+    "d": 100000,
+    "trial": 21,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/22.bin": {
+    "sha256": "26731d363c576ba93882f5bae8d9051d0e677a13304130ddd2ff50b85d9dfb46",
+    "seeds": {
+      "alice_order": 17167032536108256446,
+      "bob_order": 2147111958679301730,
+      "identity": 682383167250013336
+    },
+    "d": 100000,
+    "trial": 22,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/23.bin": {
+    "sha256": "41df62869148aac39ace9c1cea40fc0e0ab7329eda74ca6b8ddf637d95826018",
+    "seeds": {
+      "alice_order": 30080396832790117,
+      "bob_order": 12735391581212827270,
+      "identity": 8543460659436432930
+    },
+    "d": 100000,
+    "trial": 23,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/24.bin": {
+    "sha256": "8fa833ba9187510687d59d563a6f4930dcc519a228d08bf3e50baff5e1be7aea",
+    "seeds": {
+      "alice_order": 13502111893037392359,
+      "bob_order": 5995348377951273447,
+      "identity": 12642672059516635507
+    },
+    "d": 100000,
+    "trial": 24,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/25.bin": {
+    "sha256": "0e1ce12b7ecb708f3c85623fc254d8eb1fd732d760cca959b8545ea98850997a",
+    "seeds": {
+      "alice_order": 7980728459755285542,
+      "bob_order": 962614777727781716,
+      "identity": 6086158810450259115
+    },
+    "d": 100000,
+    "trial": 25,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/26.bin": {
+    "sha256": "bcf458052d7449ba6ee9205033acffa692986622c82b00ca8feddd54a0afb62e",
+    "seeds": {
+      "alice_order": 8435236376973430573,
+      "bob_order": 7997658631057578048,
+      "identity": 8347367779377979222
+    },
+    "d": 100000,
+    "trial": 26,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/27.bin": {
+    "sha256": "d87078dc2c6977a160b56ccf4bea1945ef957d68339a94bc9f79797c7e082bc3",
+    "seeds": {
+      "alice_order": 9183299201915160712,
+      "bob_order": 18272723440433593028,
+      "identity": 17722183676042777826
+    },
+    "d": 100000,
+    "trial": 27,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/28.bin": {
+    "sha256": "849b4e90ac38f6056e6f133a3b1e9ad07995b36e913d72402f7573a4164df84c",
+    "seeds": {
+      "alice_order": 3009041107501038102,
+      "bob_order": 17056325102124732335,
+      "identity": 9819019227493153716
+    },
+    "d": 100000,
+    "trial": 28,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/29.bin": {
+    "sha256": "2f34760cd637bf4c9ffe2237bf0da02c361108a943702379001b7240b88f879b",
+    "seeds": {
+      "alice_order": 13046614008131768110,
+      "bob_order": 13950155061145098254,
+      "identity": 4455382669634468224
+    },
+    "d": 100000,
+    "trial": 29,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/3.bin": {
+    "sha256": "c1c43444b67d66013a96c788db103f94c93cfd7c21d20ec8d03d6399c7c76039",
+    "seeds": {
+      "alice_order": 860385064515291597,
+      "bob_order": 10743794572726491432,
+      "identity": 10971814160638211741
+    },
+    "d": 100000,
+    "trial": 3,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/30.bin": {
+    "sha256": "545056f666283091c11a4123d93aab61f397d22faade6e97c6852253ee2650de",
+    "seeds": {
+      "alice_order": 15446908415780110691,
+      "bob_order": 10464902677719053704,
+      "identity": 2290398412671032338
+    },
+    "d": 100000,
+    "trial": 30,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/31.bin": {
+    "sha256": "c37760640885be8f17927c34cfed1c9fdf2f21f810a5f1e641c2e51430463b9f",
+    "seeds": {
+      "alice_order": 2653531001622687589,
+      "bob_order": 17468908930400424826,
+      "identity": 9757121848319882091
+    },
+    "d": 100000,
+    "trial": 31,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/32.bin": {
+    "sha256": "e26625a5f6eb4acfe951d85f81683e57df6190ca56a72d10f3ec53f7298dfa0c",
+    "seeds": {
+      "alice_order": 9943009709048677692,
+      "bob_order": 6596979770756778666,
+      "identity": 12447647410902073402
+    },
+    "d": 100000,
+    "trial": 32,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/33.bin": {
+    "sha256": "2746cb286a45833d112c318112e7dfd91f958a10c0ba7fc108f629b6045ec681",
+    "seeds": {
+      "alice_order": 13394587205733565827,
+      "bob_order": 7940773881899478638,
+      "identity": 1427450956311644431
+    },
+    "d": 100000,
+    "trial": 33,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/34.bin": {
+    "sha256": "b55025d66583b0dba2788973fb234666232071a16d29c0e2a4e3288c3707ea34",
+    "seeds": {
+      "alice_order": 15485500706889830432,
+      "bob_order": 418037661848712035,
+      "identity": 12030271258118520295
+    },
+    "d": 100000,
+    "trial": 34,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/35.bin": {
+    "sha256": "6eb484af08b591fa3fed43df623955169340f775eb8bec0466e7563b9256a0d0",
+    "seeds": {
+      "alice_order": 4495760836390180965,
+      "bob_order": 17344896464829898112,
+      "identity": 6285570121742020396
+    },
+    "d": 100000,
+    "trial": 35,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/36.bin": {
+    "sha256": "f3769b8f146ff0756e25333af09adee09fe402cb86d091ef239dc8a841a0a0d6",
+    "seeds": {
+      "alice_order": 6533936485840127972,
+      "bob_order": 16202747884245865410,
+      "identity": 408223111895354315
+    },
+    "d": 100000,
+    "trial": 36,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/37.bin": {
+    "sha256": "e95e382ae7623eb8b8861ed585b636946abbee318ea87faa9c32108a35fcce28",
+    "seeds": {
+      "alice_order": 12592011682497272037,
+      "bob_order": 6412393611761596858,
+      "identity": 17760162518226858132
+    },
+    "d": 100000,
+    "trial": 37,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/38.bin": {
+    "sha256": "e272cf20324fc1a9e054a19ffbeb696a3a5e6895306d19cd6676949bf41756f8",
+    "seeds": {
+      "alice_order": 5232498897262157475,
+      "bob_order": 614229963599226337,
+      "identity": 3283031107677365970
+    },
+    "d": 100000,
+    "trial": 38,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/39.bin": {
+    "sha256": "45968d75894f712efa17a7ce4a10ee57eb84e5732bdb019a9bb0854205e1fa8f",
+    "seeds": {
+      "alice_order": 9465250611738501361,
+      "bob_order": 5897182779846876054,
+      "identity": 4892867822432029528
+    },
+    "d": 100000,
+    "trial": 39,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/4.bin": {
+    "sha256": "1dafe15422a605af93c26e86137baa8b02ed19ac918d583d31e4e09280021d6e",
+    "seeds": {
+      "alice_order": 7409894562337182693,
+      "bob_order": 13943953999612877020,
+      "identity": 5069329998428992081
+    },
+    "d": 100000,
+    "trial": 4,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/40.bin": {
+    "sha256": "f8af07d1bd303df72c11ad4d89afe571c229c7b5f14ad35959cf5860a0c26a40",
+    "seeds": {
+      "alice_order": 8079811280205106117,
+      "bob_order": 451738109559034847,
+      "identity": 17575466025541598254
+    },
+    "d": 100000,
+    "trial": 40,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/41.bin": {
+    "sha256": "ab34c56ae22520cfcb1950f3c6c8060b6e13429cc087001aecf2fb676b1e02f3",
+    "seeds": {
+      "alice_order": 8978039253782074507,
+      "bob_order": 8833116077123115955,
+      "identity": 14791393894539118402
+    },
+    "d": 100000,
+    "trial": 41,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/42.bin": {
+    "sha256": "f5bca81b00776f3d6d5f31765c23d8a9a9cb3c1c7637a33de93dd319c55e285c",
+    "seeds": {
+      "alice_order": 14204627481953531675,
+      "bob_order": 17012816125598372630,
+      "identity": 5272478003732888683
+    },
+    "d": 100000,
+    "trial": 42,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/43.bin": {
+    "sha256": "c177e54faddebfb8b2d483b0c522d214af481e574b3eac27e8383ce9f25ad282",
+    "seeds": {
+      "alice_order": 5519796691437418651,
+      "bob_order": 1329023324688011494,
+      "identity": 291401634849786963
+    },
+    "d": 100000,
+    "trial": 43,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/44.bin": {
+    "sha256": "80a4dc4133e39d977db8b3b78ba748614175ba608b12482a4d31a4113862352a",
+    "seeds": {
+      "alice_order": 6167755940703088948,
+      "bob_order": 3603949968603720994,
+      "identity": 16016864651593199664
+    },
+    "d": 100000,
+    "trial": 44,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/45.bin": {
+    "sha256": "898d291c5268cce77eda4f75958bf945ddd778fc928511d4ecec807967cb5f5a",
+    "seeds": {
+      "alice_order": 5008354743884089527,
+      "bob_order": 862469604295901563,
+      "identity": 10833830503834887615
+    },
+    "d": 100000,
+    "trial": 45,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/46.bin": {
+    "sha256": "98ad54bdd213e882b12dfd3c0be9205613b96e8524581ab594d78b0ad9d28fcf",
+    "seeds": {
+      "alice_order": 5240874404865495843,
+      "bob_order": 15469091235123370080,
+      "identity": 6877504803442210220
+    },
+    "d": 100000,
+    "trial": 46,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/47.bin": {
+    "sha256": "bf4cf257c92ba36016d585f3bcd28536ee97a8ae3ed3989af4736ecd6205f6f1",
+    "seeds": {
+      "alice_order": 3568047578547597108,
+      "bob_order": 7456668778234093219,
+      "identity": 780115083458774416
+    },
+    "d": 100000,
+    "trial": 47,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/48.bin": {
+    "sha256": "e86b572987df6db680045346f619105f74d3aba9a991d8538c65f7aded2cd92a",
+    "seeds": {
+      "alice_order": 10818614020174499642,
+      "bob_order": 11183290238860850501,
+      "identity": 12363740874247373920
+    },
+    "d": 100000,
+    "trial": 48,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/49.bin": {
+    "sha256": "a17570dc0132fc5c21057e209c96f7870b6b82ffbccb305bb5c08faea2a2d599",
+    "seeds": {
+      "alice_order": 10587061642703130179,
+      "bob_order": 1192922065156579740,
+      "identity": 1444095213490961397
+    },
+    "d": 100000,
+    "trial": 49,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/5.bin": {
+    "sha256": "00de9242fd98e1d070b3903ea0924bdec212706fe1482722e582ef3fa5f25da8",
+    "seeds": {
+      "alice_order": 15676128250191082653,
+      "bob_order": 13715408862754654852,
+      "identity": 17280577378309260081
+    },
+    "d": 100000,
+    "trial": 5,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/50.bin": {
+    "sha256": "e3beab41cbb994a4bb60350c4273e74cda4752ba4d09b3d36ca46fe69d623b9a",
+    "seeds": {
+      "alice_order": 7158728821885630833,
+      "bob_order": 13845431950025160710,
+      "identity": 13653104986785543991
+    },
+    "d": 100000,
+    "trial": 50,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/51.bin": {
+    "sha256": "c699c8b8f76b11eec8f12e255e8bb00f26651362e59bedd05d4676bb60ba2d9a",
+    "seeds": {
+      "alice_order": 12294384230310779809,
+      "bob_order": 15714731213013819215,
+      "identity": 9415494618674606031
+    },
+    "d": 100000,
+    "trial": 51,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/52.bin": {
+    "sha256": "7de110592689f918bbb516b3afd6ffc974cc4dde96b527a804894de4df2b6d10",
+    "seeds": {
+      "alice_order": 17616078498915715285,
+      "bob_order": 4044861927975600124,
+      "identity": 2369743897555786049
+    },
+    "d": 100000,
+    "trial": 52,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/53.bin": {
+    "sha256": "37d2126f84f825d7b74caa6c06292d9304823867866ac6aac72679eb0cb241d2",
+    "seeds": {
+      "alice_order": 15132711669264744943,
+      "bob_order": 13425005819890293006,
+      "identity": 3333947524080787947
+    },
+    "d": 100000,
+    "trial": 53,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/54.bin": {
+    "sha256": "9da07450a6dd9b8d8a2dcc0cd760d32f2eef24b16b16962bf9a721752216acb6",
+    "seeds": {
+      "alice_order": 2066170261574658330,
+      "bob_order": 12461881614525506038,
+      "identity": 6251427148198532511
+    },
+    "d": 100000,
+    "trial": 54,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/55.bin": {
+    "sha256": "54a7f3d85ccb3c10a80db0d43871d3931652563c473f195a684d20ffb5ee3fde",
+    "seeds": {
+      "alice_order": 1533911066630082935,
+      "bob_order": 7084439314513705775,
+      "identity": 11802161247192074483
+    },
+    "d": 100000,
+    "trial": 55,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/56.bin": {
+    "sha256": "87fdd79fbfd2d7c84a5d920ba27b9cfb1250068a82e28ff91890e2f6dc96da52",
+    "seeds": {
+      "alice_order": 18092658539603700396,
+      "bob_order": 16047411509372262503,
+      "identity": 16960930352139268509
+    },
+    "d": 100000,
+    "trial": 56,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/57.bin": {
+    "sha256": "72b92fb5f254c76f942274a801e7630a8bec8ae1662725ccb040cc8c5de91209",
+    "seeds": {
+      "alice_order": 18171416521583835848,
+      "bob_order": 17661399823635034247,
+      "identity": 593625915679012761
+    },
+    "d": 100000,
+    "trial": 57,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/58.bin": {
+    "sha256": "bfe94d04fb402e5316c618e9b6bed0d96ae970409265b7fcabd61fff165facdd",
+    "seeds": {
+      "alice_order": 11423774204857118867,
+      "bob_order": 3424429477489199010,
+      "identity": 9556088884397462615
+    },
+    "d": 100000,
+    "trial": 58,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/59.bin": {
+    "sha256": "d0d0a5998262e21e7a669d1af81a52d8ea108121d9fa43196ccfd4e2411131a6",
+    "seeds": {
+      "alice_order": 5219353120534309243,
+      "bob_order": 8840886922791498965,
+      "identity": 11959013793926264803
+    },
+    "d": 100000,
+    "trial": 59,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/6.bin": {
+    "sha256": "2a263663eb386a8967368ee230e2b292b4e734e3553a246d2687bed574a2ebf7",
+    "seeds": {
+      "alice_order": 6233355181676935835,
+      "bob_order": 14734115198997969234,
+      "identity": 942187139478143157
+    },
+    "d": 100000,
+    "trial": 6,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/60.bin": {
+    "sha256": "2a6ad056fb1dfde0acd0ee3cfdeb854fa7c1060c06a389fb3e28692c1bf28f9d",
+    "seeds": {
+      "alice_order": 14314392806839448712,
+      "bob_order": 1021822812232538881,
+      "identity": 16142407524378361072
+    },
+    "d": 100000,
+    "trial": 60,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/61.bin": {
+    "sha256": "f6e5eb5f7fb3738b2ab4b95cdc1963fdaa7cd4506c326c18c125c4de1ab1ab0b",
+    "seeds": {
+      "alice_order": 4058702634210137857,
+      "bob_order": 35213338268855934,
+      "identity": 8736905578175831985
+    },
+    "d": 100000,
+    "trial": 61,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/62.bin": {
+    "sha256": "f3ec32d5061db7d09ccdc3956a189d40f18cb4ac071a622fae7f8ad0f4bd293d",
+    "seeds": {
+      "alice_order": 13688224735611536881,
+      "bob_order": 15915125407234163010,
+      "identity": 10548498655303214591
+    },
+    "d": 100000,
+    "trial": 62,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/63.bin": {
+    "sha256": "298a30f368933d21e9232a4225a1eef6cc6680cbacea218c6f7aef517f2173fa",
+    "seeds": {
+      "alice_order": 473379637914130988,
+      "bob_order": 3778746499754870834,
+      "identity": 7219794712802301119
+    },
+    "d": 100000,
+    "trial": 63,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/64.bin": {
+    "sha256": "3e20c4755ec937ae36663e84e01256f36bbd1584a21306bb02bbbe050e042fa1",
+    "seeds": {
+      "alice_order": 13380886269258829925,
+      "bob_order": 13252909931063236714,
+      "identity": 2435543780640239999
+    },
+    "d": 100000,
+    "trial": 64,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/65.bin": {
+    "sha256": "c0d6d2227811b677ad11accd39a92beb211791615f248729f3fe0e1afae79fd6",
+    "seeds": {
+      "alice_order": 18281207821299490806,
+      "bob_order": 15086321517933460933,
+      "identity": 15280953427771327067
+    },
+    "d": 100000,
+    "trial": 65,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/66.bin": {
+    "sha256": "93712c42d9826c27f11473104f67ad67d5525753b2ffe527c89ea2b3b1fcce66",
+    "seeds": {
+      "alice_order": 13145054558022075426,
+      "bob_order": 3395438902297007804,
+      "identity": 17645198074665308530
+    },
+    "d": 100000,
+    "trial": 66,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/67.bin": {
+    "sha256": "3890b2e1fef05a48acdeb9584f09751bd9e09cb440e868e1709ed062f79f78bb",
+    "seeds": {
+      "alice_order": 14124531473794802374,
+      "bob_order": 12971314862782872279,
+      "identity": 3054026629353917393
+    },
+    "d": 100000,
+    "trial": 67,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/68.bin": {
+    "sha256": "3b711740405edc98dd5ac618d8d0ffb045090cfd71a1394d4c2ee7378f171496",
+    "seeds": {
+      "alice_order": 10254051050500038690,
+      "bob_order": 12858503377794824524,
+      "identity": 417165943277613551
+    },
+    "d": 100000,
+    "trial": 68,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/69.bin": {
+    "sha256": "b17b86102bd2dd9f7adeaec64f26ca3d204b2441331db257035c7c3c5bb69c53",
+    "seeds": {
+      "alice_order": 9406069790746630630,
+      "bob_order": 5088500672818337153,
+      "identity": 17675782927631498998
+    },
+    "d": 100000,
+    "trial": 69,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/7.bin": {
+    "sha256": "52588652ddadc1132cc8c3a55a4d475804d15b1efc7fb69c4ec35ebd9790be44",
+    "seeds": {
+      "alice_order": 12958699784050914041,
+      "bob_order": 13638213292055293009,
+      "identity": 16912273075929742063
+    },
+    "d": 100000,
+    "trial": 7,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/70.bin": {
+    "sha256": "6770350624bbcfebc325826873474e4c7370fe5d75b9a8416040df3a309991db",
+    "seeds": {
+      "alice_order": 1237706484572166570,
+      "bob_order": 3182986025510989177,
+      "identity": 9696384902786856944
+    },
+    "d": 100000,
+    "trial": 70,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/71.bin": {
+    "sha256": "f2205e2a8647bc75dff1922cc51c9be7c9a4c8004c4636fb429bca7c6e9df299",
+    "seeds": {
+      "alice_order": 8606334644516012452,
+      "bob_order": 3495633643903334554,
+      "identity": 9980913396861396593
+    },
+    "d": 100000,
+    "trial": 71,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/72.bin": {
+    "sha256": "e4b4ab09f476892b5c8a3496feb67c35fe959ccd404344a1387d1e3561b08d98",
+    "seeds": {
+      "alice_order": 18229082206825447972,
+      "bob_order": 4185774538007459226,
+      "identity": 7203022722384848989
+    },
+    "d": 100000,
+    "trial": 72,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/73.bin": {
+    "sha256": "7b4a0bc5d1d40ec8b287abaaaffef9c340621e63904e77d73f3dadec8d478553",
+    "seeds": {
+      "alice_order": 11935929916442673929,
+      "bob_order": 2443911870672117625,
+      "identity": 9668128125099748347
+    },
+    "d": 100000,
+    "trial": 73,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/74.bin": {
+    "sha256": "87c394cceb8db398420e980d184dfcb5a71c5552cdff6472d8d8b08fc7cc1f39",
+    "seeds": {
+      "alice_order": 12260849972002707692,
+      "bob_order": 11841922668626871558,
+      "identity": 6341762831783315472
+    },
+    "d": 100000,
+    "trial": 74,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/75.bin": {
+    "sha256": "140ae57dcfdba6df613116389edbd972e1b28edba8aebb25b51a067dd9b90e3e",
+    "seeds": {
+      "alice_order": 6591223049240066598,
+      "bob_order": 3543068998476803065,
+      "identity": 3295982710309187162
+    },
+    "d": 100000,
+    "trial": 75,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/76.bin": {
+    "sha256": "08f910a13f4909214042f22a74fa91f12185402ec31452a783f34a0010c689c7",
+    "seeds": {
+      "alice_order": 12588157171086594944,
+      "bob_order": 3753898190350883830,
+      "identity": 12281681151707054323
+    },
+    "d": 100000,
+    "trial": 76,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/77.bin": {
+    "sha256": "4e8604b70de0e1446d8e551d9767a4fc671e3173e6c49abb176a6ba9659d75b1",
+    "seeds": {
+      "alice_order": 2837733513186136263,
+      "bob_order": 10314693563584181261,
+      "identity": 15032839139082947182
+    },
+    "d": 100000,
+    "trial": 77,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/78.bin": {
+    "sha256": "a24e753486b24bb6f8bd075668d51620cd049499a9bc6d1dc142848203a05800",
+    "seeds": {
+      "alice_order": 15030526362231506313,
+      "bob_order": 8072299867128314764,
+      "identity": 7318670686025553293
+    },
+    "d": 100000,
+    "trial": 78,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/79.bin": {
+    "sha256": "1e808f85fb54e9968ee45dc6a24fc043793bc59f5b6db0b3d77369200ce8bc9c",
+    "seeds": {
+      "alice_order": 10829011351222583063,
+      "bob_order": 1226242228298606386,
+      "identity": 1663687434283186356
+    },
+    "d": 100000,
+    "trial": 79,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/8.bin": {
+    "sha256": "6acd4d68c4b7990176a6ad6d05c60806684a2ae66e7900ed1e7fa95ea42abbcb",
+    "seeds": {
+      "alice_order": 15141474916644077766,
+      "bob_order": 1616061405587891867,
+      "identity": 8788146552574575896
+    },
+    "d": 100000,
+    "trial": 8,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/80.bin": {
+    "sha256": "d8c2a2876adb75b1e7d837dab601f61f99dce8f3235bcd3f9ce3840f6b12fb3e",
+    "seeds": {
+      "alice_order": 455187743177917028,
+      "bob_order": 956730734361043696,
+      "identity": 4621595647665448646
+    },
+    "d": 100000,
+    "trial": 80,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/81.bin": {
+    "sha256": "5e554b5f9cf629cbf467e4859cbf3c94cdc4620d1d8e6bc487a8800991047b38",
+    "seeds": {
+      "alice_order": 3644872341760446176,
+      "bob_order": 12546092001935680640,
+      "identity": 13414989547885942080
+    },
+    "d": 100000,
+    "trial": 81,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/82.bin": {
+    "sha256": "f25b978cf6d24c8b1dfea786c08cefd143ab6a7227f5da4498e15c079cbc168c",
+    "seeds": {
+      "alice_order": 6799194809264749961,
+      "bob_order": 8249456381488538853,
+      "identity": 8131861625298065965
+    },
+    "d": 100000,
+    "trial": 82,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/83.bin": {
+    "sha256": "47b34012aabb3b45a374bce858ffd2d838eef643b0ce3ac67ebf0b4de605cfed",
+    "seeds": {
+      "alice_order": 13338349502209090280,
+      "bob_order": 17152905328370687978,
+      "identity": 13165476097103756057
+    },
+    "d": 100000,
+    "trial": 83,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/84.bin": {
+    "sha256": "e9ee64cefa54dbdcb174c4f385d343d2b043f43edce3fb3a5055e3bf7b6a6885",
+    "seeds": {
+      "alice_order": 13875346662955158503,
+      "bob_order": 11540306819852305752,
+      "identity": 1524248960338822769
+    },
+    "d": 100000,
+    "trial": 84,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/85.bin": {
+    "sha256": "a0326e32986518868f117d3f2f2e230c93740086d9b3bcc53a6895521e852d70",
+    "seeds": {
+      "alice_order": 12926538757892290716,
+      "bob_order": 4523293608023945994,
+      "identity": 9800915391142455774
+    },
+    "d": 100000,
+    "trial": 85,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/86.bin": {
+    "sha256": "00a0cda22096437d9bc5571993a6577e7349bca104f9f544aafaa85c209e1e98",
+    "seeds": {
+      "alice_order": 8486308601135306294,
+      "bob_order": 5036828503800208381,
+      "identity": 1485668723042035895
+    },
+    "d": 100000,
+    "trial": 86,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/87.bin": {
+    "sha256": "904cd87d8d03f3bf645e868c560885e9f8dccb1963eebdb6cc0a4678bd7f7943",
+    "seeds": {
+      "alice_order": 6988515007103185020,
+      "bob_order": 12717283119522943710,
+      "identity": 5783681571296072968
+    },
+    "d": 100000,
+    "trial": 87,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/88.bin": {
+    "sha256": "c9f69806135fae1ac531aa811ce764a92c6f91424abb60ba249aab4571f8d800",
+    "seeds": {
+      "alice_order": 13783370317723181054,
+      "bob_order": 3188593783009156238,
+      "identity": 7326917688705903138
+    },
+    "d": 100000,
+    "trial": 88,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/89.bin": {
+    "sha256": "b2e64af295706cb36b16ee24ede1b339dea4822d236b9a45ddc770f5e4fbd5ec",
+    "seeds": {
+      "alice_order": 9586395762815641074,
+      "bob_order": 5743715359041276451,
+      "identity": 13048371837065576492
+    },
+    "d": 100000,
+    "trial": 89,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/9.bin": {
+    "sha256": "7511c09ffc84e68b4758fcc0d22c434576514e52753d6337410f6680a1636015",
+    "seeds": {
+      "alice_order": 6096198070571409590,
+      "bob_order": 7465316457818545683,
+      "identity": 6417216385131991003
+    },
+    "d": 100000,
+    "trial": 9,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/90.bin": {
+    "sha256": "50d535e4dcbfdeb27cf99241b6931b0413ffc608919c251b3bc9c56defc8a9cb",
+    "seeds": {
+      "alice_order": 13234827221912727896,
+      "bob_order": 10712652833578422519,
+      "identity": 2396741534372437222
+    },
+    "d": 100000,
+    "trial": 90,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/91.bin": {
+    "sha256": "5d3d62ff99cccf111af3dc6cc95d3a1fa561f570d24de75fa7b4ac862d51daa4",
+    "seeds": {
+      "alice_order": 224447858844772973,
+      "bob_order": 10236203289077581869,
+      "identity": 2573422790867571671
+    },
+    "d": 100000,
+    "trial": 91,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/92.bin": {
+    "sha256": "8a0a6f2ee69fafe2acc174d532568728058b9dbd6b6c715c70cc6dfbd6192dd5",
+    "seeds": {
+      "alice_order": 16377450046218832086,
+      "bob_order": 157424948004084099,
+      "identity": 8932031824241121085
+    },
+    "d": 100000,
+    "trial": 92,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/93.bin": {
+    "sha256": "d2da6b75da3c61c1d85d885a12731c747b8fc10098da25a173bcb329198baf79",
+    "seeds": {
+      "alice_order": 14254943603414385737,
+      "bob_order": 5374493571776767037,
+      "identity": 2070624365195259435
+    },
+    "d": 100000,
+    "trial": 93,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/94.bin": {
+    "sha256": "4dba0afdf7efc1bb752196d1bec6b187f44ca733062b8030e1006559fdd20380",
+    "seeds": {
+      "alice_order": 11852855439828275915,
+      "bob_order": 18346205293369045757,
+      "identity": 18110757884841738482
+    },
+    "d": 100000,
+    "trial": 94,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/95.bin": {
+    "sha256": "8c3bc0fb805f73b3ee0ca98942c8c54b65161f0c70bee7941c50b99180f68620",
+    "seeds": {
+      "alice_order": 285626090469596718,
+      "bob_order": 15735722097364216565,
+      "identity": 10465999900193473054
+    },
+    "d": 100000,
+    "trial": 95,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/96.bin": {
+    "sha256": "d84a6b238752d31194533823f56ca53e02752a820acaf2e87c3ff9caa60e2114",
+    "seeds": {
+      "alice_order": 8223253193645853248,
+      "bob_order": 909737894240616933,
+      "identity": 9704391374566632648
+    },
+    "d": 100000,
+    "trial": 96,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/97.bin": {
+    "sha256": "94e289be548e420b3454c645a39f8266e5a1b6e9f05916438c0e14b2078f268f",
+    "seeds": {
+      "alice_order": 662736903523025859,
+      "bob_order": 1615572759300381378,
+      "identity": 17335141234343998644
+    },
+    "d": 100000,
+    "trial": 97,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/98.bin": {
+    "sha256": "1b1f20a65ea6608b9fbbf1f1127519c871756a69180bd3df9775f81703625e4f",
+    "seeds": {
+      "alice_order": 246962216847371526,
+      "bob_order": 13451675574304787518,
+      "identity": 15344530558825038924
+    },
+    "d": 100000,
+    "trial": 98,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/evaluation_epoch0/100000/99.bin": {
+    "sha256": "f5f0f839b1b1b7e6f955e71a76b79d4b3e2a5929a7689e6749daf7fbc568b849",
+    "seeds": {
+      "alice_order": 13835974703608517647,
+      "bob_order": 5974867512418327529,
+      "identity": 18183991554628915927
+    },
+    "d": 100000,
+    "trial": 99,
+    "stage": "evaluation_epoch0"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/timing_final/100000/0.bin": {
+    "sha256": "a774d4babd9c3811d5a45497ac6ba76559e9caa68519cf850a6d34cfde8490f9",
+    "seeds": {
+      "alice_order": 13632140999278059775,
+      "bob_order": 14647182899632085803,
+      "identity": 2437414215908947426
+    },
+    "d": 100000,
+    "trial": 0,
+    "stage": "timing_final"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/timing_final/100000/1.bin": {
+    "sha256": "0d536db159f7c14d10de768427ec9db2aa05b17739b0c593bc622b3c59dd6765",
+    "seeds": {
+      "alice_order": 7428391965233939383,
+      "bob_order": 18303383875362539722,
+      "identity": 9063752340704839345
+    },
+    "d": 100000,
+    "trial": 1,
+    "stage": "timing_final"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/timing_final/100000/2.bin": {
+    "sha256": "ddece87cc3a4377cbfc04dd35d5443c8743f8b74b61bc8552e2bfe56b440606a",
+    "seeds": {
+      "alice_order": 9039596842135596456,
+      "bob_order": 16887859457643119282,
+      "identity": 9340932449666437072
+    },
+    "d": 100000,
+    "trial": 2,
+    "stage": "timing_final"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/timing_final/100000/3.bin": {
+    "sha256": "cfa661fb49addf47008a3e2dc9974ac6d2e5524634e1223b41dc8795068e4c73",
+    "seeds": {
+      "alice_order": 16026044065874068013,
+      "bob_order": 6883480201241488507,
+      "identity": 13239897359593682201
+    },
+    "d": 100000,
+    "trial": 3,
+    "stage": "timing_final"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/timing_final/100000/4.bin": {
+    "sha256": "bfa191bcb52d979aff5f122bbf5693d8bfd1bee5a980d82e87bcd3c052979f52",
+    "seeds": {
+      "alice_order": 17732788169460059304,
+      "bob_order": 14474998946828372099,
+      "identity": 9421256331948824721
+    },
+    "d": 100000,
+    "trial": 4,
+    "stage": "timing_final"
+  },
+  "experiment/resubmission-20260922/results/formal-v1/datasets/timing_final/100000/5.bin": {
+    "sha256": "946324bbdabb9fe7d30f699728e854830a0f3ccba38b04e4ceba223f9b67432c",
+    "seeds": {
+      "alice_order": 10960965171189387539,
+      "bob_order": 15504978294224113712,
+      "identity": 15055590579592825456
+    },
+    "d": 100000,
+    "trial": 5,
+    "stage": "timing_final"
+  }
+}

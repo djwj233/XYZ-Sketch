@@ -1,0 +1,25 @@
+{
+  "jobs": "optimized-parameters.jsonl",
+  "jobs_sha256": "07acbab2736a2d8aa9b01b728625020e733471d40ff5e3cd990a3285656a49fb",
+  "executables": {
+    "revised": "957fcc28ff05f67e82f406cc659c6e199fe78227ce7197b23f75007df01c629c",
+    "original": "cee61f3bd71af823fb51a8e78c1ebbbaa87793f5e3bc9a1ad74bfb3f633acd98"
+  },
+  "cpu": 10,
+  "order_seed": 223,
+  "compiler": "g++ (Ubuntu 9.4.0-1ubuntu1~20.04.2) 9.4.0",
+  "platform": "Linux-5.4.0-204-generic-x86_64-with-glibc2.29",
+  "n_jobs": 181,
+  "check": [
+    "success",
+    "failure",
+    "logical_bits",
+    "payload_bits",
+    "payload_sha256",
+    "alice_hash",
+    "bob_hash",
+    "residual_hash"
+  ],
+  "N": 10000000,
+  "metrics": "thread CPU; updates on 2N inputs; decode = sender + memory copy + receiver"
+}

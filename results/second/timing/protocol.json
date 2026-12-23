@@ -1,0 +1,60 @@
+{
+  "cpus": {
+    "serial": [
+      10
+    ],
+    "parallel": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ]
+  },
+  "d": 100000,
+  "trials": [
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64
+  ],
+  "script": "156fa32633450fc47ba817cb7ee8959ccaaabf29e58235719adc0fe1a0829495",
+  "executables": {
+    "xyz": "8f5d53067ae8b0ff062b7e4accbf6e9c67d1cf0fdf272c01a45b4bec54c63d54",
+    "iblt-compact": "313ebb95b42cfa0300b478a8ba2efaba4d70424ef455bc92bf4134e41249399f"
+  },
+  "timing": "first attempt only, original relative order; no codec warm-up; verify IBLT roundtrip after timing"
+}

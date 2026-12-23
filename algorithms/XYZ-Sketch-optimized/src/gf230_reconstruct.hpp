@@ -91,7 +91,9 @@ using namespace std;
     // p / q mod x^n = A; deg p + deg q <= n; deg p - deg q = m; p, q monic
     // A invertible
     inline variant<pair<poly, poly>, bool> RFuncReconstructReference(poly A, int n, int m) {
-        if(A == plv({1})) {
+        // At |m|=n, a monic degree-n factor Z^n+1 truncates to one.
+        // Keep the degree information and run the ordinary reconstruction.
+        if(m != n && m != -n && A == plv({1})) {
             if(m != 0) return false;
             return make_pair(plv({1}), plv({1}));
         }
@@ -125,19 +127,24 @@ using namespace std;
 
 
 
+    inline constexpr int MaxSmallDegree = 10;
+    // The augmented matrix has at most n rows and n+1 columns, including m=-n.
     // For small cells solve the same degree-aware rational reconstruction problem
     // directly. With r=floor((n+m)/2), s=floor((n-m)/2), choose G(0)=1 and
     // impose [Z^r](RG)=[Z^s]G, [Z^i](RG)=0 for r<i<n.
     // The leading-coefficient condition cancels a potential degree-n term in
     // the cross product, so any solutions describe the same rational function.
     inline variant<pair<poly, poly>, bool> RFuncReconstructSmallV11(const poly& A, int n, int m) {
-        if(n<1 || n>8 || m < -n || m > n || !A.v(0)) return false;
-        if(A == plv({1})) {
+        if(n<1 || n>MaxSmallDegree || m < -n || m > n || !A.v(0)) return false;
+        // At |m|=n, a monic degree-n factor Z^n+1 truncates to one.
+        // Keep the degree information and run the ordinary reconstruction.
+        if(m != n && m != -n && A == plv({1})) {
             if(m != 0) return false;
             return make_pair(plv({1}),plv({1}));
         }
         const int r=(n+m)/2,s=(n-m)/2,rows=n-r;
-        int mat[8][9]{};int pivot[8]{};int rank=0;
+        int mat[MaxSmallDegree][MaxSmallDegree+1]{};
+        int pivot[MaxSmallDegree]{};int rank=0;
         for(int i=0;i<rows;++i){
             const int k=r+i;
             for(int j=1;j<=s;++j) mat[i][j-1]=A.v(k-j) ^ ((k==r && j==s)?1:0);
@@ -174,13 +181,16 @@ using namespace std;
         return make_pair(std::move(F),std::move(G));
     }
     inline variant<pair<poly, poly>, bool> RFuncReconstructSmallForward(const poly& A, int n, int m) {
-        if(n<1 || n>8 || m < -n || m > n || !A.v(0)) return false;
-        if(A == plv({1})) {
+        if(n<1 || n>MaxSmallDegree || m < -n || m > n || !A.v(0)) return false;
+        // At |m|=n, a monic degree-n factor Z^n+1 truncates to one.
+        // Keep the degree information and run the ordinary reconstruction.
+        if(m != n && m != -n && A == plv({1})) {
             if(m != 0) return false;
             return make_pair(plv({1}),plv({1}));
         }
         const int r=(n+m)/2,s=(n-m)/2,rows=n-r;
-        int mat[8][9]{};int pivot[8]{};int rank=0;
+        int mat[MaxSmallDegree][MaxSmallDegree+1]{};
+        int pivot[MaxSmallDegree]{};int rank=0;
         for(int i=0;i<rows;++i){
             const int k=r+i;
             for(int j=1;j<=s;++j) mat[i][j-1]=A.v(k-j) ^ ((k==r && j==s)?1:0);
@@ -203,7 +213,7 @@ using namespace std;
         for(int i=rank;i<rows;++i)if(mat[i][s])return false;
         // Batch inversion of the nonzero diagonal, followed by back
         // substitution with all free variables zero, as in the v11 solver.
-        int inverses[8]{},product=1;
+        int inverses[MaxSmallDegree]{},product=1;
         for(int i=0;i<rank;++i){inverses[i]=product;product=FieldMultiply(product,mat[i][pivot[i]]);}
         int inverse_product=FieldInverse(product);
         for(int i=rank-1;i>=0;--i){int preceding=inverses[i];inverses[i]=FieldMultiply(preceding,inverse_product);inverse_product=FieldMultiply(inverse_product,mat[i][pivot[i]]);}
@@ -227,8 +237,10 @@ using namespace std;
     }
     template<int N,int Difference>inline variant<pair<poly, poly>, bool> RFuncReconstructSix(const poly& A) {
         constexpr int n=N,m=Difference;
-        if(n<1 || n>8 || m < -n || m > n || !A.v(0)) return false;
-        if(A == plv({1})) {
+        if(n<1 || n>MaxSmallDegree || m < -n || m > n || !A.v(0)) return false;
+        // At |m|=n, a monic degree-n factor Z^n+1 truncates to one.
+        // Keep the degree information and run the ordinary reconstruction.
+        if(m != n && m != -n && A == plv({1})) {
             if(m != 0) return false;
             return make_pair(plv({1}),plv({1}));
         }
@@ -256,7 +268,7 @@ using namespace std;
         for(int i=rank;i<rows;++i)if(mat[i][s])return false;
         // Batch inversion of the nonzero diagonal, followed by back
         // substitution with all free variables zero, as in the v11 solver.
-        int inverses[8]{},product=1;
+        int inverses[MaxSmallDegree]{},product=1;
         for(int i=0;i<rank;++i){inverses[i]=product;product=FieldMultiply(product,mat[i][pivot[i]]);}
         int inverse_product=FieldInverse(product);
         for(int i=rank-1;i>=0;--i){int preceding=inverses[i];inverses[i]=FieldMultiply(preceding,inverse_product);inverse_product=FieldMultiply(inverse_product,mat[i][pivot[i]]);}
@@ -303,7 +315,7 @@ using namespace std;
 #endif
     }
     inline variant<pair<poly, poly>, bool> RFuncReconstruct(const poly& A, int n, int m) {
-        if(n<=8)return RFuncReconstructSmall(A,n,m);
+        if(n<=MaxSmallDegree)return RFuncReconstructSmall(A,n,m);
         return RFuncReconstructReference(A,n,m);
     }
 } // namespace tool

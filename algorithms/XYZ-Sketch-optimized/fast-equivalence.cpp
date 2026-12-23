@@ -2,10 +2,10 @@
 #include "src/XYZSketch.h"
 int main(){
  std::mt19937 rr(99827007);int cases=0,accepted=0,subtraction_cells=0;
- for(int ell:{2,3,4,6,8,12,20})for(int mode=0;mode<2;++mode){
+ for(int ell:{2,3,4,6,8,10,12,20})for(int mode=0;mode<2;++mode){
   l=ell;k=mode?3:2;M=137;Hashing::SetHashMode(mode?Hashing::NAIVE:Hashing::CIRCULAR);Hashing::SetCircularA(.7243668166820519);Hashing::SetDedupHashes(true);Hashing::HashingInit(3);
   XYZSketch sketch;sketch.init();
-  for(int t=0;t<1600&&ell<=8;++t){
+  for(int t=0;t<1600&&ell<=10;++t){
    int cell=rr()%M;int kind=t%16;vi a,b;
    auto next=[&](bool membership){for(;;){int x=1+rr()%XYZ_FIELD_MASK;if(!membership||sketch.PermittedCell(cell,x))return x;}};
    if(kind<10){
@@ -23,7 +23,7 @@ int main(){
    else{sketch[cell].p.rs(l);for(int&x:sketch[cell].p.a)x=rr()&XYZ_FIELD_MASK;sketch[cell].c=rr()%(2*l+1);}
    // The old Half-GCD fallback explicitly assumes an invertible series.
    // Zero constants are tested against its guarded small-cell path only.
-   if(l>8&&!sketch[cell].p.v(0))continue;
+   if(l>10&&!sketch[cell].p.v(0))continue;
    unsigned seed=rr();rng.seed(seed);auto before=sketch.PureCellVerifyV10(cell);auto before_rng=rng();
    rng.seed(seed);auto after=sketch.PureCellVerify(cell);auto after_rng=rng();
    if(before!=after||before_rng!=after_rng){std::cerr<<"short mismatch ell="<<ell<<" kind="<<kind<<" t="<<t<<" rng="<<(before_rng==after_rng)<<"\n";return 1;}

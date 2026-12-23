@@ -370,7 +370,9 @@ namespace tool {
     // p / q mod x^n = A; deg p + deg q <= n; deg p - deg q = m; p, q monic
     // A invertible
     inline variant<pair<poly, poly>, bool> RFuncReconstruct(poly A, int n, int m) {
-        if(A == plv({1})) {
+        // At |m|=n, a monic degree-n factor Z^n+1 truncates to one.
+        // Keep the degree information and run the ordinary reconstruction.
+        if(m != n && m != -n && A == plv({1})) {
             if(m != 0) return false;
             return make_pair(plv({1}), plv({1}));
         }

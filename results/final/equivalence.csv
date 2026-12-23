@@ -1,0 +1,3 @@
+d,M,trials,successes,failures,wrong,rate,wilson_lo,wilson_hi,observed_target,lower_meets_target
+300,64,100,90,10,0,0.9,0.8256343384950866,0.9447708629393249,True,False
+300,65,100,93,7,0,0.93,0.862504852609265,0.9656807389327274,True,False

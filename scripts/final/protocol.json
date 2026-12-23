@@ -1,0 +1,234 @@
+{
+  "change": "At d=300 raise XYZ to 65. The prior IBLT+SC Wilson interval crossed 90%, so give SC the same relative margin (ceil(462 * 65/64) = 470). Keep standard IBLT fixed. Show the original points separately.",
+  "n": 10000000,
+  "policy": "Observed success >= 90% on held-out differences. Report pointwise Wilson intervals and mark misses. No tuning on these trials.",
+  "profiles": {
+    "100": {
+      "external_iblt": [
+        94,
+        4,
+        0,
+        0
+      ],
+      "iblt_sc": [
+        172,
+        4,
+        1,
+        0
+      ],
+      "xyz": [
+        23,
+        2,
+        1,
+        0.7243668166820519
+      ]
+    },
+    "300": {
+      "external_iblt": [
+        273,
+        4,
+        0,
+        0
+      ],
+      "iblt_sc": [
+        470,
+        4,
+        4,
+        0
+      ],
+      "xyz": [
+        65,
+        2,
+        2,
+        0.7243668166820519
+      ]
+    },
+    "1000": {
+      "external_iblt": [
+        890,
+        4,
+        0,
+        0
+      ],
+      "iblt_sc": [
+        1430,
+        5,
+        6,
+        0
+      ],
+      "xyz": [
+        204,
+        2,
+        2,
+        0.7243668166820519
+      ]
+    },
+    "3000": {
+      "external_iblt": [
+        2640,
+        4,
+        0,
+        0
+      ],
+      "iblt_sc": [
+        3930,
+        4,
+        8,
+        0
+      ],
+      "xyz": [
+        594,
+        2,
+        3,
+        0.7243668166820519
+      ]
+    },
+    "10000": {
+      "external_iblt": [
+        8750,
+        4,
+        0,
+        0
+      ],
+      "iblt_sc": [
+        12300,
+        4,
+        12,
+        0
+      ],
+      "xyz": [
+        1900,
+        2,
+        5,
+        0.7243668166820519
+      ]
+    },
+    "30000": {
+      "external_iblt": [
+        26100,
+        4,
+        0,
+        0
+      ],
+      "iblt_sc": [
+        35100,
+        4,
+        16,
+        0
+      ],
+      "xyz": [
+        5580,
+        2,
+        7,
+        0.7243668166820519
+      ]
+    },
+    "100000": {
+      "external_iblt": [
+        87000,
+        4,
+        0,
+        0
+      ],
+      "iblt_sc": [
+        112000,
+        5,
+        24,
+        0
+      ],
+      "xyz": [
+        18000,
+        2,
+        10,
+        0.7243668166820519
+      ]
+    },
+    "300000": {
+      "external_iblt": [
+        259500,
+        4,
+        0,
+        0
+      ],
+      "iblt_sc": [
+        327000,
+        5,
+        34,
+        0
+      ],
+      "xyz": [
+        53400,
+        2,
+        14,
+        0.7243668166820519
+      ]
+    },
+    "1000000": {
+      "external_iblt": [
+        865000,
+        4,
+        0,
+        0
+      ],
+      "iblt_sc": [
+        1060000,
+        5,
+        51,
+        0
+      ],
+      "xyz": [
+        176000,
+        2,
+        21,
+        0.7243668166820519
+      ]
+    }
+  },
+  "reliability": {
+    "100": 5000,
+    "300": 5000,
+    "1000": 5000,
+    "3000": 3000,
+    "10000": 1000,
+    "30000": 500,
+    "100000": 300,
+    "300000": 150,
+    "1000000": 100
+  },
+  "retry": "On explicit decode failure double table resources once and rebuild both sides. Add one request byte. Record any unresolved attempt.",
+  "seed_domain": "paper223-frozen-v2",
+  "target": 0.9,
+  "timing": "One measurement per method on each of 30 paired full inputs, both successes and failures. Rotate order on one pinned CPU per input. Include the original repeated-checksum IBLT at 100000.",
+  "trial_ids": [
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64
+  ]
+}

@@ -8,7 +8,7 @@ int main(){
   TraceMod(p,old,param,xyz_field);XYZTraceMod(p,now,param,xyz_field);
   if(old!=now){std::cerr<<"trace mismatch degree="<<d<<" case="<<t<<"\n";return 1;}++trace_cases;
  }
- for(int degree=0;degree<=8;++degree)for(int t=0;t<600;++t){
+ for(int degree=0;degree<=10;++degree)for(int t=0;t<600;++t){
   poly input(degree+1);for(int&x:input.a)x=rr()&XYZ_FIELD_MASK;input[degree]=1+rr()%XYZ_FIELD_MASK;
   if(t%3!=0){input=plv({1});for(int i=0;i<degree;++i){int root=1+rr()%XYZ_FIELD_MASK;if(t%7==0 && i<2)root=151;input=input*plv({root,1});}input=(1+rr()%XYZ_FIELD_MASK)*input;}
   unsigned seed=rr();rng.seed(seed);auto old=tool::findAllRootsReference(input);auto old_rng=rng;

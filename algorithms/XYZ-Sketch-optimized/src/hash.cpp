@@ -23,6 +23,12 @@ namespace MurmurHash {
 }
 
 namespace Hashing {
+    // The held-key stress experiment varies only placement, never checksums.
+#ifdef XYZ_PLACEMENT_EXPERIMENT
+    std::uint32_t placement_salt = 0;
+#else
+    constexpr std::uint32_t placement_salt = 0;
+#endif
     HashMode CurrentHashMode = CIRCULAR;
     double CircularA = 0.0;
     bool DedupHashes = false;
@@ -47,9 +53,9 @@ namespace Hashing {
         cached_circular_base_range=std::min(M,naive+int(std::floor(CircularA*double(RangeLength))));
         offset_remainder.Reset(RangeLength);naive_anchor_remainder.Reset(naive);circular_anchor_remainder.Reset(cached_circular_base_range);
     }
-    std::uint32_t PlacementOffset(int x,int index){return offset_remainder(MurmurHash::Hash(x,index));}
-    std::uint32_t PlacementOffset(const MurmurHash::PreparedInt& x,int index){return offset_remainder(x.Hash(index));}
-    int base_h0(const MurmurHash::PreparedInt& x){return CurrentHashMode==CIRCULAR?circular_anchor_remainder(x.Hash(114514)):naive_anchor_remainder(x.Hash(114514));}
+    std::uint32_t PlacementOffset(int x,int index){return offset_remainder(MurmurHash::Hash(x,placement_salt ^ index));}
+    std::uint32_t PlacementOffset(const MurmurHash::PreparedInt& x,int index){return offset_remainder(x.Hash(placement_salt ^ index));}
+    int base_h0(const MurmurHash::PreparedInt& x){return CurrentHashMode==CIRCULAR?circular_anchor_remainder(x.Hash(placement_salt ^ 114514)):naive_anchor_remainder(x.Hash(placement_salt ^ 114514));}
     int JoinLocation(int anchor,std::uint32_t offset){
         std::uint32_t value=std::uint32_t(anchor)+offset;
         if(CurrentHashMode==CIRCULAR && value>=std::uint32_t(M))value-=M;return int(value);
@@ -92,10 +98,10 @@ namespace Hashing {
     }
 
     static int circular_base_h0(int x) {
-        return circular_anchor_remainder(MurmurHash::Hash(x,114514));
+        return circular_anchor_remainder(MurmurHash::Hash(x,placement_salt ^ 114514));
     }
     static int naive_base_h0(int x) {
-        return naive_anchor_remainder(MurmurHash::Hash(x,114514));
+        return naive_anchor_remainder(MurmurHash::Hash(x,placement_salt ^ 114514));
     }
     int base_h0(int x) {
         return CurrentHashMode == CIRCULAR ? circular_base_h0(x) : naive_base_h0(x);
