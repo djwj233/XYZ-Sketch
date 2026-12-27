@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="276" viewBox="0 0 1200 276" role="img" font-family="Arial, Helvetica, sans-serif"><title>Communication ratio by field at d = 100,000</title><rect width="100%" height="100%" fill="#fff"/>
+<line x1="208" y1="27" x2="235" y2="27" stroke="#113E43" stroke-width="12" stroke-dasharray="none"/>
+<text x="246" y="33" text-anchor="start" font-size="17" font-weight="400" fill="#354858">Data</text>
+<line x1="498" y1="27" x2="525" y2="27" stroke="#2470B5" stroke-width="12" stroke-dasharray="none"/>
+<text x="536" y="33" text-anchor="start" font-size="17" font-weight="400" fill="#354858">Counter + metadata</text>
+<line x1="788" y1="27" x2="815" y2="27" stroke="#C44D10" stroke-width="12" stroke-dasharray="none"/>
+<text x="826" y="33" text-anchor="start" font-size="17" font-weight="400" fill="#354858">Checksum</text>
+<text x="127" y="98" text-anchor="end" font-size="18" font-weight="600" fill="#354858">XYZ</text>
+<rect x="145" y="73" width="324" height="38" fill="#113E43"/>
+<rect x="469" y="73" width="7.2" height="38" fill="#2470B5"/>
+<rect x="476.2" y="73" width="0" height="38" fill="#C44D10"/>
+<text x="488.2" y="98" text-anchor="start" font-size="18" font-weight="600" fill="#354858">1.104</text>
+<text x="127" y="165" text-anchor="end" font-size="18" font-weight="600" fill="#354858">IBLT</text>
+<rect x="145" y="140" width="391.5" height="38" fill="#113E43"/>
+<rect x="536.5" y="140" width="95.229" height="38" fill="#2470B5"/>
+<rect x="631.729" y="140" width="417.6" height="38" fill="#C44D10"/>
+<text x="1061.33" y="165" text-anchor="start" font-size="18" font-weight="600" fill="#354858">3.014</text>
+<text x="127" y="232" text-anchor="end" font-size="18" font-weight="600" fill="#354858">IBLT+SC</text>
+<rect x="145" y="207" width="336" height="38" fill="#113E43"/>
+<rect x="481" y="207" width="82.5934" height="38" fill="#2470B5"/>
+<rect x="563.593" y="207" width="358.4" height="38" fill="#C44D10"/>
+<text x="933.993" y="232" text-anchor="start" font-size="18" font-weight="600" fill="#354858">2.590</text>
+</svg>

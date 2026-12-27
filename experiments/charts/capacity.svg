@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="405" viewBox="0 0 1200 405" role="img" font-family="Arial, Helvetica, sans-serif"><title>Capacity sweep</title><rect width="100%" height="100%" fill="#fff"/>
+<line x1="428" y1="28" x2="460" y2="28" stroke="#113E43" stroke-width="2.8" stroke-dasharray="none"/>
+<circle r="4" transform="translate(444 28)" fill="#113E43" stroke="#113E43"><title></title></circle>
+<text x="469" y="34" text-anchor="start" font-size="17" font-weight="400" fill="#354858">k = 2</text>
+<line x1="600" y1="28" x2="632" y2="28" stroke="#2470B5" stroke-width="2.8" stroke-dasharray="9 4"/>
+<rect x="-4" y="-4" width="8" height="8" transform="translate(616 28)" fill="#2470B5" stroke="#2470B5"><title></title></rect>
+<text x="641" y="34" text-anchor="start" font-size="17" font-weight="400" fill="#354858">k = 3</text>
+<text x="62" y="73" text-anchor="start" font-size="18" font-weight="600" fill="#132E45">Communication ratio</text>
+<line x1="62" y1="329" x2="368" y2="329" stroke="#D9E4E9" stroke-width="1" stroke-dasharray="none"/>
+<text x="53" y="334" text-anchor="end" font-size="14" font-weight="400" fill="#354858">1.08</text>
+<line x1="62" y1="270.5" x2="368" y2="270.5" stroke="#D9E4E9" stroke-width="1" stroke-dasharray="none"/>
+<text x="53" y="275.5" text-anchor="end" font-size="14" font-weight="400" fill="#354858">1.12</text>
+<line x1="62" y1="212" x2="368" y2="212" stroke="#D9E4E9" stroke-width="1" stroke-dasharray="none"/>
+<text x="53" y="217" text-anchor="end" font-size="14" font-weight="400" fill="#354858">1.16</text>
+<line x1="62" y1="153.5" x2="368" y2="153.5" stroke="#D9E4E9" stroke-width="1" stroke-dasharray="none"/>
+<text x="53" y="158.5" text-anchor="end" font-size="14" font-weight="400" fill="#354858">1.2</text>
+<line x1="62" y1="95" x2="368" y2="95" stroke="#D9E4E9" stroke-width="1" stroke-dasharray="none"/>
+<text x="53" y="100" text-anchor="end" font-size="14" font-weight="400" fill="#354858">1.24</text>
+<line x1="62" y1="329" x2="62" y2="334" stroke="#718594" stroke-width="1" stroke-dasharray="none"/>
+<text x="62" y="353" text-anchor="middle" font-size="14" font-weight="400" fill="#354858">2</text>
+<line x1="100.25" y1="329" x2="100.25" y2="334" stroke="#718594" stroke-width="1" stroke-dasharray="none"/>
+<text x="100.25" y="353" text-anchor="middle" font-size="14" font-weight="400" fill="#354858">3</text>
+<line x1="138.5" y1="329" x2="138.5" y2="334" stroke="#718594" stroke-width="1" stroke-dasharray="none"/>
+<text x="138.5" y="353" text-anchor="middle" font-size="14" font-weight="400" fill="#354858">4</text>
+<line x1="215" y1="329" x2="215" y2="334" stroke="#718594" stroke-width="1" stroke-dasharray="none"/>
+<text x="215" y="353" text-anchor="middle" font-size="14" font-weight="400" fill="#354858">6</text>
+<line x1="291.5" y1="329" x2="291.5" y2="334" stroke="#718594" stroke-width="1" stroke-dasharray="none"/>
+<text x="291.5" y="353" text-anchor="middle" font-size="14" font-weight="400" fill="#354858">8</text>
+<line x1="368" y1="329" x2="368" y2="334" stroke="#718594" stroke-width="1" stroke-dasharray="none"/>
+<text x="368" y="353" text-anchor="middle" font-size="14" font-weight="400" fill="#354858">10</text>
+<line x1="62" y1="95" x2="62" y2="329" stroke="#718594" stroke-width="1" stroke-dasharray="none"/>
+<line x1="62" y1="329" x2="368" y2="329" stroke="#718594" stroke-width="1" stroke-dasharray="none"/>
+<text x="215" y="384" text-anchor="middle" font-size="16" font-weight="400" fill="#354858">Cell capacity ℓ</text>
+<polyline points="62.000,176.315 100.250,203.810 138.500,203.810 215.000,222.140 291.500,236.375 368.000,243.200" fill="none" stroke="#2470B5" stroke-width="2.8" stroke-dasharray="9 4"/>
+<rect x="-4" y="-4" width="8" height="8" transform="translate(62 176.315)" fill="#2470B5" stroke="#2470B5"><title>k = 3, ell = 2, R = 1.1844</title></rect>
+<rect x="-4" y="-4" width="8" height="8" transform="translate(100.25 203.81)" fill="#2470B5" stroke="#2470B5"><title>k = 3, ell = 3, R = 1.1656</title></rect>
+<rect x="-4" y="-4" width="8" height="8" transform="translate(138.5 203.81)" fill="#2470B5" stroke="#2470B5"><title>k = 3, ell = 4, R = 1.1656</title></rect>
+<rect x="-4" y="-4" width="8" height="8" transform="translate(215 222.14)" fill="#2470B5" stroke="#2470B5"><title>k = 3, ell = 6, R = 1.15307</title></rect>
+<rect x="-4" y="-4" width="8" height="8" transform="translate(291.5 236.375)" fill="#2470B5" stroke="#2470B5"><title>k = 3, ell = 8, R = 1.14333</title></rect>
+<rect x="-4" y="-4" width="8" height="8" transform="translate(368 243.2)" fill="#2470B5" stroke="#2470B5"><title>k = 3, ell = 10, R = 1.13867</title></rect>
+<polyline points="62.000,121.033 100.250,240.080 138.500,252.170 215.000,293.900 291.500,284.150 368.000,302.675" fill="none" stroke="#113E43" stroke-width="2.8" stroke-dasharray="none"/>
+<circle r="4" transform="translate(62 121.033)" fill="#113E43" stroke="#113E43"><title>k = 2, ell = 2, R = 1.2222</title></circle>
+<circle r="4" transform="translate(100.25 240.08)" fill="#113E43" stroke="#113E43"><title>k = 2, ell = 3, R = 1.1408</title></circle>
+<circle r="4" transform="translate(138.5 252.17)" fill="#113E43" stroke="#113E43"><title>k = 2, ell = 4, R = 1.13253</title></circle>
+<circle r="4" transform="translate(215 293.9)" fill="#113E43" stroke="#113E43"><title>k = 2, ell = 6, R = 1.104</title></circle>
+<circle r="4" transform="translate(291.5 284.15)" fill="#113E43" stroke="#113E43"><title>k = 2, ell = 8, R = 1.11067</title></circle>
+<circle r="4" transform="translate(368 302.675)" fill="#113E43" stroke="#113E43"><title>k = 2, ell = 10, R = 1.098</title></circle>
+<text x="462" y="73" text-anchor="start" font-size="18" font-weight="600" fill="#132E45">Update · ns/item</text>
+<line x1="462" y1="329" x2="768" y2="329" stroke="#D9E4E9" stroke-width="1" stroke-dasharray="none"/>
+<text x="453" y="334" text-anchor="end" font-size="14" font-weight="400" fill="#354858">20</text>
+<line x1="462" y1="290" x2="768" y2="290" stroke="#D9E4E9" stroke-width="1" stroke-dasharray="none"/>
+<text x="453" y="295" text-anchor="end" font-size="14" font-weight="400" fill="#354858">30</text>
+<line x1="462" y1="251" x2="768" y2="251" stroke="#D9E4E9" stroke-width="1" stroke-dasharray="none"/>
+<text x="453" y="256" text-anchor="end" font-size="14" font-weight="400" fill="#354858">40</text>
+<line x1="462" y1="212" x2="768" y2="212" stroke="#D9E4E9" stroke-width="1" stroke-dasharray="none"/>
+<text x="453" y="217" text-anchor="end" font-size="14" font-weight="400" fill="#354858">50</text>
+<line x1="462" y1="173" x2="768" y2="173" stroke="#D9E4E9" stroke-width="1" stroke-dasharray="none"/>
+<text x="453" y="178" text-anchor="end" font-size="14" font-weight="400" fill="#354858">60</text>
+<line x1="462" y1="134" x2="768" y2="134" stroke="#D9E4E9" stroke-width="1" stroke-dasharray="none"/>
+<text x="453" y="139" text-anchor="end" font-size="14" font-weight="400" fill="#354858">70</text>
+<line x1="462" y1="95" x2="768" y2="95" stroke="#D9E4E9" stroke-width="1" stroke-dasharray="none"/>
+<text x="453" y="100" text-anchor="end" font-size="14" font-weight="400" fill="#354858">80</text>
+<line x1="462" y1="329" x2="462" y2="334" stroke="#718594" stroke-width="1" stroke-dasharray="none"/>
+<text x="462" y="353" text-anchor="middle" font-size="14" font-weight="400" fill="#354858">2</text>
+<line x1="500.25" y1="329" x2="500.25" y2="334" stroke="#718594" stroke-width="1" stroke-dasharray="none"/>
+<text x="500.25" y="353" text-anchor="middle" font-size="14" font-weight="400" fill="#354858">3</text>
+<line x1="538.5" y1="329" x2="538.5" y2="334" stroke="#718594" stroke-width="1" stroke-dasharray="none"/>
+<text x="538.5" y="353" text-anchor="middle" font-size="14" font-weight="400" fill="#354858">4</text>
+<line x1="615" y1="329" x2="615" y2="334" stroke="#718594" stroke-width="1" stroke-dasharray="none"/>
+<text x="615" y="353" text-anchor="middle" font-size="14" font-weight="400" fill="#354858">6</text>
+<line x1="691.5" y1="329" x2="691.5" y2="334" stroke="#718594" stroke-width="1" stroke-dasharray="none"/>
+<text x="691.5" y="353" text-anchor="middle" font-size="14" font-weight="400" fill="#354858">8</text>
+<line x1="768" y1="329" x2="768" y2="334" stroke="#718594" stroke-width="1" stroke-dasharray="none"/>
+<text x="768" y="353" text-anchor="middle" font-size="14" font-weight="400" fill="#354858">10</text>
+<line x1="462" y1="95" x2="462" y2="329" stroke="#718594" stroke-width="1" stroke-dasharray="none"/>
+<line x1="462" y1="329" x2="768" y2="329" stroke="#718594" stroke-width="1" stroke-dasharray="none"/>
+<text x="615" y="384" text-anchor="middle" font-size="16" font-weight="400" fill="#354858">Cell capacity ℓ</text>
+<polyline points="462.000,176.196 500.250,144.722 538.500,156.846 615.000,154.728 691.500,154.850 768.000,134.646" fill="none" stroke="#2470B5" stroke-width="2.8" stroke-dasharray="9 4"/>
+<rect x="-4" y="-4" width="8" height="8" transform="translate(462 176.196)" fill="#2470B5" stroke="#2470B5"><title>k = 3, ell = 2, update_ns = 59.1805</title></rect>
+<rect x="-4" y="-4" width="8" height="8" transform="translate(500.25 144.722)" fill="#2470B5" stroke="#2470B5"><title>k = 3, ell = 3, update_ns = 67.2508</title></rect>
+<rect x="-4" y="-4" width="8" height="8" transform="translate(538.5 156.846)" fill="#2470B5" stroke="#2470B5"><title>k = 3, ell = 4, update_ns = 64.1421</title></rect>
+<rect x="-4" y="-4" width="8" height="8" transform="translate(615 154.728)" fill="#2470B5" stroke="#2470B5"><title>k = 3, ell = 6, update_ns = 64.6851</title></rect>
+<rect x="-4" y="-4" width="8" height="8" transform="translate(691.5 154.85)" fill="#2470B5" stroke="#2470B5"><title>k = 3, ell = 8, update_ns = 64.6537</title></rect>
+<rect x="-4" y="-4" width="8" height="8" transform="translate(768 134.646)" fill="#2470B5" stroke="#2470B5"><title>k = 3, ell = 10, update_ns = 69.8343</title></rect>
+<polyline points="462.000,289.640 500.250,255.028 538.500,266.003 615.000,267.347 691.500,258.245 768.000,248.796" fill="none" stroke="#113E43" stroke-width="2.8" stroke-dasharray="none"/>
+<circle r="4" transform="translate(462 289.64)" fill="#113E43" stroke="#113E43"><title>k = 2, ell = 2, update_ns = 30.0924</title></circle>
+<circle r="4" transform="translate(500.25 255.028)" fill="#113E43" stroke="#113E43"><title>k = 2, ell = 3, update_ns = 38.9673</title></circle>
+<circle r="4" transform="translate(538.5 266.003)" fill="#113E43" stroke="#113E43"><title>k = 2, ell = 4, update_ns = 36.1531</title></circle>
+<circle r="4" transform="translate(615 267.347)" fill="#113E43" stroke="#113E43"><title>k = 2, ell = 6, update_ns = 35.8084</title></circle>
+<circle r="4" transform="translate(691.5 258.245)" fill="#113E43" stroke="#113E43"><title>k = 2, ell = 8, update_ns = 38.1422</title></circle>
+<circle r="4" transform="translate(768 248.796)" fill="#113E43" stroke="#113E43"><title>k = 2, ell = 10, update_ns = 40.5651</title></circle>
+<text x="862" y="73" text-anchor="start" font-size="18" font-weight="600" fill="#132E45">Decode · µs/diff</text>
+<line x1="862" y1="329" x2="1168" y2="329" stroke="#D9E4E9" stroke-width="1" stroke-dasharray="none"/>
+<text x="853" y="334" text-anchor="end" font-size="14" font-weight="400" fill="#354858">0</text>
+<line x1="862" y1="270.5" x2="1168" y2="270.5" stroke="#D9E4E9" stroke-width="1" stroke-dasharray="none"/>
+<text x="853" y="275.5" text-anchor="end" font-size="14" font-weight="400" fill="#354858">0.5</text>
+<line x1="862" y1="212" x2="1168" y2="212" stroke="#D9E4E9" stroke-width="1" stroke-dasharray="none"/>
+<text x="853" y="217" text-anchor="end" font-size="14" font-weight="400" fill="#354858">1</text>
+<line x1="862" y1="153.5" x2="1168" y2="153.5" stroke="#D9E4E9" stroke-width="1" stroke-dasharray="none"/>
+<text x="853" y="158.5" text-anchor="end" font-size="14" font-weight="400" fill="#354858">1.5</text>
+<line x1="862" y1="95" x2="1168" y2="95" stroke="#D9E4E9" stroke-width="1" stroke-dasharray="none"/>
+<text x="853" y="100" text-anchor="end" font-size="14" font-weight="400" fill="#354858">2</text>
+<line x1="862" y1="329" x2="862" y2="334" stroke="#718594" stroke-width="1" stroke-dasharray="none"/>
+<text x="862" y="353" text-anchor="middle" font-size="14" font-weight="400" fill="#354858">2</text>
+<line x1="900.25" y1="329" x2="900.25" y2="334" stroke="#718594" stroke-width="1" stroke-dasharray="none"/>
+<text x="900.25" y="353" text-anchor="middle" font-size="14" font-weight="400" fill="#354858">3</text>
+<line x1="938.5" y1="329" x2="938.5" y2="334" stroke="#718594" stroke-width="1" stroke-dasharray="none"/>
+<text x="938.5" y="353" text-anchor="middle" font-size="14" font-weight="400" fill="#354858">4</text>
+<line x1="1015" y1="329" x2="1015" y2="334" stroke="#718594" stroke-width="1" stroke-dasharray="none"/>
+<text x="1015" y="353" text-anchor="middle" font-size="14" font-weight="400" fill="#354858">6</text>
+<line x1="1091.5" y1="329" x2="1091.5" y2="334" stroke="#718594" stroke-width="1" stroke-dasharray="none"/>
+<text x="1091.5" y="353" text-anchor="middle" font-size="14" font-weight="400" fill="#354858">8</text>
+<line x1="1168" y1="329" x2="1168" y2="334" stroke="#718594" stroke-width="1" stroke-dasharray="none"/>
+<text x="1168" y="353" text-anchor="middle" font-size="14" font-weight="400" fill="#354858">10</text>
+<line x1="862" y1="95" x2="862" y2="329" stroke="#718594" stroke-width="1" stroke-dasharray="none"/>
+<line x1="862" y1="329" x2="1168" y2="329" stroke="#718594" stroke-width="1" stroke-dasharray="none"/>
+<text x="1015" y="384" text-anchor="middle" font-size="16" font-weight="400" fill="#354858">Cell capacity ℓ</text>
+<polyline points="862.000,253.624 900.250,217.036 938.500,201.432 1015.000,175.815 1091.500,142.878 1168.000,108.688" fill="none" stroke="#2470B5" stroke-width="2.8" stroke-dasharray="9 4"/>
+<rect x="-4" y="-4" width="8" height="8" transform="translate(862 253.624)" fill="#2470B5" stroke="#2470B5"><title>k = 3, ell = 2, decode_ms = 64.4236</title></rect>
+<rect x="-4" y="-4" width="8" height="8" transform="translate(900.25 217.036)" fill="#2470B5" stroke="#2470B5"><title>k = 3, ell = 3, decode_ms = 95.6956</title></rect>
+<rect x="-4" y="-4" width="8" height="8" transform="translate(938.5 201.432)" fill="#2470B5" stroke="#2470B5"><title>k = 3, ell = 4, decode_ms = 109.033</title></rect>
+<rect x="-4" y="-4" width="8" height="8" transform="translate(1015 175.815)" fill="#2470B5" stroke="#2470B5"><title>k = 3, ell = 6, decode_ms = 130.927</title></rect>
+<rect x="-4" y="-4" width="8" height="8" transform="translate(1091.5 142.878)" fill="#2470B5" stroke="#2470B5"><title>k = 3, ell = 8, decode_ms = 159.078</title></rect>
+<rect x="-4" y="-4" width="8" height="8" transform="translate(1168 108.688)" fill="#2470B5" stroke="#2470B5"><title>k = 3, ell = 10, decode_ms = 188.301</title></rect>
+<polyline points="862.000,274.307 900.250,251.330 938.500,242.604 1015.000,219.313 1091.500,200.724 1168.000,173.951" fill="none" stroke="#113E43" stroke-width="2.8" stroke-dasharray="none"/>
+<circle r="4" transform="translate(862 274.307)" fill="#113E43" stroke="#113E43"><title>k = 2, ell = 2, decode_ms = 46.7464</title></circle>
+<circle r="4" transform="translate(900.25 251.33)" fill="#113E43" stroke="#113E43"><title>k = 2, ell = 3, decode_ms = 66.3845</title></circle>
+<circle r="4" transform="translate(938.5 242.604)" fill="#113E43" stroke="#113E43"><title>k = 2, ell = 4, decode_ms = 73.8426</title></circle>
+<circle r="4" transform="translate(1015 219.313)" fill="#113E43" stroke="#113E43"><title>k = 2, ell = 6, decode_ms = 93.75</title></circle>
+<circle r="4" transform="translate(1091.5 200.724)" fill="#113E43" stroke="#113E43"><title>k = 2, ell = 8, decode_ms = 109.638</title></circle>
+<circle r="4" transform="translate(1168 173.951)" fill="#113E43" stroke="#113E43"><title>k = 2, ell = 10, decode_ms = 132.521</title></circle>
+</svg>

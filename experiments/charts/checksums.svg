@@ -1,0 +1,188 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="405" viewBox="0 0 1200 405" role="img" font-family="Arial, Helvetica, sans-serif"><title>Checksum sweep</title><rect width="100%" height="100%" fill="#fff"/>
+<line x1="428" y1="28" x2="460" y2="28" stroke="#113E43" stroke-width="2.8" stroke-dasharray="none"/>
+<circle r="4" transform="translate(444 28)" fill="#113E43" stroke="#113E43"><title></title></circle>
+<text x="469" y="34" text-anchor="start" font-size="17" font-weight="400" fill="#354858">d = 100,000</text>
+<line x1="600" y1="28" x2="632" y2="28" stroke="#2470B5" stroke-width="2.8" stroke-dasharray="9 4"/>
+<rect x="-4" y="-4" width="8" height="8" transform="translate(616 28)" fill="#2470B5" stroke="#2470B5"><title></title></rect>
+<text x="641" y="34" text-anchor="start" font-size="17" font-weight="400" fill="#354858">d = 1,000,000</text>
+<text x="62" y="73" text-anchor="start" font-size="18" font-weight="600" fill="#132E45">Recovery · no rehashing</text>
+<line x1="62" y1="329" x2="568" y2="329" stroke="#D9E4E9" stroke-width="1" stroke-dasharray="none"/>
+<text x="53" y="334" text-anchor="end" font-size="14" font-weight="400" fill="#354858">0</text>
+<line x1="62" y1="282.2" x2="568" y2="282.2" stroke="#D9E4E9" stroke-width="1" stroke-dasharray="none"/>
+<text x="53" y="287.2" text-anchor="end" font-size="14" font-weight="400" fill="#354858">0.2</text>
+<line x1="62" y1="235.4" x2="568" y2="235.4" stroke="#D9E4E9" stroke-width="1" stroke-dasharray="none"/>
+<text x="53" y="240.4" text-anchor="end" font-size="14" font-weight="400" fill="#354858">0.4</text>
+<line x1="62" y1="188.6" x2="568" y2="188.6" stroke="#D9E4E9" stroke-width="1" stroke-dasharray="none"/>
+<text x="53" y="193.6" text-anchor="end" font-size="14" font-weight="400" fill="#354858">0.6</text>
+<line x1="62" y1="141.8" x2="568" y2="141.8" stroke="#D9E4E9" stroke-width="1" stroke-dasharray="none"/>
+<text x="53" y="146.8" text-anchor="end" font-size="14" font-weight="400" fill="#354858">0.8</text>
+<line x1="62" y1="95" x2="568" y2="95" stroke="#D9E4E9" stroke-width="1" stroke-dasharray="none"/>
+<text x="53" y="100" text-anchor="end" font-size="14" font-weight="400" fill="#354858">1</text>
+<line x1="62" y1="329" x2="62" y2="334" stroke="#718594" stroke-width="1" stroke-dasharray="none"/>
+<text x="62" y="353" text-anchor="middle" font-size="14" font-weight="400" fill="#354858">0</text>
+<line x1="125.25" y1="329" x2="125.25" y2="334" stroke="#718594" stroke-width="1" stroke-dasharray="none"/>
+<text x="125.25" y="353" text-anchor="middle" font-size="14" font-weight="400" fill="#354858">4</text>
+<line x1="188.5" y1="329" x2="188.5" y2="334" stroke="#718594" stroke-width="1" stroke-dasharray="none"/>
+<text x="188.5" y="353" text-anchor="middle" font-size="14" font-weight="400" fill="#354858">8</text>
+<line x1="251.75" y1="329" x2="251.75" y2="334" stroke="#718594" stroke-width="1" stroke-dasharray="none"/>
+<text x="251.75" y="353" text-anchor="middle" font-size="14" font-weight="400" fill="#354858">12</text>
+<line x1="315" y1="329" x2="315" y2="334" stroke="#718594" stroke-width="1" stroke-dasharray="none"/>
+<text x="315" y="353" text-anchor="middle" font-size="14" font-weight="400" fill="#354858">16</text>
+<line x1="378.25" y1="329" x2="378.25" y2="334" stroke="#718594" stroke-width="1" stroke-dasharray="none"/>
+<text x="378.25" y="353" text-anchor="middle" font-size="14" font-weight="400" fill="#354858">20</text>
+<line x1="441.5" y1="329" x2="441.5" y2="334" stroke="#718594" stroke-width="1" stroke-dasharray="none"/>
+<text x="441.5" y="353" text-anchor="middle" font-size="14" font-weight="400" fill="#354858">24</text>
+<line x1="504.75" y1="329" x2="504.75" y2="334" stroke="#718594" stroke-width="1" stroke-dasharray="none"/>
+<text x="504.75" y="353" text-anchor="middle" font-size="14" font-weight="400" fill="#354858">28</text>
+<line x1="568" y1="329" x2="568" y2="334" stroke="#718594" stroke-width="1" stroke-dasharray="none"/>
+<text x="568" y="353" text-anchor="middle" font-size="14" font-weight="400" fill="#354858">32</text>
+<line x1="62" y1="95" x2="62" y2="329" stroke="#718594" stroke-width="1" stroke-dasharray="none"/>
+<line x1="62" y1="329" x2="568" y2="329" stroke="#718594" stroke-width="1" stroke-dasharray="none"/>
+<text x="315" y="384" text-anchor="middle" font-size="16" font-weight="400" fill="#354858">Checksum length · bits</text>
+<polyline points="62.000,329.000 77.812,329.000 93.625,329.000 109.438,329.000 125.250,329.000 141.062,329.000 156.875,329.000 172.688,329.000 188.500,329.000 204.312,329.000 220.125,329.000 235.938,329.000 251.750,329.000 267.562,329.000 283.375,329.000 299.188,329.000 315.000,329.000 330.812,324.320 346.625,300.920 362.438,258.800 378.250,219.020 394.062,169.880 409.875,125.420 425.688,116.060 441.500,109.040 504.750,95.000 568.000,95.000" fill="none" stroke="#2470B5" stroke-width="2.8" stroke-dasharray="9 4"/>
+<rect x="-2.9" y="-2.9" width="5.8" height="5.8" transform="translate(62 329)" fill="#2470B5" stroke="#2470B5"><title>d = 1,000,000, bits = 0, 0 = 0</title></rect>
+<rect x="-2.9" y="-2.9" width="5.8" height="5.8" transform="translate(77.8125 329)" fill="#2470B5" stroke="#2470B5"><title>d = 1,000,000, bits = 1, 0 = 0</title></rect>
+<rect x="-2.9" y="-2.9" width="5.8" height="5.8" transform="translate(93.625 329)" fill="#2470B5" stroke="#2470B5"><title>d = 1,000,000, bits = 2, 0 = 0</title></rect>
+<rect x="-2.9" y="-2.9" width="5.8" height="5.8" transform="translate(109.438 329)" fill="#2470B5" stroke="#2470B5"><title>d = 1,000,000, bits = 3, 0 = 0</title></rect>
+<rect x="-2.9" y="-2.9" width="5.8" height="5.8" transform="translate(125.25 329)" fill="#2470B5" stroke="#2470B5"><title>d = 1,000,000, bits = 4, 0 = 0</title></rect>
+<rect x="-2.9" y="-2.9" width="5.8" height="5.8" transform="translate(141.062 329)" fill="#2470B5" stroke="#2470B5"><title>d = 1,000,000, bits = 5, 0 = 0</title></rect>
+<rect x="-2.9" y="-2.9" width="5.8" height="5.8" transform="translate(156.875 329)" fill="#2470B5" stroke="#2470B5"><title>d = 1,000,000, bits = 6, 0 = 0</title></rect>
+<rect x="-2.9" y="-2.9" width="5.8" height="5.8" transform="translate(172.688 329)" fill="#2470B5" stroke="#2470B5"><title>d = 1,000,000, bits = 7, 0 = 0</title></rect>
+<rect x="-2.9" y="-2.9" width="5.8" height="5.8" transform="translate(188.5 329)" fill="#2470B5" stroke="#2470B5"><title>d = 1,000,000, bits = 8, 0 = 0</title></rect>
+<rect x="-2.9" y="-2.9" width="5.8" height="5.8" transform="translate(204.312 329)" fill="#2470B5" stroke="#2470B5"><title>d = 1,000,000, bits = 9, 0 = 0</title></rect>
+<rect x="-2.9" y="-2.9" width="5.8" height="5.8" transform="translate(220.125 329)" fill="#2470B5" stroke="#2470B5"><title>d = 1,000,000, bits = 10, 0 = 0</title></rect>
+<rect x="-2.9" y="-2.9" width="5.8" height="5.8" transform="translate(235.938 329)" fill="#2470B5" stroke="#2470B5"><title>d = 1,000,000, bits = 11, 0 = 0</title></rect>
+<rect x="-2.9" y="-2.9" width="5.8" height="5.8" transform="translate(251.75 329)" fill="#2470B5" stroke="#2470B5"><title>d = 1,000,000, bits = 12, 0 = 0</title></rect>
+<rect x="-2.9" y="-2.9" width="5.8" height="5.8" transform="translate(267.562 329)" fill="#2470B5" stroke="#2470B5"><title>d = 1,000,000, bits = 13, 0 = 0</title></rect>
+<rect x="-2.9" y="-2.9" width="5.8" height="5.8" transform="translate(283.375 329)" fill="#2470B5" stroke="#2470B5"><title>d = 1,000,000, bits = 14, 0 = 0</title></rect>
+<rect x="-2.9" y="-2.9" width="5.8" height="5.8" transform="translate(299.188 329)" fill="#2470B5" stroke="#2470B5"><title>d = 1,000,000, bits = 15, 0 = 0</title></rect>
+<rect x="-2.9" y="-2.9" width="5.8" height="5.8" transform="translate(315 329)" fill="#2470B5" stroke="#2470B5"><title>d = 1,000,000, bits = 16, 0 = 0</title></rect>
+<rect x="-2.9" y="-2.9" width="5.8" height="5.8" transform="translate(330.812 324.32)" fill="#2470B5" stroke="#2470B5"><title>d = 1,000,000, bits = 17, 0 = 0.02</title></rect>
+<rect x="-2.9" y="-2.9" width="5.8" height="5.8" transform="translate(346.625 300.92)" fill="#2470B5" stroke="#2470B5"><title>d = 1,000,000, bits = 18, 0 = 0.12</title></rect>
+<rect x="-2.9" y="-2.9" width="5.8" height="5.8" transform="translate(362.438 258.8)" fill="#2470B5" stroke="#2470B5"><title>d = 1,000,000, bits = 19, 0 = 0.3</title></rect>
+<rect x="-2.9" y="-2.9" width="5.8" height="5.8" transform="translate(378.25 219.02)" fill="#2470B5" stroke="#2470B5"><title>d = 1,000,000, bits = 20, 0 = 0.47</title></rect>
+<rect x="-2.9" y="-2.9" width="5.8" height="5.8" transform="translate(394.062 169.88)" fill="#2470B5" stroke="#2470B5"><title>d = 1,000,000, bits = 21, 0 = 0.68</title></rect>
+<rect x="-2.9" y="-2.9" width="5.8" height="5.8" transform="translate(409.875 125.42)" fill="#2470B5" stroke="#2470B5"><title>d = 1,000,000, bits = 22, 0 = 0.87</title></rect>
+<rect x="-2.9" y="-2.9" width="5.8" height="5.8" transform="translate(425.688 116.06)" fill="#2470B5" stroke="#2470B5"><title>d = 1,000,000, bits = 23, 0 = 0.91</title></rect>
+<rect x="-2.9" y="-2.9" width="5.8" height="5.8" transform="translate(441.5 109.04)" fill="#2470B5" stroke="#2470B5"><title>d = 1,000,000, bits = 24, 0 = 0.94</title></rect>
+<rect x="-2.9" y="-2.9" width="5.8" height="5.8" transform="translate(504.75 95)" fill="#2470B5" stroke="#2470B5"><title>d = 1,000,000, bits = 28, 0 = 1</title></rect>
+<rect x="-2.9" y="-2.9" width="5.8" height="5.8" transform="translate(568 95)" fill="#2470B5" stroke="#2470B5"><title>d = 1,000,000, bits = 32, 0 = 1</title></rect>
+<polyline points="62.000,329.000 77.812,329.000 93.625,329.000 109.438,329.000 125.250,329.000 141.062,329.000 156.875,329.000 172.688,329.000 188.500,329.000 204.312,329.000 220.125,329.000 235.938,329.000 251.750,329.000 267.562,329.000 283.375,329.000 299.188,300.920 315.000,237.740 330.812,190.940 346.625,160.520 362.438,125.420 378.250,104.360 394.062,102.020 409.875,97.340 425.688,97.340 441.500,95.000 504.750,95.000 568.000,95.000" fill="none" stroke="#113E43" stroke-width="2.8" stroke-dasharray="none"/>
+<circle r="2.9" transform="translate(62 329)" fill="#113E43" stroke="#113E43"><title>d = 100,000, bits = 0, 0 = 0</title></circle>
+<circle r="2.9" transform="translate(77.8125 329)" fill="#113E43" stroke="#113E43"><title>d = 100,000, bits = 1, 0 = 0</title></circle>
+<circle r="2.9" transform="translate(93.625 329)" fill="#113E43" stroke="#113E43"><title>d = 100,000, bits = 2, 0 = 0</title></circle>
+<circle r="2.9" transform="translate(109.438 329)" fill="#113E43" stroke="#113E43"><title>d = 100,000, bits = 3, 0 = 0</title></circle>
+<circle r="2.9" transform="translate(125.25 329)" fill="#113E43" stroke="#113E43"><title>d = 100,000, bits = 4, 0 = 0</title></circle>
+<circle r="2.9" transform="translate(141.062 329)" fill="#113E43" stroke="#113E43"><title>d = 100,000, bits = 5, 0 = 0</title></circle>
+<circle r="2.9" transform="translate(156.875 329)" fill="#113E43" stroke="#113E43"><title>d = 100,000, bits = 6, 0 = 0</title></circle>
+<circle r="2.9" transform="translate(172.688 329)" fill="#113E43" stroke="#113E43"><title>d = 100,000, bits = 7, 0 = 0</title></circle>
+<circle r="2.9" transform="translate(188.5 329)" fill="#113E43" stroke="#113E43"><title>d = 100,000, bits = 8, 0 = 0</title></circle>
+<circle r="2.9" transform="translate(204.312 329)" fill="#113E43" stroke="#113E43"><title>d = 100,000, bits = 9, 0 = 0</title></circle>
+<circle r="2.9" transform="translate(220.125 329)" fill="#113E43" stroke="#113E43"><title>d = 100,000, bits = 10, 0 = 0</title></circle>
+<circle r="2.9" transform="translate(235.938 329)" fill="#113E43" stroke="#113E43"><title>d = 100,000, bits = 11, 0 = 0</title></circle>
+<circle r="2.9" transform="translate(251.75 329)" fill="#113E43" stroke="#113E43"><title>d = 100,000, bits = 12, 0 = 0</title></circle>
+<circle r="2.9" transform="translate(267.562 329)" fill="#113E43" stroke="#113E43"><title>d = 100,000, bits = 13, 0 = 0</title></circle>
+<circle r="2.9" transform="translate(283.375 329)" fill="#113E43" stroke="#113E43"><title>d = 100,000, bits = 14, 0 = 0</title></circle>
+<circle r="2.9" transform="translate(299.188 300.92)" fill="#113E43" stroke="#113E43"><title>d = 100,000, bits = 15, 0 = 0.12</title></circle>
+<circle r="2.9" transform="translate(315 237.74)" fill="#113E43" stroke="#113E43"><title>d = 100,000, bits = 16, 0 = 0.39</title></circle>
+<circle r="2.9" transform="translate(330.812 190.94)" fill="#113E43" stroke="#113E43"><title>d = 100,000, bits = 17, 0 = 0.59</title></circle>
+<circle r="2.9" transform="translate(346.625 160.52)" fill="#113E43" stroke="#113E43"><title>d = 100,000, bits = 18, 0 = 0.72</title></circle>
+<circle r="2.9" transform="translate(362.438 125.42)" fill="#113E43" stroke="#113E43"><title>d = 100,000, bits = 19, 0 = 0.87</title></circle>
+<circle r="2.9" transform="translate(378.25 104.36)" fill="#113E43" stroke="#113E43"><title>d = 100,000, bits = 20, 0 = 0.96</title></circle>
+<circle r="2.9" transform="translate(394.062 102.02)" fill="#113E43" stroke="#113E43"><title>d = 100,000, bits = 21, 0 = 0.97</title></circle>
+<circle r="2.9" transform="translate(409.875 97.34)" fill="#113E43" stroke="#113E43"><title>d = 100,000, bits = 22, 0 = 0.99</title></circle>
+<circle r="2.9" transform="translate(425.688 97.34)" fill="#113E43" stroke="#113E43"><title>d = 100,000, bits = 23, 0 = 0.99</title></circle>
+<circle r="2.9" transform="translate(441.5 95)" fill="#113E43" stroke="#113E43"><title>d = 100,000, bits = 24, 0 = 1</title></circle>
+<circle r="2.9" transform="translate(504.75 95)" fill="#113E43" stroke="#113E43"><title>d = 100,000, bits = 28, 0 = 1</title></circle>
+<circle r="2.9" transform="translate(568 95)" fill="#113E43" stroke="#113E43"><title>d = 100,000, bits = 32, 0 = 1</title></circle>
+<text x="662" y="73" text-anchor="start" font-size="18" font-weight="600" fill="#132E45">Recovery · with rehashing</text>
+<line x1="662" y1="329" x2="1168" y2="329" stroke="#D9E4E9" stroke-width="1" stroke-dasharray="none"/>
+<text x="653" y="334" text-anchor="end" font-size="14" font-weight="400" fill="#354858">0</text>
+<line x1="662" y1="282.2" x2="1168" y2="282.2" stroke="#D9E4E9" stroke-width="1" stroke-dasharray="none"/>
+<text x="653" y="287.2" text-anchor="end" font-size="14" font-weight="400" fill="#354858">0.2</text>
+<line x1="662" y1="235.4" x2="1168" y2="235.4" stroke="#D9E4E9" stroke-width="1" stroke-dasharray="none"/>
+<text x="653" y="240.4" text-anchor="end" font-size="14" font-weight="400" fill="#354858">0.4</text>
+<line x1="662" y1="188.6" x2="1168" y2="188.6" stroke="#D9E4E9" stroke-width="1" stroke-dasharray="none"/>
+<text x="653" y="193.6" text-anchor="end" font-size="14" font-weight="400" fill="#354858">0.6</text>
+<line x1="662" y1="141.8" x2="1168" y2="141.8" stroke="#D9E4E9" stroke-width="1" stroke-dasharray="none"/>
+<text x="653" y="146.8" text-anchor="end" font-size="14" font-weight="400" fill="#354858">0.8</text>
+<line x1="662" y1="95" x2="1168" y2="95" stroke="#D9E4E9" stroke-width="1" stroke-dasharray="none"/>
+<text x="653" y="100" text-anchor="end" font-size="14" font-weight="400" fill="#354858">1</text>
+<line x1="662" y1="329" x2="662" y2="334" stroke="#718594" stroke-width="1" stroke-dasharray="none"/>
+<text x="662" y="353" text-anchor="middle" font-size="14" font-weight="400" fill="#354858">0</text>
+<line x1="725.25" y1="329" x2="725.25" y2="334" stroke="#718594" stroke-width="1" stroke-dasharray="none"/>
+<text x="725.25" y="353" text-anchor="middle" font-size="14" font-weight="400" fill="#354858">4</text>
+<line x1="788.5" y1="329" x2="788.5" y2="334" stroke="#718594" stroke-width="1" stroke-dasharray="none"/>
+<text x="788.5" y="353" text-anchor="middle" font-size="14" font-weight="400" fill="#354858">8</text>
+<line x1="851.75" y1="329" x2="851.75" y2="334" stroke="#718594" stroke-width="1" stroke-dasharray="none"/>
+<text x="851.75" y="353" text-anchor="middle" font-size="14" font-weight="400" fill="#354858">12</text>
+<line x1="915" y1="329" x2="915" y2="334" stroke="#718594" stroke-width="1" stroke-dasharray="none"/>
+<text x="915" y="353" text-anchor="middle" font-size="14" font-weight="400" fill="#354858">16</text>
+<line x1="978.25" y1="329" x2="978.25" y2="334" stroke="#718594" stroke-width="1" stroke-dasharray="none"/>
+<text x="978.25" y="353" text-anchor="middle" font-size="14" font-weight="400" fill="#354858">20</text>
+<line x1="1041.5" y1="329" x2="1041.5" y2="334" stroke="#718594" stroke-width="1" stroke-dasharray="none"/>
+<text x="1041.5" y="353" text-anchor="middle" font-size="14" font-weight="400" fill="#354858">24</text>
+<line x1="1104.75" y1="329" x2="1104.75" y2="334" stroke="#718594" stroke-width="1" stroke-dasharray="none"/>
+<text x="1104.75" y="353" text-anchor="middle" font-size="14" font-weight="400" fill="#354858">28</text>
+<line x1="1168" y1="329" x2="1168" y2="334" stroke="#718594" stroke-width="1" stroke-dasharray="none"/>
+<text x="1168" y="353" text-anchor="middle" font-size="14" font-weight="400" fill="#354858">32</text>
+<line x1="662" y1="95" x2="662" y2="329" stroke="#718594" stroke-width="1" stroke-dasharray="none"/>
+<line x1="662" y1="329" x2="1168" y2="329" stroke="#718594" stroke-width="1" stroke-dasharray="none"/>
+<text x="915" y="384" text-anchor="middle" font-size="16" font-weight="400" fill="#354858">Checksum length · bits</text>
+<polyline points="662.000,289.220 677.812,237.740 693.625,172.220 709.438,139.460 725.250,123.080 741.062,113.720 756.875,102.020 772.688,97.340 788.500,97.340 804.312,95.000 820.125,95.000 835.938,95.000 851.750,95.000 867.562,95.000 883.375,95.000 899.188,95.000 915.000,95.000 930.812,95.000 946.625,95.000 962.438,95.000 978.250,95.000 994.062,95.000 1009.875,95.000 1025.688,95.000 1041.500,95.000 1104.750,95.000 1168.000,95.000" fill="none" stroke="#2470B5" stroke-width="2.8" stroke-dasharray="9 4"/>
+<rect x="-2.9" y="-2.9" width="5.8" height="5.8" transform="translate(662 289.22)" fill="#2470B5" stroke="#2470B5"><title>d = 1,000,000, bits = 0, 1 = 0.17</title></rect>
+<rect x="-2.9" y="-2.9" width="5.8" height="5.8" transform="translate(677.812 237.74)" fill="#2470B5" stroke="#2470B5"><title>d = 1,000,000, bits = 1, 1 = 0.39</title></rect>
+<rect x="-2.9" y="-2.9" width="5.8" height="5.8" transform="translate(693.625 172.22)" fill="#2470B5" stroke="#2470B5"><title>d = 1,000,000, bits = 2, 1 = 0.67</title></rect>
+<rect x="-2.9" y="-2.9" width="5.8" height="5.8" transform="translate(709.438 139.46)" fill="#2470B5" stroke="#2470B5"><title>d = 1,000,000, bits = 3, 1 = 0.81</title></rect>
+<rect x="-2.9" y="-2.9" width="5.8" height="5.8" transform="translate(725.25 123.08)" fill="#2470B5" stroke="#2470B5"><title>d = 1,000,000, bits = 4, 1 = 0.88</title></rect>
+<rect x="-2.9" y="-2.9" width="5.8" height="5.8" transform="translate(741.062 113.72)" fill="#2470B5" stroke="#2470B5"><title>d = 1,000,000, bits = 5, 1 = 0.92</title></rect>
+<rect x="-2.9" y="-2.9" width="5.8" height="5.8" transform="translate(756.875 102.02)" fill="#2470B5" stroke="#2470B5"><title>d = 1,000,000, bits = 6, 1 = 0.97</title></rect>
+<rect x="-2.9" y="-2.9" width="5.8" height="5.8" transform="translate(772.688 97.34)" fill="#2470B5" stroke="#2470B5"><title>d = 1,000,000, bits = 7, 1 = 0.99</title></rect>
+<rect x="-2.9" y="-2.9" width="5.8" height="5.8" transform="translate(788.5 97.34)" fill="#2470B5" stroke="#2470B5"><title>d = 1,000,000, bits = 8, 1 = 0.99</title></rect>
+<rect x="-2.9" y="-2.9" width="5.8" height="5.8" transform="translate(804.312 95)" fill="#2470B5" stroke="#2470B5"><title>d = 1,000,000, bits = 9, 1 = 1</title></rect>
+<rect x="-2.9" y="-2.9" width="5.8" height="5.8" transform="translate(820.125 95)" fill="#2470B5" stroke="#2470B5"><title>d = 1,000,000, bits = 10, 1 = 1</title></rect>
+<rect x="-2.9" y="-2.9" width="5.8" height="5.8" transform="translate(835.938 95)" fill="#2470B5" stroke="#2470B5"><title>d = 1,000,000, bits = 11, 1 = 1</title></rect>
+<rect x="-2.9" y="-2.9" width="5.8" height="5.8" transform="translate(851.75 95)" fill="#2470B5" stroke="#2470B5"><title>d = 1,000,000, bits = 12, 1 = 1</title></rect>
+<rect x="-2.9" y="-2.9" width="5.8" height="5.8" transform="translate(867.562 95)" fill="#2470B5" stroke="#2470B5"><title>d = 1,000,000, bits = 13, 1 = 1</title></rect>
+<rect x="-2.9" y="-2.9" width="5.8" height="5.8" transform="translate(883.375 95)" fill="#2470B5" stroke="#2470B5"><title>d = 1,000,000, bits = 14, 1 = 1</title></rect>
+<rect x="-2.9" y="-2.9" width="5.8" height="5.8" transform="translate(899.188 95)" fill="#2470B5" stroke="#2470B5"><title>d = 1,000,000, bits = 15, 1 = 1</title></rect>
+<rect x="-2.9" y="-2.9" width="5.8" height="5.8" transform="translate(915 95)" fill="#2470B5" stroke="#2470B5"><title>d = 1,000,000, bits = 16, 1 = 1</title></rect>
+<rect x="-2.9" y="-2.9" width="5.8" height="5.8" transform="translate(930.812 95)" fill="#2470B5" stroke="#2470B5"><title>d = 1,000,000, bits = 17, 1 = 1</title></rect>
+<rect x="-2.9" y="-2.9" width="5.8" height="5.8" transform="translate(946.625 95)" fill="#2470B5" stroke="#2470B5"><title>d = 1,000,000, bits = 18, 1 = 1</title></rect>
+<rect x="-2.9" y="-2.9" width="5.8" height="5.8" transform="translate(962.438 95)" fill="#2470B5" stroke="#2470B5"><title>d = 1,000,000, bits = 19, 1 = 1</title></rect>
+<rect x="-2.9" y="-2.9" width="5.8" height="5.8" transform="translate(978.25 95)" fill="#2470B5" stroke="#2470B5"><title>d = 1,000,000, bits = 20, 1 = 1</title></rect>
+<rect x="-2.9" y="-2.9" width="5.8" height="5.8" transform="translate(994.062 95)" fill="#2470B5" stroke="#2470B5"><title>d = 1,000,000, bits = 21, 1 = 1</title></rect>
+<rect x="-2.9" y="-2.9" width="5.8" height="5.8" transform="translate(1009.88 95)" fill="#2470B5" stroke="#2470B5"><title>d = 1,000,000, bits = 22, 1 = 1</title></rect>
+<rect x="-2.9" y="-2.9" width="5.8" height="5.8" transform="translate(1025.69 95)" fill="#2470B5" stroke="#2470B5"><title>d = 1,000,000, bits = 23, 1 = 1</title></rect>
+<rect x="-2.9" y="-2.9" width="5.8" height="5.8" transform="translate(1041.5 95)" fill="#2470B5" stroke="#2470B5"><title>d = 1,000,000, bits = 24, 1 = 1</title></rect>
+<rect x="-2.9" y="-2.9" width="5.8" height="5.8" transform="translate(1104.75 95)" fill="#2470B5" stroke="#2470B5"><title>d = 1,000,000, bits = 28, 1 = 1</title></rect>
+<rect x="-2.9" y="-2.9" width="5.8" height="5.8" transform="translate(1168 95)" fill="#2470B5" stroke="#2470B5"><title>d = 1,000,000, bits = 32, 1 = 1</title></rect>
+<polyline points="662.000,284.540 677.812,237.740 693.625,190.940 709.438,146.480 725.250,125.420 741.062,111.380 756.875,104.360 772.688,99.680 788.500,97.340 804.312,97.340 820.125,95.000 835.938,95.000 851.750,95.000 867.562,95.000 883.375,95.000 899.188,95.000 915.000,95.000 930.812,95.000 946.625,95.000 962.438,95.000 978.250,95.000 994.062,95.000 1009.875,95.000 1025.688,95.000 1041.500,95.000 1104.750,95.000 1168.000,95.000" fill="none" stroke="#113E43" stroke-width="2.8" stroke-dasharray="none"/>
+<circle r="2.9" transform="translate(662 284.54)" fill="#113E43" stroke="#113E43"><title>d = 100,000, bits = 0, 1 = 0.19</title></circle>
+<circle r="2.9" transform="translate(677.812 237.74)" fill="#113E43" stroke="#113E43"><title>d = 100,000, bits = 1, 1 = 0.39</title></circle>
+<circle r="2.9" transform="translate(693.625 190.94)" fill="#113E43" stroke="#113E43"><title>d = 100,000, bits = 2, 1 = 0.59</title></circle>
+<circle r="2.9" transform="translate(709.438 146.48)" fill="#113E43" stroke="#113E43"><title>d = 100,000, bits = 3, 1 = 0.78</title></circle>
+<circle r="2.9" transform="translate(725.25 125.42)" fill="#113E43" stroke="#113E43"><title>d = 100,000, bits = 4, 1 = 0.87</title></circle>
+<circle r="2.9" transform="translate(741.062 111.38)" fill="#113E43" stroke="#113E43"><title>d = 100,000, bits = 5, 1 = 0.93</title></circle>
+<circle r="2.9" transform="translate(756.875 104.36)" fill="#113E43" stroke="#113E43"><title>d = 100,000, bits = 6, 1 = 0.96</title></circle>
+<circle r="2.9" transform="translate(772.688 99.68)" fill="#113E43" stroke="#113E43"><title>d = 100,000, bits = 7, 1 = 0.98</title></circle>
+<circle r="2.9" transform="translate(788.5 97.34)" fill="#113E43" stroke="#113E43"><title>d = 100,000, bits = 8, 1 = 0.99</title></circle>
+<circle r="2.9" transform="translate(804.312 97.34)" fill="#113E43" stroke="#113E43"><title>d = 100,000, bits = 9, 1 = 0.99</title></circle>
+<circle r="2.9" transform="translate(820.125 95)" fill="#113E43" stroke="#113E43"><title>d = 100,000, bits = 10, 1 = 1</title></circle>
+<circle r="2.9" transform="translate(835.938 95)" fill="#113E43" stroke="#113E43"><title>d = 100,000, bits = 11, 1 = 1</title></circle>
+<circle r="2.9" transform="translate(851.75 95)" fill="#113E43" stroke="#113E43"><title>d = 100,000, bits = 12, 1 = 1</title></circle>
+<circle r="2.9" transform="translate(867.562 95)" fill="#113E43" stroke="#113E43"><title>d = 100,000, bits = 13, 1 = 1</title></circle>
+<circle r="2.9" transform="translate(883.375 95)" fill="#113E43" stroke="#113E43"><title>d = 100,000, bits = 14, 1 = 1</title></circle>
+<circle r="2.9" transform="translate(899.188 95)" fill="#113E43" stroke="#113E43"><title>d = 100,000, bits = 15, 1 = 1</title></circle>
+<circle r="2.9" transform="translate(915 95)" fill="#113E43" stroke="#113E43"><title>d = 100,000, bits = 16, 1 = 1</title></circle>
+<circle r="2.9" transform="translate(930.812 95)" fill="#113E43" stroke="#113E43"><title>d = 100,000, bits = 17, 1 = 1</title></circle>
+<circle r="2.9" transform="translate(946.625 95)" fill="#113E43" stroke="#113E43"><title>d = 100,000, bits = 18, 1 = 1</title></circle>
+<circle r="2.9" transform="translate(962.438 95)" fill="#113E43" stroke="#113E43"><title>d = 100,000, bits = 19, 1 = 1</title></circle>
+<circle r="2.9" transform="translate(978.25 95)" fill="#113E43" stroke="#113E43"><title>d = 100,000, bits = 20, 1 = 1</title></circle>
+<circle r="2.9" transform="translate(994.062 95)" fill="#113E43" stroke="#113E43"><title>d = 100,000, bits = 21, 1 = 1</title></circle>
+<circle r="2.9" transform="translate(1009.88 95)" fill="#113E43" stroke="#113E43"><title>d = 100,000, bits = 22, 1 = 1</title></circle>
+<circle r="2.9" transform="translate(1025.69 95)" fill="#113E43" stroke="#113E43"><title>d = 100,000, bits = 23, 1 = 1</title></circle>
+<circle r="2.9" transform="translate(1041.5 95)" fill="#113E43" stroke="#113E43"><title>d = 100,000, bits = 24, 1 = 1</title></circle>
+<circle r="2.9" transform="translate(1104.75 95)" fill="#113E43" stroke="#113E43"><title>d = 100,000, bits = 28, 1 = 1</title></circle>
+<circle r="2.9" transform="translate(1168 95)" fill="#113E43" stroke="#113E43"><title>d = 100,000, bits = 32, 1 = 1</title></circle>
+</svg>

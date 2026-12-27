@@ -4,10 +4,34 @@ XYZ-Sketch is a sketch for set reconciliation: two parties exchange a compact sk
 to recover the elements present in only one of their sets.
 This repository includes the implementations, baselines, and experiments from the paper.
 
+## Start here · Current paper
+
+**[Browse the results](experiments/README.md)** · [Reproduction guide](experiments/REPRODUCE.md) · [Data tables](experiments/data/) · [Original figure panels](experiments/panels/)
+
+![Communication ratio, update time and decoding time for six methods](experiments/charts/comparison.svg)
+
+For an offline review, extract the entire archive and open **`experiments/index.html`**
+in a browser. The gallery works without network access, a web server or installed packages.
+From the repository root, Python 3.8+ can check the stored measurements or redraw
+all seven summary charts without running a benchmark.
+
+```bash
+python3 -B experiments/verify.py
+python3 -B experiments/plot.py results/runs/my-charts
+```
+
+Use a fresh output directory for each plot run. [The guide](experiments/REPRODUCE.md)
+maps Figures 4–8 and Tables 2 and 4–7 to data and commands. It identifies the
+capacity-10 implementation, the two checksum verification policies, and the
+RouteViews runs with the same scan-based IBLT decoder as the main comparison.
+For Linux builds, extract the archive directly on Linux or clone with
+`git -c core.autocrlf=false clone <repository-URL>` to preserve source hashes.
+
 ```
 algorithms/   XYZ-Sketch, baselines, and dependencies
 scripts/      experiment runners and plotting scripts
 results/      measurements, configurations, and figures
+experiments/  current gallery, data, verification and replay drivers
 ```
 
 [XYZ-Sketch-optimized](algorithms/XYZ-Sketch-optimized/) uses GF(2^30).
@@ -17,10 +41,9 @@ optimization techniques.
 
 ## Quick start
 
-Clone the repository.
-
-Run from the repository root. Both examples require GCC with C++17; the optimized
-example additionally requires an x86 CPU with PCLMUL support.
+From a clone or an extracted archive, run the examples from the repository root.
+Both require GCC with C++17. The optimized example additionally requires an x86 CPU
+with PCLMUL support.
 
 **XYZ-Sketch (optimized):**
 
@@ -42,7 +65,11 @@ Both examples encode two sets, serialize Alice's sketch, and recover the directe
 differences: Alice-only elements `{2, 8, 9}` and Bob-only elements `{12, 28, 39}`.
 The optimized example checks the recovered values and exits with an error on failure.
 
-## Reproduce the experiments
+## Original experiment suite
+
+The commands in this section retain the original figure numbering and earlier
+experiments. For the current capacity sweep, placement study, paired checksum
+results, and RouteViews measurements use the [current guide](experiments/REPRODUCE.md).
 
 The experiment runners require Linux, Python 3.8+, GCC, OpenSSL development headers,
 and Go 1.21+. CPISync also requires NTL and GMP. On Ubuntu, the system packages are

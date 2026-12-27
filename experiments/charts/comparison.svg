@@ -1,0 +1,252 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="405" viewBox="0 0 1200 405" role="img" font-family="Arial, Helvetica, sans-serif"><title>Six-method comparison</title><rect width="100%" height="100%" fill="#fff"/>
+<line x1="84" y1="28" x2="116" y2="28" stroke="#113E43" stroke-width="2.8" stroke-dasharray="none"/>
+<circle r="4" transform="translate(100 28)" fill="#113E43" stroke="#113E43"><title></title></circle>
+<text x="125" y="34" text-anchor="start" font-size="17" font-weight="400" fill="#354858">XYZ</text>
+<line x1="256" y1="28" x2="288" y2="28" stroke="#2470B5" stroke-width="2.8" stroke-dasharray="9 4"/>
+<rect x="-4" y="-4" width="8" height="8" transform="translate(272 28)" fill="#2470B5" stroke="#2470B5"><title></title></rect>
+<text x="297" y="34" text-anchor="start" font-size="17" font-weight="400" fill="#354858">IBLT</text>
+<line x1="428" y1="28" x2="460" y2="28" stroke="#C44D10" stroke-width="2.8" stroke-dasharray="5 4 1 4"/>
+<path d="M0 -5.2 L4.8 4 H-4.8 Z" transform="translate(444 28)" fill="#C44D10" stroke="#C44D10"><title></title></path>
+<text x="469" y="34" text-anchor="start" font-size="17" font-weight="400" fill="#354858">IBLT+SC</text>
+<line x1="600" y1="28" x2="632" y2="28" stroke="#007F64" stroke-width="2.8" stroke-dasharray="2 4"/>
+<path d="M0 5.2 L4.8 -4 H-4.8 Z" transform="translate(616 28)" fill="#007F64" stroke="#007F64"><title></title></path>
+<text x="641" y="34" text-anchor="start" font-size="17" font-weight="400" fill="#354858">MiniSketch</text>
+<line x1="772" y1="28" x2="804" y2="28" stroke="#A23877" stroke-width="2.8" stroke-dasharray="10 3 2 3"/>
+<path d="M0 -5.6 L4 0 L0 5.6 L-4 0 Z" transform="translate(788 28)" fill="#A23877" stroke="#A23877"><title></title></path>
+<text x="813" y="34" text-anchor="start" font-size="17" font-weight="400" fill="#354858">CPISync</text>
+<line x1="944" y1="28" x2="976" y2="28" stroke="#78551E" stroke-width="2.8" stroke-dasharray="3 3"/>
+<path d="M-4 -4 L4 4 M-4 4 L4 -4" transform="translate(960 28)" fill="none" stroke-width="2" stroke="#78551E"><title></title></path>
+<text x="985" y="34" text-anchor="start" font-size="17" font-weight="400" fill="#354858">Rateless IBLT</text>
+<text x="62" y="73" text-anchor="start" font-size="18" font-weight="600" fill="#132E45">Communication ratio</text>
+<line x1="62" y1="329" x2="368" y2="329" stroke="#D9E4E9" stroke-width="1" stroke-dasharray="none"/>
+<text x="53" y="334" text-anchor="end" font-size="14" font-weight="400" fill="#354858">0</text>
+<line x1="62" y1="290" x2="368" y2="290" stroke="#D9E4E9" stroke-width="1" stroke-dasharray="none"/>
+<text x="53" y="295" text-anchor="end" font-size="14" font-weight="400" fill="#354858">1</text>
+<line x1="62" y1="251" x2="368" y2="251" stroke="#D9E4E9" stroke-width="1" stroke-dasharray="none"/>
+<text x="53" y="256" text-anchor="end" font-size="14" font-weight="400" fill="#354858">2</text>
+<line x1="62" y1="212" x2="368" y2="212" stroke="#D9E4E9" stroke-width="1" stroke-dasharray="none"/>
+<text x="53" y="217" text-anchor="end" font-size="14" font-weight="400" fill="#354858">3</text>
+<line x1="62" y1="173" x2="368" y2="173" stroke="#D9E4E9" stroke-width="1" stroke-dasharray="none"/>
+<text x="53" y="178" text-anchor="end" font-size="14" font-weight="400" fill="#354858">4</text>
+<line x1="62" y1="134" x2="368" y2="134" stroke="#D9E4E9" stroke-width="1" stroke-dasharray="none"/>
+<text x="53" y="139" text-anchor="end" font-size="14" font-weight="400" fill="#354858">5</text>
+<line x1="62" y1="95" x2="368" y2="95" stroke="#D9E4E9" stroke-width="1" stroke-dasharray="none"/>
+<text x="53" y="100" text-anchor="end" font-size="14" font-weight="400" fill="#354858">6</text>
+<line x1="62" y1="329" x2="62" y2="334" stroke="#718594" stroke-width="1" stroke-dasharray="none"/>
+<text x="62" y="353" text-anchor="middle" font-size="14" font-weight="400" fill="#354858">100</text>
+<line x1="138.5" y1="329" x2="138.5" y2="334" stroke="#718594" stroke-width="1" stroke-dasharray="none"/>
+<text x="138.5" y="353" text-anchor="middle" font-size="14" font-weight="400" fill="#354858">1k</text>
+<line x1="215" y1="329" x2="215" y2="334" stroke="#718594" stroke-width="1" stroke-dasharray="none"/>
+<text x="215" y="353" text-anchor="middle" font-size="14" font-weight="400" fill="#354858">10k</text>
+<line x1="291.5" y1="329" x2="291.5" y2="334" stroke="#718594" stroke-width="1" stroke-dasharray="none"/>
+<text x="291.5" y="353" text-anchor="middle" font-size="14" font-weight="400" fill="#354858">100k</text>
+<line x1="368" y1="329" x2="368" y2="334" stroke="#718594" stroke-width="1" stroke-dasharray="none"/>
+<text x="368" y="353" text-anchor="middle" font-size="14" font-weight="400" fill="#354858">1M</text>
+<line x1="62" y1="95" x2="62" y2="329" stroke="#718594" stroke-width="1" stroke-dasharray="none"/>
+<line x1="62" y1="329" x2="368" y2="329" stroke="#718594" stroke-width="1" stroke-dasharray="none"/>
+<text x="215" y="384" text-anchor="middle" font-size="16" font-weight="400" fill="#354858">Difference size d · log scale</text>
+<polyline points="62.000,116.146 98.500,126.506 138.500,132.412 175.000,136.608 215.000,141.365 251.500,144.096 291.500,145.418 328.000,145.824 368.000,145.991" fill="none" stroke="#78551E" stroke-width="2.8" stroke-dasharray="3 3"/>
+<path d="M-4 -4 L4 4 M-4 4 L4 -4" transform="translate(62 116.146)" fill="none" stroke-width="2" stroke="#78551E"><title>Rateless IBLT, d = 100, R = 5.45779</title></path>
+<path d="M-4 -4 L4 4 M-4 4 L4 -4" transform="translate(98.4998 126.506)" fill="none" stroke-width="2" stroke="#78551E"><title>Rateless IBLT, d = 300, R = 5.19214</title></path>
+<path d="M-4 -4 L4 4 M-4 4 L4 -4" transform="translate(138.5 132.412)" fill="none" stroke-width="2" stroke="#78551E"><title>Rateless IBLT, d = 1000, R = 5.04071</title></path>
+<path d="M-4 -4 L4 4 M-4 4 L4 -4" transform="translate(175 136.608)" fill="none" stroke-width="2" stroke="#78551E"><title>Rateless IBLT, d = 3000, R = 4.93312</title></path>
+<path d="M-4 -4 L4 4 M-4 4 L4 -4" transform="translate(215 141.365)" fill="none" stroke-width="2" stroke="#78551E"><title>Rateless IBLT, d = 10000, R = 4.81115</title></path>
+<path d="M-4 -4 L4 4 M-4 4 L4 -4" transform="translate(251.5 144.096)" fill="none" stroke-width="2" stroke="#78551E"><title>Rateless IBLT, d = 30000, R = 4.74114</title></path>
+<path d="M-4 -4 L4 4 M-4 4 L4 -4" transform="translate(291.5 145.418)" fill="none" stroke-width="2" stroke="#78551E"><title>Rateless IBLT, d = 100000, R = 4.70724</title></path>
+<path d="M-4 -4 L4 4 M-4 4 L4 -4" transform="translate(328 145.824)" fill="none" stroke-width="2" stroke="#78551E"><title>Rateless IBLT, d = 300000, R = 4.69683</title></path>
+<path d="M-4 -4 L4 4 M-4 4 L4 -4" transform="translate(368 145.991)" fill="none" stroke-width="2" stroke="#78551E"><title>Rateless IBLT, d = 1000000, R = 4.69253</title></path>
+<polyline points="62.000,285.321 98.500,288.440 138.500,289.533" fill="none" stroke="#A23877" stroke-width="2.8" stroke-dasharray="10 3 2 3"/>
+<path d="M0 -5.6 L4 0 L0 5.6 L-4 0 Z" transform="translate(62 285.321)" fill="#A23877" stroke="#A23877"><title>CPISync, d = 100, R = 1.11997</title></path>
+<path d="M0 -5.6 L4 0 L0 5.6 L-4 0 Z" transform="translate(98.4998 288.44)" fill="#A23877" stroke="#A23877"><title>CPISync, d = 300, R = 1.03999</title></path>
+<path d="M0 -5.6 L4 0 L0 5.6 L-4 0 Z" transform="translate(138.5 289.533)" fill="#A23877" stroke="#A23877"><title>CPISync, d = 1000, R = 1.01199</title></path>
+<polyline points="62.000,290.000 98.500,290.000 138.500,290.000 175.000,290.000 215.000,290.000" fill="none" stroke="#007F64" stroke-width="2.8" stroke-dasharray="2 4"/>
+<path d="M0 5.2 L4.8 -4 H-4.8 Z" transform="translate(62 290)" fill="#007F64" stroke="#007F64"><title>MiniSketch, d = 100, R = 1</title></path>
+<path d="M0 5.2 L4.8 -4 H-4.8 Z" transform="translate(98.4998 290)" fill="#007F64" stroke="#007F64"><title>MiniSketch, d = 300, R = 1</title></path>
+<path d="M0 5.2 L4.8 -4 H-4.8 Z" transform="translate(138.5 290)" fill="#007F64" stroke="#007F64"><title>MiniSketch, d = 1000, R = 1</title></path>
+<path d="M0 5.2 L4.8 -4 H-4.8 Z" transform="translate(175 290)" fill="#007F64" stroke="#007F64"><title>MiniSketch, d = 3000, R = 1</title></path>
+<path d="M0 5.2 L4.8 -4 H-4.8 Z" transform="translate(215 290)" fill="#007F64" stroke="#007F64"><title>MiniSketch, d = 10000, R = 1</title></path>
+<polyline points="62.000,147.416 98.500,174.706 138.500,190.717 175.000,205.417 215.000,214.853 251.500,222.111 291.500,227.991 328.000,231.507 368.000,235.120" fill="none" stroke="#C44D10" stroke-width="2.8" stroke-dasharray="5 4 1 4"/>
+<path d="M0 -5.2 L4.8 4 H-4.8 Z" transform="translate(62 147.416)" fill="#C44D10" stroke="#C44D10"><title>IBLT+SC, d = 100, R = 4.656</title></path>
+<path d="M0 -5.2 L4.8 4 H-4.8 Z" transform="translate(98.4998 174.706)" fill="#C44D10" stroke="#C44D10"><title>IBLT+SC, d = 300, R = 3.95627</title></path>
+<path d="M0 -5.2 L4.8 4 H-4.8 Z" transform="translate(138.5 190.717)" fill="#C44D10" stroke="#C44D10"><title>IBLT+SC, d = 1000, R = 3.54571</title></path>
+<path d="M0 -5.2 L4.8 4 H-4.8 Z" transform="translate(175 205.417)" fill="#C44D10" stroke="#C44D10"><title>IBLT+SC, d = 3000, R = 3.16878</title></path>
+<path d="M0 -5.2 L4.8 4 H-4.8 Z" transform="translate(215 214.853)" fill="#C44D10" stroke="#C44D10"><title>IBLT+SC, d = 10000, R = 2.92684</title></path>
+<path d="M0 -5.2 L4.8 4 H-4.8 Z" transform="translate(251.5 222.111)" fill="#C44D10" stroke="#C44D10"><title>IBLT+SC, d = 30000, R = 2.74075</title></path>
+<path d="M0 -5.2 L4.8 4 H-4.8 Z" transform="translate(291.5 227.991)" fill="#C44D10" stroke="#C44D10"><title>IBLT+SC, d = 100000, R = 2.58998</title></path>
+<path d="M0 -5.2 L4.8 4 H-4.8 Z" transform="translate(328 231.507)" fill="#C44D10" stroke="#C44D10"><title>IBLT+SC, d = 300000, R = 2.49981</title></path>
+<path d="M0 -5.2 L4.8 4 H-4.8 Z" transform="translate(368 235.12)" fill="#C44D10" stroke="#C44D10"><title>IBLT+SC, d = 1000000, R = 2.40717</title></path>
+<polyline points="62.000,189.557 98.500,197.995 138.500,203.299 175.000,205.743 215.000,207.670 251.500,209.745 291.500,211.437 328.000,213.727 368.000,215.175" fill="none" stroke="#2470B5" stroke-width="2.8" stroke-dasharray="9 4"/>
+<rect x="-4" y="-4" width="8" height="8" transform="translate(62 189.557)" fill="#2470B5" stroke="#2470B5"><title>IBLT, d = 100, R = 3.57547</title></rect>
+<rect x="-4" y="-4" width="8" height="8" transform="translate(98.4998 197.995)" fill="#2470B5" stroke="#2470B5"><title>IBLT, d = 300, R = 3.35911</title></rect>
+<rect x="-4" y="-4" width="8" height="8" transform="translate(138.5 203.299)" fill="#2470B5" stroke="#2470B5"><title>IBLT, d = 1000, R = 3.22309</title></rect>
+<rect x="-4" y="-4" width="8" height="8" transform="translate(175 205.743)" fill="#2470B5" stroke="#2470B5"><title>IBLT, d = 3000, R = 3.16043</title></rect>
+<rect x="-4" y="-4" width="8" height="8" transform="translate(215 207.67)" fill="#2470B5" stroke="#2470B5"><title>IBLT, d = 10000, R = 3.11102</title></rect>
+<rect x="-4" y="-4" width="8" height="8" transform="translate(251.5 209.745)" fill="#2470B5" stroke="#2470B5"><title>IBLT, d = 30000, R = 3.05782</title></rect>
+<rect x="-4" y="-4" width="8" height="8" transform="translate(291.5 211.437)" fill="#2470B5" stroke="#2470B5"><title>IBLT, d = 100000, R = 3.01443</title></rect>
+<rect x="-4" y="-4" width="8" height="8" transform="translate(328 213.727)" fill="#2470B5" stroke="#2470B5"><title>IBLT, d = 300000, R = 2.95572</title></rect>
+<rect x="-4" y="-4" width="8" height="8" transform="translate(368 215.175)" fill="#2470B5" stroke="#2470B5"><title>IBLT, d = 1000000, R = 2.9186</title></rect>
+<polyline points="62.000,273.984 98.500,277.971 138.500,280.203 175.000,281.638 215.000,283.552 251.500,284.509 291.500,285.944 328.000,286.422 368.000,286.901" fill="none" stroke="#113E43" stroke-width="2.8" stroke-dasharray="none"/>
+<circle r="4" transform="translate(62 273.984)" fill="#113E43" stroke="#113E43"><title>XYZ, d = 100, R = 1.41067</title></circle>
+<circle r="4" transform="translate(98.4998 277.971)" fill="#113E43" stroke="#113E43"><title>XYZ, d = 300, R = 1.30844</title></circle>
+<circle r="4" transform="translate(138.5 280.203)" fill="#113E43" stroke="#113E43"><title>XYZ, d = 1000, R = 1.2512</title></circle>
+<circle r="4" transform="translate(175 281.638)" fill="#113E43" stroke="#113E43"><title>XYZ, d = 3000, R = 1.2144</title></circle>
+<circle r="4" transform="translate(215 283.552)" fill="#113E43" stroke="#113E43"><title>XYZ, d = 10000, R = 1.16533</title></circle>
+<circle r="4" transform="translate(251.5 284.509)" fill="#113E43" stroke="#113E43"><title>XYZ, d = 30000, R = 1.1408</title></circle>
+<circle r="4" transform="translate(291.5 285.944)" fill="#113E43" stroke="#113E43"><title>XYZ, d = 100000, R = 1.104</title></circle>
+<circle r="4" transform="translate(328 286.422)" fill="#113E43" stroke="#113E43"><title>XYZ, d = 300000, R = 1.09173</title></circle>
+<circle r="4" transform="translate(368 286.901)" fill="#113E43" stroke="#113E43"><title>XYZ, d = 1000000, R = 1.07947</title></circle>
+<text x="462" y="73" text-anchor="start" font-size="18" font-weight="600" fill="#132E45">Update · ns/item · log scale</text>
+<line x1="462" y1="329" x2="768" y2="329" stroke="#D9E4E9" stroke-width="1" stroke-dasharray="none"/>
+<text x="453" y="334" text-anchor="end" font-size="14" font-weight="400" fill="#354858">10</text>
+<line x1="462" y1="270.5" x2="768" y2="270.5" stroke="#D9E4E9" stroke-width="1" stroke-dasharray="none"/>
+<text x="453" y="275.5" text-anchor="end" font-size="14" font-weight="400" fill="#354858">100</text>
+<line x1="462" y1="212" x2="768" y2="212" stroke="#D9E4E9" stroke-width="1" stroke-dasharray="none"/>
+<text x="453" y="217" text-anchor="end" font-size="14" font-weight="400" fill="#354858">1k</text>
+<line x1="462" y1="153.5" x2="768" y2="153.5" stroke="#D9E4E9" stroke-width="1" stroke-dasharray="none"/>
+<text x="453" y="158.5" text-anchor="end" font-size="14" font-weight="400" fill="#354858">10k</text>
+<line x1="462" y1="95" x2="768" y2="95" stroke="#D9E4E9" stroke-width="1" stroke-dasharray="none"/>
+<text x="453" y="100" text-anchor="end" font-size="14" font-weight="400" fill="#354858">100k</text>
+<line x1="462" y1="329" x2="462" y2="334" stroke="#718594" stroke-width="1" stroke-dasharray="none"/>
+<text x="462" y="353" text-anchor="middle" font-size="14" font-weight="400" fill="#354858">100</text>
+<line x1="538.5" y1="329" x2="538.5" y2="334" stroke="#718594" stroke-width="1" stroke-dasharray="none"/>
+<text x="538.5" y="353" text-anchor="middle" font-size="14" font-weight="400" fill="#354858">1k</text>
+<line x1="615" y1="329" x2="615" y2="334" stroke="#718594" stroke-width="1" stroke-dasharray="none"/>
+<text x="615" y="353" text-anchor="middle" font-size="14" font-weight="400" fill="#354858">10k</text>
+<line x1="691.5" y1="329" x2="691.5" y2="334" stroke="#718594" stroke-width="1" stroke-dasharray="none"/>
+<text x="691.5" y="353" text-anchor="middle" font-size="14" font-weight="400" fill="#354858">100k</text>
+<line x1="768" y1="329" x2="768" y2="334" stroke="#718594" stroke-width="1" stroke-dasharray="none"/>
+<text x="768" y="353" text-anchor="middle" font-size="14" font-weight="400" fill="#354858">1M</text>
+<line x1="462" y1="95" x2="462" y2="329" stroke="#718594" stroke-width="1" stroke-dasharray="none"/>
+<line x1="462" y1="329" x2="768" y2="329" stroke="#718594" stroke-width="1" stroke-dasharray="none"/>
+<text x="615" y="384" text-anchor="middle" font-size="16" font-weight="400" fill="#354858">Difference size d · log scale</text>
+<polyline points="462.000,289.055 498.500,289.267 538.500,289.311 575.000,288.996 615.000,288.723 651.500,286.962 691.500,287.521 728.000,289.152 768.000,289.238" fill="none" stroke="#78551E" stroke-width="2.8" stroke-dasharray="3 3"/>
+<path d="M-4 -4 L4 4 M-4 4 L4 -4" transform="translate(462 289.055)" fill="none" stroke-width="2" stroke="#78551E"><title>Rateless IBLT, d = 100, update_ns = 48.1757</title></path>
+<path d="M-4 -4 L4 4 M-4 4 L4 -4" transform="translate(498.5 289.267)" fill="none" stroke-width="2" stroke="#78551E"><title>Rateless IBLT, d = 300, update_ns = 47.774</title></path>
+<path d="M-4 -4 L4 4 M-4 4 L4 -4" transform="translate(538.5 289.311)" fill="none" stroke-width="2" stroke="#78551E"><title>Rateless IBLT, d = 1000, update_ns = 47.6925</title></path>
+<path d="M-4 -4 L4 4 M-4 4 L4 -4" transform="translate(575 288.996)" fill="none" stroke-width="2" stroke="#78551E"><title>Rateless IBLT, d = 3000, update_ns = 48.2867</title></path>
+<path d="M-4 -4 L4 4 M-4 4 L4 -4" transform="translate(615 288.723)" fill="none" stroke-width="2" stroke="#78551E"><title>Rateless IBLT, d = 10000, update_ns = 48.8094</title></path>
+<path d="M-4 -4 L4 4 M-4 4 L4 -4" transform="translate(651.5 286.962)" fill="none" stroke-width="2" stroke="#78551E"><title>Rateless IBLT, d = 30000, update_ns = 52.3119</title></path>
+<path d="M-4 -4 L4 4 M-4 4 L4 -4" transform="translate(691.5 287.521)" fill="none" stroke-width="2" stroke="#78551E"><title>Rateless IBLT, d = 100000, update_ns = 51.1723</title></path>
+<path d="M-4 -4 L4 4 M-4 4 L4 -4" transform="translate(728 289.152)" fill="none" stroke-width="2" stroke="#78551E"><title>Rateless IBLT, d = 300000, update_ns = 47.9905</title></path>
+<path d="M-4 -4 L4 4 M-4 4 L4 -4" transform="translate(768 289.238)" fill="none" stroke-width="2" stroke="#78551E"><title>Rateless IBLT, d = 1000000, update_ns = 47.8287</title></path>
+<polyline points="462.000,153.326 498.500,130.002 538.500,101.785" fill="none" stroke="#A23877" stroke-width="2.8" stroke-dasharray="10 3 2 3"/>
+<path d="M0 -5.6 L4 0 L0 5.6 L-4 0 Z" transform="translate(462 153.326)" fill="#A23877" stroke="#A23877"><title>CPISync, d = 100, update_ns = 10068.7</title></path>
+<path d="M0 -5.6 L4 0 L0 5.6 L-4 0 Z" transform="translate(498.5 130.002)" fill="#A23877" stroke="#A23877"><title>CPISync, d = 300, update_ns = 25215.6</title></path>
+<path d="M0 -5.6 L4 0 L0 5.6 L-4 0 Z" transform="translate(538.5 101.785)" fill="#A23877" stroke="#A23877"><title>CPISync, d = 1000, update_ns = 76563.5</title></path>
+<polyline points="462.000,230.151 498.500,201.699 538.500,170.488 575.000,141.591 615.000,112.037" fill="none" stroke="#007F64" stroke-width="2.8" stroke-dasharray="2 4"/>
+<path d="M0 5.2 L4.8 -4 H-4.8 Z" transform="translate(462 230.151)" fill="#007F64" stroke="#007F64"><title>MiniSketch, d = 100, update_ns = 489.468</title></path>
+<path d="M0 5.2 L4.8 -4 H-4.8 Z" transform="translate(498.5 201.699)" fill="#007F64" stroke="#007F64"><title>MiniSketch, d = 300, update_ns = 1500.01</title></path>
+<path d="M0 5.2 L4.8 -4 H-4.8 Z" transform="translate(538.5 170.488)" fill="#007F64" stroke="#007F64"><title>MiniSketch, d = 1000, update_ns = 5123.97</title></path>
+<path d="M0 5.2 L4.8 -4 H-4.8 Z" transform="translate(575 141.591)" fill="#007F64" stroke="#007F64"><title>MiniSketch, d = 3000, update_ns = 15979.8</title></path>
+<path d="M0 5.2 L4.8 -4 H-4.8 Z" transform="translate(615 112.037)" fill="#007F64" stroke="#007F64"><title>MiniSketch, d = 10000, update_ns = 51141.2</title></path>
+<polyline points="462.000,266.035 498.500,266.122 538.500,260.847 575.000,264.979 615.000,263.324 651.500,260.720 691.500,252.866 728.000,254.528 768.000,243.095" fill="none" stroke="#C44D10" stroke-width="2.8" stroke-dasharray="5 4 1 4"/>
+<path d="M0 -5.2 L4.8 4 H-4.8 Z" transform="translate(462 266.035)" fill="#C44D10" stroke="#C44D10"><title>IBLT+SC, d = 100, update_ns = 119.215</title></path>
+<path d="M0 -5.2 L4.8 4 H-4.8 Z" transform="translate(498.5 266.122)" fill="#C44D10" stroke="#C44D10"><title>IBLT+SC, d = 300, update_ns = 118.807</title></path>
+<path d="M0 -5.2 L4.8 4 H-4.8 Z" transform="translate(538.5 260.847)" fill="#C44D10" stroke="#C44D10"><title>IBLT+SC, d = 1000, update_ns = 146.219</title></path>
+<path d="M0 -5.2 L4.8 4 H-4.8 Z" transform="translate(575 264.979)" fill="#C44D10" stroke="#C44D10"><title>IBLT+SC, d = 3000, update_ns = 124.272</title></path>
+<path d="M0 -5.2 L4.8 4 H-4.8 Z" transform="translate(615 263.324)" fill="#C44D10" stroke="#C44D10"><title>IBLT+SC, d = 10000, update_ns = 132.636</title></path>
+<path d="M0 -5.2 L4.8 4 H-4.8 Z" transform="translate(651.5 260.72)" fill="#C44D10" stroke="#C44D10"><title>IBLT+SC, d = 30000, update_ns = 146.952</title></path>
+<path d="M0 -5.2 L4.8 4 H-4.8 Z" transform="translate(691.5 252.866)" fill="#C44D10" stroke="#C44D10"><title>IBLT+SC, d = 100000, update_ns = 200.19</title></path>
+<path d="M0 -5.2 L4.8 4 H-4.8 Z" transform="translate(728 254.528)" fill="#C44D10" stroke="#C44D10"><title>IBLT+SC, d = 300000, update_ns = 187.512</title></path>
+<path d="M0 -5.2 L4.8 4 H-4.8 Z" transform="translate(768 243.095)" fill="#C44D10" stroke="#C44D10"><title>IBLT+SC, d = 1000000, update_ns = 294.075</title></path>
+<polyline points="462.000,264.228 498.500,264.474 538.500,264.415 575.000,264.092 615.000,264.219 651.500,261.977 691.500,260.854 728.000,253.695 768.000,237.105" fill="none" stroke="#2470B5" stroke-width="2.8" stroke-dasharray="9 4"/>
+<rect x="-4" y="-4" width="8" height="8" transform="translate(462 264.228)" fill="#2470B5" stroke="#2470B5"><title>IBLT, d = 100, update_ns = 128.003</title></rect>
+<rect x="-4" y="-4" width="8" height="8" transform="translate(498.5 264.474)" fill="#2470B5" stroke="#2470B5"><title>IBLT, d = 300, update_ns = 126.767</title></rect>
+<rect x="-4" y="-4" width="8" height="8" transform="translate(538.5 264.415)" fill="#2470B5" stroke="#2470B5"><title>IBLT, d = 1000, update_ns = 127.061</title></rect>
+<rect x="-4" y="-4" width="8" height="8" transform="translate(575 264.092)" fill="#2470B5" stroke="#2470B5"><title>IBLT, d = 3000, update_ns = 128.687</title></rect>
+<rect x="-4" y="-4" width="8" height="8" transform="translate(615 264.219)" fill="#2470B5" stroke="#2470B5"><title>IBLT, d = 10000, update_ns = 128.046</title></rect>
+<rect x="-4" y="-4" width="8" height="8" transform="translate(651.5 261.977)" fill="#2470B5" stroke="#2470B5"><title>IBLT, d = 30000, update_ns = 139.861</title></rect>
+<rect x="-4" y="-4" width="8" height="8" transform="translate(691.5 260.854)" fill="#2470B5" stroke="#2470B5"><title>IBLT, d = 100000, update_ns = 146.182</title></rect>
+<rect x="-4" y="-4" width="8" height="8" transform="translate(728 253.695)" fill="#2470B5" stroke="#2470B5"><title>IBLT, d = 300000, update_ns = 193.759</title></rect>
+<rect x="-4" y="-4" width="8" height="8" transform="translate(768 237.105)" fill="#2470B5" stroke="#2470B5"><title>IBLT, d = 1000000, update_ns = 372.272</title></rect>
+<polyline points="462.000,304.053 498.500,303.962 538.500,303.764 575.000,302.680 615.000,302.342 651.500,300.921 691.500,296.544 728.000,291.548 768.000,286.869" fill="none" stroke="#113E43" stroke-width="2.8" stroke-dasharray="none"/>
+<circle r="4" transform="translate(462 304.053)" fill="#113E43" stroke="#113E43"><title>XYZ, d = 100, update_ns = 26.6963</title></circle>
+<circle r="4" transform="translate(498.5 303.962)" fill="#113E43" stroke="#113E43"><title>XYZ, d = 300, update_ns = 26.7914</title></circle>
+<circle r="4" transform="translate(538.5 303.764)" fill="#113E43" stroke="#113E43"><title>XYZ, d = 1000, update_ns = 27.0017</title></circle>
+<circle r="4" transform="translate(575 302.68)" fill="#113E43" stroke="#113E43"><title>XYZ, d = 3000, update_ns = 28.1781</title></circle>
+<circle r="4" transform="translate(615 302.342)" fill="#113E43" stroke="#113E43"><title>XYZ, d = 10000, update_ns = 28.5557</title></circle>
+<circle r="4" transform="translate(651.5 300.921)" fill="#113E43" stroke="#113E43"><title>XYZ, d = 30000, update_ns = 30.1979</title></circle>
+<circle r="4" transform="translate(691.5 296.544)" fill="#113E43" stroke="#113E43"><title>XYZ, d = 100000, update_ns = 35.8755</title></circle>
+<circle r="4" transform="translate(728 291.548)" fill="#113E43" stroke="#113E43"><title>XYZ, d = 300000, update_ns = 43.6727</title></circle>
+<circle r="4" transform="translate(768 286.869)" fill="#113E43" stroke="#113E43"><title>XYZ, d = 1000000, update_ns = 52.5032</title></circle>
+<text x="862" y="73" text-anchor="start" font-size="18" font-weight="600" fill="#132E45">Decode · µs/diff · log scale</text>
+<line x1="862" y1="329" x2="1168" y2="329" stroke="#D9E4E9" stroke-width="1" stroke-dasharray="none"/>
+<text x="853" y="334" text-anchor="end" font-size="14" font-weight="400" fill="#354858">0.1</text>
+<line x1="862" y1="295.571" x2="1168" y2="295.571" stroke="#D9E4E9" stroke-width="1" stroke-dasharray="none"/>
+<text x="853" y="300.571" text-anchor="end" font-size="14" font-weight="400" fill="#354858">1</text>
+<line x1="862" y1="262.143" x2="1168" y2="262.143" stroke="#D9E4E9" stroke-width="1" stroke-dasharray="none"/>
+<text x="853" y="267.143" text-anchor="end" font-size="14" font-weight="400" fill="#354858">10</text>
+<line x1="862" y1="228.714" x2="1168" y2="228.714" stroke="#D9E4E9" stroke-width="1" stroke-dasharray="none"/>
+<text x="853" y="233.714" text-anchor="end" font-size="14" font-weight="400" fill="#354858">100</text>
+<line x1="862" y1="195.286" x2="1168" y2="195.286" stroke="#D9E4E9" stroke-width="1" stroke-dasharray="none"/>
+<text x="853" y="200.286" text-anchor="end" font-size="14" font-weight="400" fill="#354858">1k</text>
+<line x1="862" y1="161.857" x2="1168" y2="161.857" stroke="#D9E4E9" stroke-width="1" stroke-dasharray="none"/>
+<text x="853" y="166.857" text-anchor="end" font-size="14" font-weight="400" fill="#354858">10k</text>
+<line x1="862" y1="128.429" x2="1168" y2="128.429" stroke="#D9E4E9" stroke-width="1" stroke-dasharray="none"/>
+<text x="853" y="133.429" text-anchor="end" font-size="14" font-weight="400" fill="#354858">100k</text>
+<line x1="862" y1="95" x2="1168" y2="95" stroke="#D9E4E9" stroke-width="1" stroke-dasharray="none"/>
+<text x="853" y="100" text-anchor="end" font-size="14" font-weight="400" fill="#354858">1M</text>
+<line x1="862" y1="329" x2="862" y2="334" stroke="#718594" stroke-width="1" stroke-dasharray="none"/>
+<text x="862" y="353" text-anchor="middle" font-size="14" font-weight="400" fill="#354858">100</text>
+<line x1="938.5" y1="329" x2="938.5" y2="334" stroke="#718594" stroke-width="1" stroke-dasharray="none"/>
+<text x="938.5" y="353" text-anchor="middle" font-size="14" font-weight="400" fill="#354858">1k</text>
+<line x1="1015" y1="329" x2="1015" y2="334" stroke="#718594" stroke-width="1" stroke-dasharray="none"/>
+<text x="1015" y="353" text-anchor="middle" font-size="14" font-weight="400" fill="#354858">10k</text>
+<line x1="1091.5" y1="329" x2="1091.5" y2="334" stroke="#718594" stroke-width="1" stroke-dasharray="none"/>
+<text x="1091.5" y="353" text-anchor="middle" font-size="14" font-weight="400" fill="#354858">100k</text>
+<line x1="1168" y1="329" x2="1168" y2="334" stroke="#718594" stroke-width="1" stroke-dasharray="none"/>
+<text x="1168" y="353" text-anchor="middle" font-size="14" font-weight="400" fill="#354858">1M</text>
+<line x1="862" y1="95" x2="862" y2="329" stroke="#718594" stroke-width="1" stroke-dasharray="none"/>
+<line x1="862" y1="329" x2="1168" y2="329" stroke="#718594" stroke-width="1" stroke-dasharray="none"/>
+<text x="1015" y="384" text-anchor="middle" font-size="16" font-weight="400" fill="#354858">Difference size d · log scale</text>
+<polyline points="862.000,113.435 898.500,124.494 938.500,137.000 975.000,149.218 1015.000,163.001 1051.500,174.565 1091.500,189.744 1128.000,205.274 1168.000,220.594" fill="none" stroke="#78551E" stroke-width="2.8" stroke-dasharray="3 3"/>
+<path d="M-4 -4 L4 4 M-4 4 L4 -4" transform="translate(862 113.435)" fill="none" stroke-width="2" stroke="#78551E"><title>Rateless IBLT, d = 100, decode_us = 280889</title></path>
+<path d="M-4 -4 L4 4 M-4 4 L4 -4" transform="translate(898.5 124.494)" fill="none" stroke-width="2" stroke="#78551E"><title>Rateless IBLT, d = 300, decode_us = 131128</title></path>
+<path d="M-4 -4 L4 4 M-4 4 L4 -4" transform="translate(938.5 137)" fill="none" stroke-width="2" stroke="#78551E"><title>Rateless IBLT, d = 1000, decode_us = 55411.6</title></path>
+<path d="M-4 -4 L4 4 M-4 4 L4 -4" transform="translate(975 149.218)" fill="none" stroke-width="2" stroke="#78551E"><title>Rateless IBLT, d = 3000, decode_us = 23883.1</title></path>
+<path d="M-4 -4 L4 4 M-4 4 L4 -4" transform="translate(1015 163.001)" fill="none" stroke-width="2" stroke="#78551E"><title>Rateless IBLT, d = 10000, decode_us = 9242.63</title></path>
+<path d="M-4 -4 L4 4 M-4 4 L4 -4" transform="translate(1051.5 174.565)" fill="none" stroke-width="2" stroke="#78551E"><title>Rateless IBLT, d = 30000, decode_us = 4167.35</title></path>
+<path d="M-4 -4 L4 4 M-4 4 L4 -4" transform="translate(1091.5 189.744)" fill="none" stroke-width="2" stroke="#78551E"><title>Rateless IBLT, d = 100000, decode_us = 1464.81</title></path>
+<path d="M-4 -4 L4 4 M-4 4 L4 -4" transform="translate(1128 205.274)" fill="none" stroke-width="2" stroke="#78551E"><title>Rateless IBLT, d = 300000, decode_us = 502.563</title></path>
+<path d="M-4 -4 L4 4 M-4 4 L4 -4" transform="translate(1168 220.594)" fill="none" stroke-width="2" stroke="#78551E"><title>Rateless IBLT, d = 1000000, decode_us = 174.949</title></path>
+<polyline points="862.000,216.371 898.500,196.829 938.500,167.759" fill="none" stroke="#A23877" stroke-width="2.8" stroke-dasharray="10 3 2 3"/>
+<path d="M0 -5.6 L4 0 L0 5.6 L-4 0 Z" transform="translate(862 216.371)" fill="#A23877" stroke="#A23877"><title>CPISync, d = 100, decode_us = 234.02</title></path>
+<path d="M0 -5.6 L4 0 L0 5.6 L-4 0 Z" transform="translate(898.5 196.829)" fill="#A23877" stroke="#A23877"><title>CPISync, d = 300, decode_us = 899.17</title></path>
+<path d="M0 -5.6 L4 0 L0 5.6 L-4 0 Z" transform="translate(938.5 167.759)" fill="#A23877" stroke="#A23877"><title>CPISync, d = 1000, decode_us = 6659.43</title></path>
+<polyline points="862.000,265.904 898.500,253.907 938.500,237.641 975.000,222.860 1015.000,207.577" fill="none" stroke="#007F64" stroke-width="2.8" stroke-dasharray="2 4"/>
+<path d="M0 5.2 L4.8 -4 H-4.8 Z" transform="translate(862 265.904)" fill="#007F64" stroke="#007F64"><title>MiniSketch, d = 100, decode_us = 7.71752</title></path>
+<path d="M0 5.2 L4.8 -4 H-4.8 Z" transform="translate(898.5 253.907)" fill="#007F64" stroke="#007F64"><title>MiniSketch, d = 300, decode_us = 17.6345</title></path>
+<path d="M0 5.2 L4.8 -4 H-4.8 Z" transform="translate(938.5 237.641)" fill="#007F64" stroke="#007F64"><title>MiniSketch, d = 1000, decode_us = 54.069</title></path>
+<path d="M0 5.2 L4.8 -4 H-4.8 Z" transform="translate(975 222.86)" fill="#007F64" stroke="#007F64"><title>MiniSketch, d = 3000, decode_us = 149.666</title></path>
+<path d="M0 5.2 L4.8 -4 H-4.8 Z" transform="translate(1015 207.577)" fill="#007F64" stroke="#007F64"><title>MiniSketch, d = 10000, decode_us = 428.865</title></path>
+<polyline points="862.000,296.540 898.500,296.681 938.500,297.063 975.000,297.511 1015.000,294.990 1051.500,290.714 1091.500,281.586 1128.000,274.500 1168.000,258.885" fill="none" stroke="#C44D10" stroke-width="2.8" stroke-dasharray="5 4 1 4"/>
+<path d="M0 -5.2 L4.8 4 H-4.8 Z" transform="translate(862 296.54)" fill="#C44D10" stroke="#C44D10"><title>IBLT+SC, d = 100, decode_us = 0.935433</title></path>
+<path d="M0 -5.2 L4.8 4 H-4.8 Z" transform="translate(898.5 296.681)" fill="#C44D10" stroke="#C44D10"><title>IBLT+SC, d = 300, decode_us = 0.926394</title></path>
+<path d="M0 -5.2 L4.8 4 H-4.8 Z" transform="translate(938.5 297.063)" fill="#C44D10" stroke="#C44D10"><title>IBLT+SC, d = 1000, decode_us = 0.902357</title></path>
+<path d="M0 -5.2 L4.8 4 H-4.8 Z" transform="translate(975 297.511)" fill="#C44D10" stroke="#C44D10"><title>IBLT+SC, d = 3000, decode_us = 0.874965</title></path>
+<path d="M0 -5.2 L4.8 4 H-4.8 Z" transform="translate(1015 294.99)" fill="#C44D10" stroke="#C44D10"><title>IBLT+SC, d = 10000, decode_us = 1.04089</title></path>
+<path d="M0 -5.2 L4.8 4 H-4.8 Z" transform="translate(1051.5 290.714)" fill="#C44D10" stroke="#C44D10"><title>IBLT+SC, d = 30000, decode_us = 1.39738</title></path>
+<path d="M0 -5.2 L4.8 4 H-4.8 Z" transform="translate(1091.5 281.586)" fill="#C44D10" stroke="#C44D10"><title>IBLT+SC, d = 100000, decode_us = 2.62044</title></path>
+<path d="M0 -5.2 L4.8 4 H-4.8 Z" transform="translate(1128 274.5)" fill="#C44D10" stroke="#C44D10"><title>IBLT+SC, d = 300000, decode_us = 4.26906</title></path>
+<path d="M0 -5.2 L4.8 4 H-4.8 Z" transform="translate(1168 258.885)" fill="#C44D10" stroke="#C44D10"><title>IBLT+SC, d = 1000000, decode_us = 12.516</title></path>
+<polyline points="862.000,300.745 898.500,298.795 938.500,300.855 975.000,300.462 1015.000,299.047 1051.500,296.928 1091.500,294.700 1128.000,288.783 1168.000,285.394" fill="none" stroke="#2470B5" stroke-width="2.8" stroke-dasharray="9 4"/>
+<rect x="-4" y="-4" width="8" height="8" transform="translate(862 300.745)" fill="#2470B5" stroke="#2470B5"><title>IBLT, d = 100, decode_us = 0.700245</title></rect>
+<rect x="-4" y="-4" width="8" height="8" transform="translate(898.5 298.795)" fill="#2470B5" stroke="#2470B5"><title>IBLT, d = 300, decode_us = 0.800857</title></rect>
+<rect x="-4" y="-4" width="8" height="8" transform="translate(938.5 300.855)" fill="#2470B5" stroke="#2470B5"><title>IBLT, d = 1000, decode_us = 0.694954</title></rect>
+<rect x="-4" y="-4" width="8" height="8" transform="translate(975 300.462)" fill="#2470B5" stroke="#2470B5"><title>IBLT, d = 3000, decode_us = 0.714009</title></rect>
+<rect x="-4" y="-4" width="8" height="8" transform="translate(1015 299.047)" fill="#2470B5" stroke="#2470B5"><title>IBLT, d = 10000, decode_us = 0.78711</title></rect>
+<rect x="-4" y="-4" width="8" height="8" transform="translate(1051.5 296.928)" fill="#2470B5" stroke="#2470B5"><title>IBLT, d = 30000, decode_us = 0.910796</title></rect>
+<rect x="-4" y="-4" width="8" height="8" transform="translate(1091.5 294.7)" fill="#2470B5" stroke="#2470B5"><title>IBLT, d = 100000, decode_us = 1.06189</title></rect>
+<rect x="-4" y="-4" width="8" height="8" transform="translate(1128 288.783)" fill="#2470B5" stroke="#2470B5"><title>IBLT, d = 300000, decode_us = 1.59611</title></rect>
+<rect x="-4" y="-4" width="8" height="8" transform="translate(1168 285.394)" fill="#2470B5" stroke="#2470B5"><title>IBLT, d = 1000000, decode_us = 2.01585</title></rect>
+<polyline points="862.000,294.365 898.500,298.897 938.500,299.335 975.000,298.473 1015.000,297.547 1051.500,297.231 1091.500,296.538 1128.000,296.139 1168.000,295.447" fill="none" stroke="#113E43" stroke-width="2.8" stroke-dasharray="none"/>
+<circle r="4" transform="translate(862 294.365)" fill="#113E43" stroke="#113E43"><title>XYZ, d = 100, decode_us = 1.08668</title></circle>
+<circle r="4" transform="translate(898.5 298.897)" fill="#113E43" stroke="#113E43"><title>XYZ, d = 300, decode_us = 0.795284</title></circle>
+<circle r="4" transform="translate(938.5 299.335)" fill="#113E43" stroke="#113E43"><title>XYZ, d = 1000, decode_us = 0.771661</title></circle>
+<circle r="4" transform="translate(975 298.473)" fill="#113E43" stroke="#113E43"><title>XYZ, d = 3000, decode_us = 0.818843</title></circle>
+<circle r="4" transform="translate(1015 297.547)" fill="#113E43" stroke="#113E43"><title>XYZ, d = 10000, decode_us = 0.872788</title></circle>
+<circle r="4" transform="translate(1051.5 297.231)" fill="#113E43" stroke="#113E43"><title>XYZ, d = 30000, decode_us = 0.891953</title></circle>
+<circle r="4" transform="translate(1091.5 296.538)" fill="#113E43" stroke="#113E43"><title>XYZ, d = 100000, decode_us = 0.935579</title></circle>
+<circle r="4" transform="translate(1128 296.139)" fill="#113E43" stroke="#113E43"><title>XYZ, d = 300000, decode_us = 0.961648</title></circle>
+<circle r="4" transform="translate(1168 295.447)" fill="#113E43" stroke="#113E43"><title>XYZ, d = 1000000, decode_us = 1.00861</title></circle>
+</svg>

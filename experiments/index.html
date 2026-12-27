@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>XYZ-Sketch · Experimental results</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f7f7;color:#173348;font:17px/1.56 system-ui,sans-serif}main,header>div,footer{width:min(1160px,94%);margin:auto}
+header{color:#fff;background:#103b42;padding:40px 0 32px}h1,h2,h3,p{margin:0 0 .7em}h1{font-size:clamp(36px,5vw,66px);letter-spacing:-.04em;line-height:1.1;margin-bottom:14px}h2{font-size:clamp(25px,3vw,34px);line-height:1.15;letter-spacing:-.025em}
+p{max-width:86ch}a{color:#08615d;text-underline-offset:4px}a:hover,a:focus{color:#b74810}header a{color:#ddf6fa}header a:hover,header a:focus{color:#fff}
+nav,.links{display:flex;flex-wrap:wrap;gap:10px 22px;font-size:15px}nav{margin-top:26px}section{margin:22px auto;padding:clamp(18px,4vw,38px);border:1px solid #dbe4e4;border-radius:12px;background:white}
+small{display:block;text-transform:uppercase;letter-spacing:.085em;font-size:13px;font-weight:700;color:#0a706d;margin-bottom:.6em}header small{color:#8fd4c7}
+.plot{overflow:auto;margin:12px 0}img{display:block;width:100%;min-width:790px}figure{margin:18px 0}figcaption,footer{font-size:15px;color:#465d6b}table{font-variant-numeric:tabular-nums;border-collapse:collapse;margin:20px 0;font-size:16px;width:min(100%,770px)}td,th{padding:8px 16px;text-align:right;border-bottom:1px solid #dce4e5}th{font-weight:600;background:#ecf5f4}td:first-child,th:first-child{text-align:left}footer{padding:10px 0 40px}
+@media print{body{background:white}section{break-inside:avoid;border:0;padding:8px}img{min-width:0}nav{display:none}header{padding:5px 0;color:#173348;background:white}}
+</style>
+</head>
+<body>
+<header><div>
+<small>Experimental results &nbsp; / &nbsp; Set reconciliation</small>
+<h1>XYZ-Sketch</h1>
+<p>How much communication can a sketch save while supporting fast updates? Explore six implementations on synthetic inputs and three fixed-table methods on routing snapshots.</p>
+<nav aria-label="Jump to results"><a href="#comparison">Comparison</a><a href="#routes">RouteViews</a><a href="#capacity">Parameters</a><a href="#placement">Placement</a><a href="#checksums">Checksums</a><a href="#heatmaps">Peeling</a><a href="#reproduce">Reproduction</a></nav>
+</div></header>
+<main>
+<section id="comparison">
+<small>Figure 5 &nbsp; / &nbsp; Table 6</small>
+<h2>Communication and CPU time</h2>
+<p>Each party holds ten million items. The ratio R divides transmitted bits by 30 times the number of differences d. At d = 100,000, XYZ sends 57.4% fewer bits than IBLT+SC and 63.4% fewer than standard IBLT.</p>
+<figure><div class="plot"><img src="charts/comparison.svg" alt="Six methods compared as the difference grows from 100 to one million items."></div><figcaption>Lower is better. IBLT and IBLT+SC scan their tables. XYZ uses a queue. The two algebraic curves stop at the last completed measurement. Each time is averaged over five successful pairs with three runs per pair.</figcaption></figure>
+<p>Calibration targets 90% recovery. The independent check for XYZ at d = 300 recovered 4,315 of 5,000 pairs (86.3%).</p>
+<div class="links"><a href="data/comparison.csv">All measurements</a><a href="data/profiles.csv">Table 6</a><a href="panels/5-legend.pdf">Legend</a><a href="panels/5a-communication.pdf">5a · ratio</a><a href="panels/5b-update.pdf">5b · update</a><a href="panels/5c-decode.pdf">5c · decode</a></div>
+</section>
+<section id="routes">
+<small>Figure 7 &nbsp; / &nbsp; Table 7</small>
+<h2>Synchronizing IPv4 prefix sets</h2>
+<p>All 25 pairs of January 2025 RouteViews snapshots reconciled on the first attempt when d was known. Building the sketches dominated the total cost.</p>
+<div class="plot"><img src="charts/routes.svg" alt="XYZ uses fewer bytes and less construction time across all five intervals."></div>
+<p>Each interval represents five pairs. Bars span the observed pair means. The table averages all 25 pairs.</p>
+<div style="overflow:auto"><table>
+<thead><tr><th>Implementation</th><th>Bytes sent</th><th>Build, ms</th><th>Decode, ms</th></tr></thead>
+<tbody><tr><td>XYZ</td><td>13,416</td><td>54.78</td><td>1.95</td></tr>
+<tr><td>IBLT</td><td>32,811</td><td>251.27</td><td>1.85</td></tr>
+<tr><td>IBLT+SC</td><td>33,133</td><td>247.41</td><td>2.26</td></tr></tbody></table></div>
+<div class="links"><a href="panels/7-routeviews.pdf">Figure 7</a><a href="data/routeviews.csv">Interval data</a><a href="data/sizing.csv">Table 7 · sizing and retries</a><a href="data/pairs.csv">Pair means</a><a href="records/routeviews.csv">1,056 attempts</a></div>
+</section>
+<section id="capacity">
+<small>Figure 4c–d</small>
+<h2>Choosing a cell capacity</h2>
+<p>At d = 100,000, increasing capacity from six to ten with two hash locations saves another 0.54% in communication. Decoding time rises from 0.94 to 1.33 µs per difference. These runs use specialized routines through capacity ten.</p>
+<div class="plot"><img src="charts/capacity.svg" alt="Cost curves for two and three hash locations across six cell capacities."></div>
+<div class="links"><a href="data/parameters.csv">Measurements</a><a href="panels/4-legend.pdf">Legend</a><a href="panels/4c-decode.pdf">4c · decode</a><a href="panels/4d-update.pdf">4d · update</a><a href="records/parameters.csv">Timing records</a></div>
+</section>
+<section id="placement">
+<small>Figure 4a &nbsp; / &nbsp; Table 2</small>
+<h2>Placement and the recovery threshold</h2>
+<p>Varying the number of cells at d = 10,000 changes the communication ratio. Circular spatial coupling reaches high recovery at a smaller ratio. Each point uses 100 trials.</p>
+<div class="plot"><img src="charts/threshold.svg" alt="Success rates for independent, spatially coupled and circular placement."></div>
+<div class="links"><a href="panels/4a-threshold.pdf">Figure 4a</a><a href="data/threshold.csv">Threshold data</a><a href="data/placement.csv">Table 2 · placement</a><a href="records/placement-validation.csv">Validation</a></div>
+</section>
+<section id="checksums">
+<small>Figure 6</small>
+<h2>What takes up space?</h2>
+<p>XYZ stores six polynomial coefficients with a shared four-bit counter. The baseline IBLT variants use one 32-bit checksum per cell. The two panels below test shorter checksums on standard IBLT.</p>
+<div class="plot"><img src="charts/breakdown.svg" alt="Data, counter and checksum contributions to communication at 100,000 differences."></div>
+<div class="plot"><img src="charts/checksums.svg" alt="Rehashing reduces the first width reaching 90 percent recovery to five bits at both scales."></div>
+<p>Rehashing verifies the recovered key’s cell location. Both scales reach 90% recovery at five bits and 99% at eight bits with the check enabled.</p>
+<div class="links"><a href="panels/6a-breakdown.pdf">Figure 6a</a><a href="data/breakdown.csv">Component totals</a><a href="panels/6b-rehashing.pdf">Figure 6b</a><a href="data/rehashing.csv">Recovery rates</a><a href="data/paired.csv">Paired outcomes</a><a href="data/sc-checksums.csv">IBLT+SC sweep</a></div>
+</section>
+<section id="heatmaps">
+<small>Figures 4b and 8 &nbsp; / &nbsp; Tables 4 and 5</small>
+<h2>Spatial coupling in idealized peeling</h2>
+<p>Only placement changes in each grid. Boxes highlight the heuristic choice of a and z. The simulations assume that no false positives occur.</p>
+<div class="plot"><img src="charts/heatmaps.svg" alt="Five heatmaps display the number of successful peeling trials for each combination of parameters."></div>
+<div class="links"><a href="panels/4b-peeling.pdf">Figure 4b</a><a href="panels/8a-heatmaps.pdf">8 · d = 3,000</a><a href="panels/8b-heatmaps.pdf">8 · d = 100,000</a><a href="data/peeling.csv">Heatmap values</a><a href="data/thresholds.csv">Tables 4–5</a></div>
+</section>
+<section id="reproduce"><small>Offline review</small><h2>Check or redraw the results</h2>
+<p>Run these commands from the extracted repository root with Python 3.8 or newer. The plot command writes to a new directory.</p>
+<pre style="overflow:auto">python3 -B experiments/verify.py
+python3 -B experiments/plot.py results/runs/redrawn</pre>
+<div class="links"><a href="REPRODUCE.md">Reproduction guide</a><a href="README.md">Detailed results</a><a href="SHA256SUMS">File checksums</a><a href="../LICENSE">License</a></div></section>
+</main><footer>XYZ-Sketch · The charts summarize stored measurements. The linked PDF panels show the original layouts.</footer>
+</body>
+</html>

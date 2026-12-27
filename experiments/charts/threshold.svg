@@ -1,0 +1,163 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="405" viewBox="0 0 1200 405" role="img" font-family="Arial, Helvetica, sans-serif"><title>Threshold</title><rect width="100%" height="100%" fill="#fff"/>
+<line x1="342" y1="28" x2="374" y2="28" stroke="#113E43" stroke-width="2.8" stroke-dasharray="none"/>
+<circle r="4" transform="translate(358 28)" fill="#113E43" stroke="#113E43"><title></title></circle>
+<text x="383" y="34" text-anchor="start" font-size="17" font-weight="400" fill="#354858">Uniform</text>
+<line x1="514" y1="28" x2="546" y2="28" stroke="#2470B5" stroke-width="2.8" stroke-dasharray="9 4"/>
+<rect x="-4" y="-4" width="8" height="8" transform="translate(530 28)" fill="#2470B5" stroke="#2470B5"><title></title></rect>
+<text x="555" y="34" text-anchor="start" font-size="17" font-weight="400" fill="#354858">Standard SC</text>
+<line x1="686" y1="28" x2="718" y2="28" stroke="#C44D10" stroke-width="2.8" stroke-dasharray="5 4 1 4"/>
+<path d="M0 -5.2 L4.8 4 H-4.8 Z" transform="translate(702 28)" fill="#C44D10" stroke="#C44D10"><title></title></path>
+<text x="727" y="34" text-anchor="start" font-size="17" font-weight="400" fill="#354858">Circular SC</text>
+<text x="62" y="73" text-anchor="start" font-size="18" font-weight="600" fill="#132E45">Recovery probability</text>
+<line x1="62" y1="329" x2="1168" y2="329" stroke="#D9E4E9" stroke-width="1" stroke-dasharray="none"/>
+<text x="53" y="334" text-anchor="end" font-size="14" font-weight="400" fill="#354858">0</text>
+<line x1="62" y1="282.2" x2="1168" y2="282.2" stroke="#D9E4E9" stroke-width="1" stroke-dasharray="none"/>
+<text x="53" y="287.2" text-anchor="end" font-size="14" font-weight="400" fill="#354858">0.2</text>
+<line x1="62" y1="235.4" x2="1168" y2="235.4" stroke="#D9E4E9" stroke-width="1" stroke-dasharray="none"/>
+<text x="53" y="240.4" text-anchor="end" font-size="14" font-weight="400" fill="#354858">0.4</text>
+<line x1="62" y1="188.6" x2="1168" y2="188.6" stroke="#D9E4E9" stroke-width="1" stroke-dasharray="none"/>
+<text x="53" y="193.6" text-anchor="end" font-size="14" font-weight="400" fill="#354858">0.6</text>
+<line x1="62" y1="141.8" x2="1168" y2="141.8" stroke="#D9E4E9" stroke-width="1" stroke-dasharray="none"/>
+<text x="53" y="146.8" text-anchor="end" font-size="14" font-weight="400" fill="#354858">0.8</text>
+<line x1="62" y1="95" x2="1168" y2="95" stroke="#D9E4E9" stroke-width="1" stroke-dasharray="none"/>
+<text x="53" y="100" text-anchor="end" font-size="14" font-weight="400" fill="#354858">1</text>
+<line x1="62" y1="329" x2="62" y2="334" stroke="#718594" stroke-width="1" stroke-dasharray="none"/>
+<text x="62" y="353" text-anchor="middle" font-size="14" font-weight="400" fill="#354858">1</text>
+<line x1="220" y1="329" x2="220" y2="334" stroke="#718594" stroke-width="1" stroke-dasharray="none"/>
+<text x="220" y="353" text-anchor="middle" font-size="14" font-weight="400" fill="#354858">1.05</text>
+<line x1="378" y1="329" x2="378" y2="334" stroke="#718594" stroke-width="1" stroke-dasharray="none"/>
+<text x="378" y="353" text-anchor="middle" font-size="14" font-weight="400" fill="#354858">1.1</text>
+<line x1="536" y1="329" x2="536" y2="334" stroke="#718594" stroke-width="1" stroke-dasharray="none"/>
+<text x="536" y="353" text-anchor="middle" font-size="14" font-weight="400" fill="#354858">1.15</text>
+<line x1="694" y1="329" x2="694" y2="334" stroke="#718594" stroke-width="1" stroke-dasharray="none"/>
+<text x="694" y="353" text-anchor="middle" font-size="14" font-weight="400" fill="#354858">1.2</text>
+<line x1="852" y1="329" x2="852" y2="334" stroke="#718594" stroke-width="1" stroke-dasharray="none"/>
+<text x="852" y="353" text-anchor="middle" font-size="14" font-weight="400" fill="#354858">1.25</text>
+<line x1="1010" y1="329" x2="1010" y2="334" stroke="#718594" stroke-width="1" stroke-dasharray="none"/>
+<text x="1010" y="353" text-anchor="middle" font-size="14" font-weight="400" fill="#354858">1.3</text>
+<line x1="1168" y1="329" x2="1168" y2="334" stroke="#718594" stroke-width="1" stroke-dasharray="none"/>
+<text x="1168" y="353" text-anchor="middle" font-size="14" font-weight="400" fill="#354858">1.35</text>
+<line x1="62" y1="95" x2="62" y2="329" stroke="#718594" stroke-width="1" stroke-dasharray="none"/>
+<line x1="62" y1="329" x2="1168" y2="329" stroke="#718594" stroke-width="1" stroke-dasharray="none"/>
+<text x="615" y="384" text-anchor="middle" font-size="16" font-weight="400" fill="#354858">Communication ratio</text>
+<polyline points="63.095,329.000 127.054,329.000 189.074,329.000 253.033,329.000 315.053,329.000 379.011,329.000 435.217,329.000 442.970,326.660 448.784,314.960 454.598,312.620 460.413,305.600 468.165,298.580 473.980,291.560 479.794,277.520 485.609,244.760 493.361,249.440 499.175,214.340 504.990,202.640 510.804,209.660 518.557,193.280 524.371,153.500 530.186,146.480 536.000,155.840 543.753,118.400 549.567,118.400 555.381,106.700 563.134,111.380 568.948,116.060 574.763,102.020 580.577,95.000 630.969,97.340 694.927,95.000 758.885,95.000 820.906,95.000 884.864,95.000 946.884,95.000 1010.843,95.000 1074.801,95.000 1136.821,95.000" fill="none" stroke="#C44D10" stroke-width="2.8" stroke-dasharray="5 4 1 4"/>
+<path d="M0 -3.77 L3.48 2.9 H-3.48 Z" transform="translate(63.0955 329)" fill="#C44D10" stroke="#C44D10"><title>Circular SC, R = 1.0003466666666667, success_rate = 0</title></path>
+<path d="M0 -3.77 L3.48 2.9 H-3.48 Z" transform="translate(127.054 329)" fill="#C44D10" stroke="#C44D10"><title>Circular SC, R = 1.0205866666666668, success_rate = 0</title></path>
+<path d="M0 -3.77 L3.48 2.9 H-3.48 Z" transform="translate(189.074 329)" fill="#C44D10" stroke="#C44D10"><title>Circular SC, R = 1.0402133333333334, success_rate = 0</title></path>
+<path d="M0 -3.77 L3.48 2.9 H-3.48 Z" transform="translate(253.033 329)" fill="#C44D10" stroke="#C44D10"><title>Circular SC, R = 1.0604533333333332, success_rate = 0</title></path>
+<path d="M0 -3.77 L3.48 2.9 H-3.48 Z" transform="translate(315.053 329)" fill="#C44D10" stroke="#C44D10"><title>Circular SC, R = 1.08008, success_rate = 0</title></path>
+<path d="M0 -3.77 L3.48 2.9 H-3.48 Z" transform="translate(379.011 329)" fill="#C44D10" stroke="#C44D10"><title>Circular SC, R = 1.10032, success_rate = 0</title></path>
+<path d="M0 -3.77 L3.48 2.9 H-3.48 Z" transform="translate(435.217 329)" fill="#C44D10" stroke="#C44D10"><title>Circular SC, R = 1.1181066666666666, success_rate = 0</title></path>
+<path d="M0 -3.77 L3.48 2.9 H-3.48 Z" transform="translate(442.97 326.66)" fill="#C44D10" stroke="#C44D10"><title>Circular SC, R = 1.12056, success_rate = 0.01</title></path>
+<path d="M0 -3.77 L3.48 2.9 H-3.48 Z" transform="translate(448.784 314.96)" fill="#C44D10" stroke="#C44D10"><title>Circular SC, R = 1.1224, success_rate = 0.06</title></path>
+<path d="M0 -3.77 L3.48 2.9 H-3.48 Z" transform="translate(454.598 312.62)" fill="#C44D10" stroke="#C44D10"><title>Circular SC, R = 1.12424, success_rate = 0.07</title></path>
+<path d="M0 -3.77 L3.48 2.9 H-3.48 Z" transform="translate(460.413 305.6)" fill="#C44D10" stroke="#C44D10"><title>Circular SC, R = 1.12608, success_rate = 0.1</title></path>
+<path d="M0 -3.77 L3.48 2.9 H-3.48 Z" transform="translate(468.165 298.58)" fill="#C44D10" stroke="#C44D10"><title>Circular SC, R = 1.1285333333333334, success_rate = 0.13</title></path>
+<path d="M0 -3.77 L3.48 2.9 H-3.48 Z" transform="translate(473.98 291.56)" fill="#C44D10" stroke="#C44D10"><title>Circular SC, R = 1.1303733333333332, success_rate = 0.16</title></path>
+<path d="M0 -3.77 L3.48 2.9 H-3.48 Z" transform="translate(479.794 277.52)" fill="#C44D10" stroke="#C44D10"><title>Circular SC, R = 1.1322133333333333, success_rate = 0.22</title></path>
+<path d="M0 -3.77 L3.48 2.9 H-3.48 Z" transform="translate(485.609 244.76)" fill="#C44D10" stroke="#C44D10"><title>Circular SC, R = 1.1340533333333334, success_rate = 0.36</title></path>
+<path d="M0 -3.77 L3.48 2.9 H-3.48 Z" transform="translate(493.361 249.44)" fill="#C44D10" stroke="#C44D10"><title>Circular SC, R = 1.1365066666666668, success_rate = 0.34</title></path>
+<path d="M0 -3.77 L3.48 2.9 H-3.48 Z" transform="translate(499.175 214.34)" fill="#C44D10" stroke="#C44D10"><title>Circular SC, R = 1.1383466666666666, success_rate = 0.49</title></path>
+<path d="M0 -3.77 L3.48 2.9 H-3.48 Z" transform="translate(504.99 202.64)" fill="#C44D10" stroke="#C44D10"><title>Circular SC, R = 1.1401866666666667, success_rate = 0.54</title></path>
+<path d="M0 -3.77 L3.48 2.9 H-3.48 Z" transform="translate(510.804 209.66)" fill="#C44D10" stroke="#C44D10"><title>Circular SC, R = 1.1420266666666667, success_rate = 0.51</title></path>
+<path d="M0 -3.77 L3.48 2.9 H-3.48 Z" transform="translate(518.557 193.28)" fill="#C44D10" stroke="#C44D10"><title>Circular SC, R = 1.14448, success_rate = 0.58</title></path>
+<path d="M0 -3.77 L3.48 2.9 H-3.48 Z" transform="translate(524.371 153.5)" fill="#C44D10" stroke="#C44D10"><title>Circular SC, R = 1.14632, success_rate = 0.75</title></path>
+<path d="M0 -3.77 L3.48 2.9 H-3.48 Z" transform="translate(530.186 146.48)" fill="#C44D10" stroke="#C44D10"><title>Circular SC, R = 1.14816, success_rate = 0.78</title></path>
+<path d="M0 -3.77 L3.48 2.9 H-3.48 Z" transform="translate(536 155.84)" fill="#C44D10" stroke="#C44D10"><title>Circular SC, R = 1.15, success_rate = 0.74</title></path>
+<path d="M0 -3.77 L3.48 2.9 H-3.48 Z" transform="translate(543.753 118.4)" fill="#C44D10" stroke="#C44D10"><title>Circular SC, R = 1.1524533333333333, success_rate = 0.9</title></path>
+<path d="M0 -3.77 L3.48 2.9 H-3.48 Z" transform="translate(549.567 118.4)" fill="#C44D10" stroke="#C44D10"><title>Circular SC, R = 1.1542933333333334, success_rate = 0.9</title></path>
+<path d="M0 -3.77 L3.48 2.9 H-3.48 Z" transform="translate(555.381 106.7)" fill="#C44D10" stroke="#C44D10"><title>Circular SC, R = 1.1561333333333332, success_rate = 0.95</title></path>
+<path d="M0 -3.77 L3.48 2.9 H-3.48 Z" transform="translate(563.134 111.38)" fill="#C44D10" stroke="#C44D10"><title>Circular SC, R = 1.1585866666666667, success_rate = 0.93</title></path>
+<path d="M0 -3.77 L3.48 2.9 H-3.48 Z" transform="translate(568.948 116.06)" fill="#C44D10" stroke="#C44D10"><title>Circular SC, R = 1.1604266666666667, success_rate = 0.91</title></path>
+<path d="M0 -3.77 L3.48 2.9 H-3.48 Z" transform="translate(574.763 102.02)" fill="#C44D10" stroke="#C44D10"><title>Circular SC, R = 1.1622666666666666, success_rate = 0.97</title></path>
+<path d="M0 -3.77 L3.48 2.9 H-3.48 Z" transform="translate(580.577 95)" fill="#C44D10" stroke="#C44D10"><title>Circular SC, R = 1.1641066666666666, success_rate = 1</title></path>
+<path d="M0 -3.77 L3.48 2.9 H-3.48 Z" transform="translate(630.969 97.34)" fill="#C44D10" stroke="#C44D10"><title>Circular SC, R = 1.1800533333333334, success_rate = 0.99</title></path>
+<path d="M0 -3.77 L3.48 2.9 H-3.48 Z" transform="translate(694.927 95)" fill="#C44D10" stroke="#C44D10"><title>Circular SC, R = 1.2002933333333334, success_rate = 1</title></path>
+<path d="M0 -3.77 L3.48 2.9 H-3.48 Z" transform="translate(758.885 95)" fill="#C44D10" stroke="#C44D10"><title>Circular SC, R = 1.2205333333333332, success_rate = 1</title></path>
+<path d="M0 -3.77 L3.48 2.9 H-3.48 Z" transform="translate(820.906 95)" fill="#C44D10" stroke="#C44D10"><title>Circular SC, R = 1.24016, success_rate = 1</title></path>
+<path d="M0 -3.77 L3.48 2.9 H-3.48 Z" transform="translate(884.864 95)" fill="#C44D10" stroke="#C44D10"><title>Circular SC, R = 1.2604, success_rate = 1</title></path>
+<path d="M0 -3.77 L3.48 2.9 H-3.48 Z" transform="translate(946.884 95)" fill="#C44D10" stroke="#C44D10"><title>Circular SC, R = 1.2800266666666666, success_rate = 1</title></path>
+<path d="M0 -3.77 L3.48 2.9 H-3.48 Z" transform="translate(1010.84 95)" fill="#C44D10" stroke="#C44D10"><title>Circular SC, R = 1.3002666666666667, success_rate = 1</title></path>
+<path d="M0 -3.77 L3.48 2.9 H-3.48 Z" transform="translate(1074.8 95)" fill="#C44D10" stroke="#C44D10"><title>Circular SC, R = 1.3205066666666667, success_rate = 1</title></path>
+<path d="M0 -3.77 L3.48 2.9 H-3.48 Z" transform="translate(1136.82 95)" fill="#C44D10" stroke="#C44D10"><title>Circular SC, R = 1.3401333333333334, success_rate = 1</title></path>
+<polyline points="63.095,329.000 127.054,329.000 189.074,329.000 253.033,329.000 315.053,329.000 379.011,329.000 442.970,329.000 504.990,329.000 568.948,329.000 630.969,329.000 694.927,326.660 751.133,284.540 758.885,226.040 764.700,242.420 770.514,228.380 776.329,233.060 784.081,216.680 789.895,200.300 795.710,174.560 801.524,190.940 809.277,167.540 815.091,141.800 820.906,160.520 826.720,148.820 834.473,127.760 840.287,130.100 846.101,127.760 853.854,109.040 859.668,130.100 865.483,113.720 871.297,116.060 879.050,99.680 884.864,102.020 890.678,104.360 896.493,102.020 946.884,95.000 1010.843,95.000 1074.801,95.000 1136.821,95.000" fill="none" stroke="#2470B5" stroke-width="2.8" stroke-dasharray="9 4"/>
+<rect x="-2.9" y="-2.9" width="5.8" height="5.8" transform="translate(63.0955 329)" fill="#2470B5" stroke="#2470B5"><title>Standard SC, R = 1.0003466666666667, success_rate = 0</title></rect>
+<rect x="-2.9" y="-2.9" width="5.8" height="5.8" transform="translate(127.054 329)" fill="#2470B5" stroke="#2470B5"><title>Standard SC, R = 1.0205866666666668, success_rate = 0</title></rect>
+<rect x="-2.9" y="-2.9" width="5.8" height="5.8" transform="translate(189.074 329)" fill="#2470B5" stroke="#2470B5"><title>Standard SC, R = 1.0402133333333334, success_rate = 0</title></rect>
+<rect x="-2.9" y="-2.9" width="5.8" height="5.8" transform="translate(253.033 329)" fill="#2470B5" stroke="#2470B5"><title>Standard SC, R = 1.0604533333333332, success_rate = 0</title></rect>
+<rect x="-2.9" y="-2.9" width="5.8" height="5.8" transform="translate(315.053 329)" fill="#2470B5" stroke="#2470B5"><title>Standard SC, R = 1.08008, success_rate = 0</title></rect>
+<rect x="-2.9" y="-2.9" width="5.8" height="5.8" transform="translate(379.011 329)" fill="#2470B5" stroke="#2470B5"><title>Standard SC, R = 1.10032, success_rate = 0</title></rect>
+<rect x="-2.9" y="-2.9" width="5.8" height="5.8" transform="translate(442.97 329)" fill="#2470B5" stroke="#2470B5"><title>Standard SC, R = 1.12056, success_rate = 0</title></rect>
+<rect x="-2.9" y="-2.9" width="5.8" height="5.8" transform="translate(504.99 329)" fill="#2470B5" stroke="#2470B5"><title>Standard SC, R = 1.1401866666666667, success_rate = 0</title></rect>
+<rect x="-2.9" y="-2.9" width="5.8" height="5.8" transform="translate(568.948 329)" fill="#2470B5" stroke="#2470B5"><title>Standard SC, R = 1.1604266666666667, success_rate = 0</title></rect>
+<rect x="-2.9" y="-2.9" width="5.8" height="5.8" transform="translate(630.969 329)" fill="#2470B5" stroke="#2470B5"><title>Standard SC, R = 1.1800533333333334, success_rate = 0</title></rect>
+<rect x="-2.9" y="-2.9" width="5.8" height="5.8" transform="translate(694.927 326.66)" fill="#2470B5" stroke="#2470B5"><title>Standard SC, R = 1.2002933333333334, success_rate = 0.01</title></rect>
+<rect x="-2.9" y="-2.9" width="5.8" height="5.8" transform="translate(751.133 284.54)" fill="#2470B5" stroke="#2470B5"><title>Standard SC, R = 1.21808, success_rate = 0.19</title></rect>
+<rect x="-2.9" y="-2.9" width="5.8" height="5.8" transform="translate(758.885 226.04)" fill="#2470B5" stroke="#2470B5"><title>Standard SC, R = 1.2205333333333332, success_rate = 0.44</title></rect>
+<rect x="-2.9" y="-2.9" width="5.8" height="5.8" transform="translate(764.7 242.42)" fill="#2470B5" stroke="#2470B5"><title>Standard SC, R = 1.2223733333333333, success_rate = 0.37</title></rect>
+<rect x="-2.9" y="-2.9" width="5.8" height="5.8" transform="translate(770.514 228.38)" fill="#2470B5" stroke="#2470B5"><title>Standard SC, R = 1.2242133333333334, success_rate = 0.43</title></rect>
+<rect x="-2.9" y="-2.9" width="5.8" height="5.8" transform="translate(776.329 233.06)" fill="#2470B5" stroke="#2470B5"><title>Standard SC, R = 1.2260533333333334, success_rate = 0.41</title></rect>
+<rect x="-2.9" y="-2.9" width="5.8" height="5.8" transform="translate(784.081 216.68)" fill="#2470B5" stroke="#2470B5"><title>Standard SC, R = 1.2285066666666666, success_rate = 0.48</title></rect>
+<rect x="-2.9" y="-2.9" width="5.8" height="5.8" transform="translate(789.895 200.3)" fill="#2470B5" stroke="#2470B5"><title>Standard SC, R = 1.2303466666666667, success_rate = 0.55</title></rect>
+<rect x="-2.9" y="-2.9" width="5.8" height="5.8" transform="translate(795.71 174.56)" fill="#2470B5" stroke="#2470B5"><title>Standard SC, R = 1.2321866666666668, success_rate = 0.66</title></rect>
+<rect x="-2.9" y="-2.9" width="5.8" height="5.8" transform="translate(801.524 190.94)" fill="#2470B5" stroke="#2470B5"><title>Standard SC, R = 1.2340266666666666, success_rate = 0.59</title></rect>
+<rect x="-2.9" y="-2.9" width="5.8" height="5.8" transform="translate(809.277 167.54)" fill="#2470B5" stroke="#2470B5"><title>Standard SC, R = 1.23648, success_rate = 0.69</title></rect>
+<rect x="-2.9" y="-2.9" width="5.8" height="5.8" transform="translate(815.091 141.8)" fill="#2470B5" stroke="#2470B5"><title>Standard SC, R = 1.23832, success_rate = 0.8</title></rect>
+<rect x="-2.9" y="-2.9" width="5.8" height="5.8" transform="translate(820.906 160.52)" fill="#2470B5" stroke="#2470B5"><title>Standard SC, R = 1.24016, success_rate = 0.72</title></rect>
+<rect x="-2.9" y="-2.9" width="5.8" height="5.8" transform="translate(826.72 148.82)" fill="#2470B5" stroke="#2470B5"><title>Standard SC, R = 1.242, success_rate = 0.77</title></rect>
+<rect x="-2.9" y="-2.9" width="5.8" height="5.8" transform="translate(834.473 127.76)" fill="#2470B5" stroke="#2470B5"><title>Standard SC, R = 1.2444533333333334, success_rate = 0.86</title></rect>
+<rect x="-2.9" y="-2.9" width="5.8" height="5.8" transform="translate(840.287 130.1)" fill="#2470B5" stroke="#2470B5"><title>Standard SC, R = 1.2462933333333333, success_rate = 0.85</title></rect>
+<rect x="-2.9" y="-2.9" width="5.8" height="5.8" transform="translate(846.101 127.76)" fill="#2470B5" stroke="#2470B5"><title>Standard SC, R = 1.2481333333333333, success_rate = 0.86</title></rect>
+<rect x="-2.9" y="-2.9" width="5.8" height="5.8" transform="translate(853.854 109.04)" fill="#2470B5" stroke="#2470B5"><title>Standard SC, R = 1.2505866666666667, success_rate = 0.94</title></rect>
+<rect x="-2.9" y="-2.9" width="5.8" height="5.8" transform="translate(859.668 130.1)" fill="#2470B5" stroke="#2470B5"><title>Standard SC, R = 1.2524266666666666, success_rate = 0.85</title></rect>
+<rect x="-2.9" y="-2.9" width="5.8" height="5.8" transform="translate(865.483 113.72)" fill="#2470B5" stroke="#2470B5"><title>Standard SC, R = 1.2542666666666666, success_rate = 0.92</title></rect>
+<rect x="-2.9" y="-2.9" width="5.8" height="5.8" transform="translate(871.297 116.06)" fill="#2470B5" stroke="#2470B5"><title>Standard SC, R = 1.2561066666666667, success_rate = 0.91</title></rect>
+<rect x="-2.9" y="-2.9" width="5.8" height="5.8" transform="translate(879.05 99.68)" fill="#2470B5" stroke="#2470B5"><title>Standard SC, R = 1.25856, success_rate = 0.98</title></rect>
+<rect x="-2.9" y="-2.9" width="5.8" height="5.8" transform="translate(884.864 102.02)" fill="#2470B5" stroke="#2470B5"><title>Standard SC, R = 1.2604, success_rate = 0.97</title></rect>
+<rect x="-2.9" y="-2.9" width="5.8" height="5.8" transform="translate(890.678 104.36)" fill="#2470B5" stroke="#2470B5"><title>Standard SC, R = 1.26224, success_rate = 0.96</title></rect>
+<rect x="-2.9" y="-2.9" width="5.8" height="5.8" transform="translate(896.493 102.02)" fill="#2470B5" stroke="#2470B5"><title>Standard SC, R = 1.26408, success_rate = 0.97</title></rect>
+<rect x="-2.9" y="-2.9" width="5.8" height="5.8" transform="translate(946.884 95)" fill="#2470B5" stroke="#2470B5"><title>Standard SC, R = 1.2800266666666666, success_rate = 1</title></rect>
+<rect x="-2.9" y="-2.9" width="5.8" height="5.8" transform="translate(1010.84 95)" fill="#2470B5" stroke="#2470B5"><title>Standard SC, R = 1.3002666666666667, success_rate = 1</title></rect>
+<rect x="-2.9" y="-2.9" width="5.8" height="5.8" transform="translate(1074.8 95)" fill="#2470B5" stroke="#2470B5"><title>Standard SC, R = 1.3205066666666667, success_rate = 1</title></rect>
+<rect x="-2.9" y="-2.9" width="5.8" height="5.8" transform="translate(1136.82 95)" fill="#2470B5" stroke="#2470B5"><title>Standard SC, R = 1.3401333333333334, success_rate = 1</title></rect>
+<polyline points="63.095,329.000 127.054,329.000 189.074,329.000 253.033,329.000 315.053,329.000 379.011,329.000 442.970,329.000 504.990,329.000 568.948,329.000 630.969,329.000 694.927,329.000 758.885,329.000 815.091,300.920 820.906,296.240 826.720,275.180 834.473,249.440 840.287,214.340 846.101,176.900 853.854,176.900 859.668,155.840 865.483,127.760 871.297,120.740 879.050,102.020 884.864,102.020 890.678,97.340 896.493,102.020 904.245,95.000 910.060,95.000 915.874,95.000 921.689,95.000 929.441,95.000 935.255,95.000 941.070,95.000 946.884,95.000 954.637,95.000 960.451,95.000 1010.843,95.000 1074.801,95.000 1136.821,95.000" fill="none" stroke="#113E43" stroke-width="2.8" stroke-dasharray="none"/>
+<circle r="2.9" transform="translate(63.0955 329)" fill="#113E43" stroke="#113E43"><title>Uniform, R = 1.0003466666666667, success_rate = 0</title></circle>
+<circle r="2.9" transform="translate(127.054 329)" fill="#113E43" stroke="#113E43"><title>Uniform, R = 1.0205866666666668, success_rate = 0</title></circle>
+<circle r="2.9" transform="translate(189.074 329)" fill="#113E43" stroke="#113E43"><title>Uniform, R = 1.0402133333333334, success_rate = 0</title></circle>
+<circle r="2.9" transform="translate(253.033 329)" fill="#113E43" stroke="#113E43"><title>Uniform, R = 1.0604533333333332, success_rate = 0</title></circle>
+<circle r="2.9" transform="translate(315.053 329)" fill="#113E43" stroke="#113E43"><title>Uniform, R = 1.08008, success_rate = 0</title></circle>
+<circle r="2.9" transform="translate(379.011 329)" fill="#113E43" stroke="#113E43"><title>Uniform, R = 1.10032, success_rate = 0</title></circle>
+<circle r="2.9" transform="translate(442.97 329)" fill="#113E43" stroke="#113E43"><title>Uniform, R = 1.12056, success_rate = 0</title></circle>
+<circle r="2.9" transform="translate(504.99 329)" fill="#113E43" stroke="#113E43"><title>Uniform, R = 1.1401866666666667, success_rate = 0</title></circle>
+<circle r="2.9" transform="translate(568.948 329)" fill="#113E43" stroke="#113E43"><title>Uniform, R = 1.1604266666666667, success_rate = 0</title></circle>
+<circle r="2.9" transform="translate(630.969 329)" fill="#113E43" stroke="#113E43"><title>Uniform, R = 1.1800533333333334, success_rate = 0</title></circle>
+<circle r="2.9" transform="translate(694.927 329)" fill="#113E43" stroke="#113E43"><title>Uniform, R = 1.2002933333333334, success_rate = 0</title></circle>
+<circle r="2.9" transform="translate(758.885 329)" fill="#113E43" stroke="#113E43"><title>Uniform, R = 1.2205333333333332, success_rate = 0</title></circle>
+<circle r="2.9" transform="translate(815.091 300.92)" fill="#113E43" stroke="#113E43"><title>Uniform, R = 1.23832, success_rate = 0.12</title></circle>
+<circle r="2.9" transform="translate(820.906 296.24)" fill="#113E43" stroke="#113E43"><title>Uniform, R = 1.24016, success_rate = 0.14</title></circle>
+<circle r="2.9" transform="translate(826.72 275.18)" fill="#113E43" stroke="#113E43"><title>Uniform, R = 1.242, success_rate = 0.23</title></circle>
+<circle r="2.9" transform="translate(834.473 249.44)" fill="#113E43" stroke="#113E43"><title>Uniform, R = 1.2444533333333334, success_rate = 0.34</title></circle>
+<circle r="2.9" transform="translate(840.287 214.34)" fill="#113E43" stroke="#113E43"><title>Uniform, R = 1.2462933333333333, success_rate = 0.49</title></circle>
+<circle r="2.9" transform="translate(846.101 176.9)" fill="#113E43" stroke="#113E43"><title>Uniform, R = 1.2481333333333333, success_rate = 0.65</title></circle>
+<circle r="2.9" transform="translate(853.854 176.9)" fill="#113E43" stroke="#113E43"><title>Uniform, R = 1.2505866666666667, success_rate = 0.65</title></circle>
+<circle r="2.9" transform="translate(859.668 155.84)" fill="#113E43" stroke="#113E43"><title>Uniform, R = 1.2524266666666666, success_rate = 0.74</title></circle>
+<circle r="2.9" transform="translate(865.483 127.76)" fill="#113E43" stroke="#113E43"><title>Uniform, R = 1.2542666666666666, success_rate = 0.86</title></circle>
+<circle r="2.9" transform="translate(871.297 120.74)" fill="#113E43" stroke="#113E43"><title>Uniform, R = 1.2561066666666667, success_rate = 0.89</title></circle>
+<circle r="2.9" transform="translate(879.05 102.02)" fill="#113E43" stroke="#113E43"><title>Uniform, R = 1.25856, success_rate = 0.97</title></circle>
+<circle r="2.9" transform="translate(884.864 102.02)" fill="#113E43" stroke="#113E43"><title>Uniform, R = 1.2604, success_rate = 0.97</title></circle>
+<circle r="2.9" transform="translate(890.678 97.34)" fill="#113E43" stroke="#113E43"><title>Uniform, R = 1.26224, success_rate = 0.99</title></circle>
+<circle r="2.9" transform="translate(896.493 102.02)" fill="#113E43" stroke="#113E43"><title>Uniform, R = 1.26408, success_rate = 0.97</title></circle>
+<circle r="2.9" transform="translate(904.245 95)" fill="#113E43" stroke="#113E43"><title>Uniform, R = 1.2665333333333333, success_rate = 1</title></circle>
+<circle r="2.9" transform="translate(910.06 95)" fill="#113E43" stroke="#113E43"><title>Uniform, R = 1.2683733333333334, success_rate = 1</title></circle>
+<circle r="2.9" transform="translate(915.874 95)" fill="#113E43" stroke="#113E43"><title>Uniform, R = 1.2702133333333334, success_rate = 1</title></circle>
+<circle r="2.9" transform="translate(921.689 95)" fill="#113E43" stroke="#113E43"><title>Uniform, R = 1.2720533333333333, success_rate = 1</title></circle>
+<circle r="2.9" transform="translate(929.441 95)" fill="#113E43" stroke="#113E43"><title>Uniform, R = 1.2745066666666667, success_rate = 1</title></circle>
+<circle r="2.9" transform="translate(935.255 95)" fill="#113E43" stroke="#113E43"><title>Uniform, R = 1.2763466666666667, success_rate = 1</title></circle>
+<circle r="2.9" transform="translate(941.07 95)" fill="#113E43" stroke="#113E43"><title>Uniform, R = 1.2781866666666666, success_rate = 1</title></circle>
+<circle r="2.9" transform="translate(946.884 95)" fill="#113E43" stroke="#113E43"><title>Uniform, R = 1.2800266666666666, success_rate = 1</title></circle>
+<circle r="2.9" transform="translate(954.637 95)" fill="#113E43" stroke="#113E43"><title>Uniform, R = 1.28248, success_rate = 1</title></circle>
+<circle r="2.9" transform="translate(960.451 95)" fill="#113E43" stroke="#113E43"><title>Uniform, R = 1.28432, success_rate = 1</title></circle>
+<circle r="2.9" transform="translate(1010.84 95)" fill="#113E43" stroke="#113E43"><title>Uniform, R = 1.3002666666666667, success_rate = 1</title></circle>
+<circle r="2.9" transform="translate(1074.8 95)" fill="#113E43" stroke="#113E43"><title>Uniform, R = 1.3205066666666667, success_rate = 1</title></circle>
+<circle r="2.9" transform="translate(1136.82 95)" fill="#113E43" stroke="#113E43"><title>Uniform, R = 1.3401333333333334, success_rate = 1</title></circle>
+</svg>
