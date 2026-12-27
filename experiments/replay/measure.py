@@ -42,7 +42,7 @@ def baseline(source, out):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--data-root', type=Path, default=ROOT/'results/inputs')
-    parser.add_argument('--baseline-source', type=Path, help='original 0a963d6 checkout')
+    parser.add_argument('--baseline-source', type=Path, help='original baseline checkout')
     parser.add_argument('--out', type=Path, required=True)
     parser.add_argument('--cpu', type=int, default=min(os.sched_getaffinity(0)))
     parser.add_argument('--main', action='store_true', help='refresh main XYZ curve')

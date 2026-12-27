@@ -51,7 +51,7 @@
   "protocol_id": "cb3241417cab3275adb37c769abda4f6cbbb92e1c65dabcf7bb6f4090e05f183",
   "run": "experiment/resubmission-20260922/results/formal-v1",
   "sources": {
-    "experiment/figure-1a/results/dense/figure1a-dense-20260717T072537Z-99bbe7a-6a6c112cc6fc/aggregate.jsonl": "74d4a98bd11ddb8339574aeb56cb463ed823442af44196c668d694323542491a",
+    "experiment/figure-1a/results/dense/figure1a-dense-20260717T072537Z-study-v1-6a6c112cc6fc/aggregate.jsonl": "61e4139c536384d1fcd2ba96b498f1170b455b432eb8f861a6f4dda92b0d2c82",
     "experiment/resubmission-20260922/resubmission/export.py": "0ca2883ada4b8ecfb2b6f6026c8f22961c0c8f4be6181fe578179d5e63d5c317",
     "experiment/resubmission-20260922/results/formal-v1/groups/100/final.json": "54501c40522bba8875f3212b66678a05da887f9937384087efc52fe3eb253a8a",
     "experiment/resubmission-20260922/results/formal-v1/groups/1000/final.json": "5fafb0f4c05b5d4705874289f4f110944f95d06847e398104b9fd60b944e0771",
